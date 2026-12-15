@@ -6,7 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = MD.esc;
-  const APP_VERSION = "1.0.0";
+  const APP_VERSION = "1.0.1";
   const KEY = "bacmath.progress";
   const SCHEMA = 1;
 
@@ -736,7 +736,11 @@
   // Numeric equality for typed answers: "1/2" = "0.5", "2sqrt(3)" = "2*sqrt(3)", "x=4" = "4",
   // "3,-2" = "-2,3" (order-free), "(3,inf)" = "(3, inf)" (intervals compared by brackets and endpoints).
   function mnorm(x) {
-    return String(x).toLowerCase().replace(/\s+/g, "").replace(/[{}]/g, "")
+    x = String(x).toLowerCase().replace(/\s+(și|si|and)\s+|;/g, ",") // "1 și 3", "1; 3" -> "1,3"
+      .replace(/^\s*[a-z][a-z0-9_]*\s*(∈|\bin\b)\s*/, ""); // "x ∈ {1,3}" -> "{1,3}"
+    const pm = x.replace(/\+-/g, "±");
+    if (pm.split("±").length === 2) x = pm.replace("±", "-") + "," + pm.replace("±", "+"); // "1±sqrt(2)" -> both values
+    return x.replace(/\s+/g, "").replace(/[{}]/g, "")
       .replace(/−/g, "-").replace(/[×·]/g, "*").replace(/÷/g, "/").replace(/²/g, "^2").replace(/³/g, "^3")
       .replace(/π/g, "pi").replace(/∞/g, "inf").replace(/√(\d+(?:\.\d+)?)/g, "sqrt($1)").replace(/√/g, "sqrt")
       .replace(/(sqrt|ln|log)(\d+(?:\.\d+)?)/g, "$1($2)");

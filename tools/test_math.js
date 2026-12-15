@@ -48,5 +48,16 @@ t("alert(1)", "4", false);
 t("1+", "1", false);
 t("", "1", false);
 
+// Romanian-style inputs: set membership, "și"/";" separators, plus-minus
+t("x∈{1,3}", "1,3", true);
+t("a ∈ {-2/3, -1/2}", "-2/3,-1/2", true);
+t("x in (3,inf)", "(3,inf)", true);
+t("1 și 3", "1,3", true);
+t("1; 3", "1,3", true);
+t("±2", "-2,2", true);
+t("+-2", "-2,2", true);
+t("1±sqrt(2)", "1-sqrt(2),1+sqrt(2)", true);
+t("±2", "2", false);
+
 console.log(fail ? fail + " of " + n + " failed" : "all ok (" + n + " checks)");
 process.exit(fail ? 1 : 0);
