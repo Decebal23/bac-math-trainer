@@ -20,7 +20,9 @@
    "statement": "Calculați produsul $f(-1)f(0)f(1)$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+2$.",
    "kind": "answer",
    "answer": "0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "$f(-1)=0$, so the product $f(-1)f(0)f(1)$ is $0$ regardless of the other values.",
    "barem": "3p: f(-1)=0; 2p: f(-1)f(0)f(1)=0",
    "trap": "Computing $f(0)=2$ and $f(1)=4$ and stopping, without seeing that $f(-1)=0$ kills the product."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(x^2-6x+6\\right)=\\log_3 1$.",
    "kind": "answer",
    "answer": "S=\\{1,5\\}",
-   "accepted": ["1,5"],
+   "accepted": [
+    "1,5"
+   ],
    "solution": "Since $\\log_3 1=0$ and the logarithm is injective, $x^2-6x+6=1$, i.e. $x^2-6x+5=0$. So $x=1$ or $x=5$, and both give a positive argument.",
    "barem": "2p: x^2-6x+6=1 <=> x^2-6x+5=0; 3p: x=1 or x=5, verified",
    "trap": "Forgetting the domain condition or solving $x^2-6x+6=0$ instead of $=1$."
@@ -42,7 +46,9 @@
    "statement": "Determinați câte numere naturale pare, de trei cifre distincte, se pot forma cu cifrele $5$, $7$, $8$ și $9$.",
    "kind": "answer",
    "answer": "6",
-   "accepted": ["6"],
+   "accepted": [
+    "6"
+   ],
    "solution": "The number is even, so its units digit must be $8$. The tens and hundreds digits are chosen from $\\{5,7,9\\}$ with distinct digits: $3\\cdot2=6$ ways.",
    "barem": "2p: units digit 8; 3p: 3·2·1=6 numbers",
    "trap": "Allowing an even digit other than $8$ in the units position, which is not possible from the given digits."
@@ -53,7 +59,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$ și $B(1,2)$. Determinați ecuația dreptei $d$ care trece prin punctul $O$ și este paralelă cu dreapta $AB$.",
    "kind": "answer",
    "answer": "y=x",
-   "accepted": ["y=x"],
+   "accepted": [
+    "y=x"
+   ],
    "solution": "The slope of $AB$ is $\\frac{2-0}{1-(-1)}=1$. A line through $O(0,0)$ with slope $1$ is $y=x$.",
    "barem": "3p: m_AB=1 and m_d=m_AB=1; 2p: d: y=x",
    "trap": "Using $A$ instead of $O$ as the point through which $d$ passes."
@@ -97,7 +105,9 @@
    "statement": "Determinați numărul real $a$, $a\\neq-1$, știind că $A\\left(\\frac{1}{1\\cdot2}\\right)A\\left(\\frac{1}{2\\cdot3}\\right)\\cdot\\ldots\\cdot A\\left(\\frac{1}{2016\\cdot2017}\\right)=A\\left(\\frac{a}{a+1}\\right)$.",
    "kind": "answer",
    "answer": "a=2016",
-   "accepted": ["2016"],
+   "accepted": [
+    "2016"
+   ],
    "solution": "By part b the product equals $A(s)$ with $s=\\sum_{k=1}^{2016}\\frac{1}{k(k+1)}$. The sum telescopes to $1-\\frac{1}{2017}=\\frac{2016}{2017}$. So $\\frac{a}{a+1}=\\frac{2016}{2017}$, which gives $a=2016$.",
    "barem": "3p: product = A(sum of 1/(k(k+1))) telescoped to A(2016/2017); 2p: A(2016/2017)=A(a/(a+1)) <=> a=2016",
    "trap": "Ending the telescoping sum at $\\frac{1}{2016}$ or $\\frac{2017}{2016}$ instead of $\\frac{2016}{2017}$."
@@ -108,7 +118,9 @@
    "statement": "Determinați numărul real $m$, știind că $f(1)=0$.",
    "kind": "answer",
    "answer": "m=-3",
-   "accepted": ["-3"],
+   "accepted": [
+    "-3"
+   ],
    "solution": "$f(1)=1^4+m\\cdot1^2+2=3+m=0$, so $m=-3$.",
    "barem": "2p: f(1)=0 <=> 1^4+m·1^2+2=0; 3p: m=-3",
    "trap": "Arithmetic slip writing $1+m+2=0$ and getting $m=-3$ by luck, or $m=3$ from a sign error."
@@ -130,7 +142,10 @@
    "statement": "Pentru $m=3$, descompuneți polinomul $f$ în factori ireductibili în $\\mathbb{R}[X]$.",
    "kind": "answer",
    "answer": "f=(X^2+1)(X^2+2)",
-   "accepted": ["(X^2+1)(X^2+2)"],
+   "accepted": [
+    "(X^2+1)(X^2+2)",
+    "(X^2+2)(X^2+1)"
+   ],
    "solution": "For $m=3$, $f=X^4+3X^2+2$. Factor by grouping: $X^4+3X^2+2=(X^2+1)(X^2+2)$. Both $X^2+1$ and $X^2+2$ have real coefficients, degree $2$, and no real roots, so they are irreducible in $\\mathbb{R}[X]$.",
    "barem": "3p: f=(X^2+1)(X^2+2); 2p: both factors have real coefficients, degree 2 and no real roots, hence irreducible",
    "trap": "Stopping at the factorisation without justifying that each factor is irreducible over $\\mathbb{R}$."
@@ -152,7 +167,9 @@
    "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=x",
-   "accepted": ["y=x"],
+   "accepted": [
+    "y=x"
+   ],
    "solution": "$f(0)=0$ and $f'(0)=\\frac{1}{1\\cdot1}=1$. The tangent is $y-0=1\\cdot(x-0)$, so $y=x$.",
    "barem": "2p: f(0)=0, f'(0)=1; 3p: y=x",
    "trap": "Using $f'(0)=0$ because $f(0)=0$, or the wrong point."

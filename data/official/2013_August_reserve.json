@@ -9,7 +9,9 @@
    "statement": "Calculați suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\\geq 1}$, dacă $a_1=2$ și $a_3=8$.",
    "kind": "answer",
    "answer": "S_3=15",
-   "accepted": ["15"],
+   "accepted": [
+    "15"
+   ],
    "solution": "$S_3=\\frac{(a_1+a_3)\\cdot 3}{2}=\\frac{(2+8)\\cdot 3}{2}=15$.",
    "barem": "3p: $S_3=\\frac{(a_1+a_3)\\cdot 3}{2}$; 2p: $S_3=15$",
    "trap": "Using $a_2$ wrongly or dividing by 3 instead of 2 in the sum formula."
@@ -20,7 +22,10 @@
    "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-4x+2$.",
    "kind": "answer",
    "answer": "V(2,-2)",
-   "accepted": ["(2,-2)"],
+   "accepted": [
+    "(2,-2)",
+    "2,-2"
+   ],
    "solution": "$x_V=-\\frac{b}{2a}=\\frac{4}{2}=2$. Then $y_V=f(2)=4-8+2=-2$.",
    "barem": "2p: $x_V=2$; 3p: $y_V=-2$",
    "trap": "Sign error in $x_V=-\\frac{b}{2a}$ when $b$ is negative."
@@ -31,7 +36,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3 x=\\log_3(4-x)$.",
    "kind": "answer",
    "answer": "x=2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "Both logarithms have base 3, so $x=4-x$ with $x>0$ and $4-x>0$. This gives $x=2$, which satisfies both conditions.",
    "barem": "3p: $x=4-x$; 2p: $x=2$ (verified)",
    "trap": "Forgetting to check the domain conditions $x>0$ and $4-x>0$."
@@ -42,7 +49,9 @@
    "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, produsul cifrelor acestuia să fie egal cu 4.",
    "kind": "answer",
    "answer": "p=\\frac{1}{30}",
-   "accepted": ["1/30"],
+   "accepted": [
+    "1/30"
+   ],
    "solution": "Two-digit numbers with digit product 4 are $14$, $22$ and $41$, so there are 3 favourable cases. There are $90$ two-digit numbers, hence $p=\\frac{3}{90}=\\frac{1}{30}$.",
    "barem": "2p: 3 favourable cases (14, 22, 41); 1p: 90 possible cases; 2p: $p=\\frac{1}{30}$",
    "trap": "Missing one of the three numbers, for example 41 or 14."
@@ -53,7 +62,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,1)$ și $B(4,1)$. Determinați coordonatele punctului $M$ știind că $\\overrightarrow{AM}=\\frac{1}{3}\\overrightarrow{AB}$.",
    "kind": "answer",
    "answer": "M(2,1)",
-   "accepted": ["(2,1)"],
+   "accepted": [
+    "(2,1)",
+    "2,1"
+   ],
    "solution": "$\\overrightarrow{AB}=3\\vec{i}$, so $\\overrightarrow{AM}=\\vec{i}$. With $\\overrightarrow{AM}=(x_M-1)\\vec{i}+(y_M-1)\\vec{j}$, we get $x_M=2$ and $y_M=1$.",
    "barem": "2p: $\\overrightarrow{AB}=3\\vec{i}$ and $\\overrightarrow{AM}=(x_M-1)\\vec{i}+(y_M-1)\\vec{j}$; 3p: $x_M=2$, $y_M=1$",
    "trap": "Using $\\overrightarrow{AM}=\\overrightarrow{AB}/3$ as if it were $M=B/3$ (coordinates are not scaled directly)."
@@ -75,7 +87,9 @@
    "statement": "Calculați $\\det\\left(A(-1)\\right)$.",
    "kind": "answer",
    "answer": "-16",
-   "accepted": ["-16"],
+   "accepted": [
+    "-16"
+   ],
    "solution": "$A(-1)=\\begin{pmatrix} 2 & 2 & 0 \\\\ 2 & 0 & 2 \\\\ 0 & 2 & 2 \\end{pmatrix}$. Its determinant is $0+0+0-0-8-8=-16$ (Sarrus rule).",
    "barem": "2p: matrix $A(-1)$ and Sarrus setup; 3p: $\\det(A(-1))=-16$",
    "trap": "Sign errors in the Sarrus expansion (the two products $-8$ are subtracted)."
@@ -97,7 +111,9 @@
    "statement": "Determinați numerele reale $m$ pentru care $\\det\\left(A(m)\\right)=0$.",
    "kind": "answer",
    "answer": "m=-5 \\text{ sau } m=1",
-   "accepted": ["-5,1"],
+   "accepted": [
+    "-5,1"
+   ],
    "solution": "Expanding gives $\\det(A(m))=-(m+5)(m-1)^2$. The determinant is zero exactly when $m=-5$ or $m=1$.",
    "barem": "3p: $\\det(A(m))=-(m+5)(m-1)^2$; 2p: $m=-5$ sau $m=1$",
    "trap": "Missing the double root $m=1$ or getting the sign of the root $m=-5$ wrong."
@@ -130,7 +146,9 @@
    "statement": "Calculați $1\\circ 2\\circ 3\\circ\\ldots\\circ 2012\\circ 2013$.",
    "kind": "answer",
    "answer": "2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "By II.2b, $2$ is absorbing: $y\\circ 2=2$ for any $y$. The product contains $2$ as a factor, so $1\\circ 2\\circ 3\\circ\\ldots\\circ 2013=2$.",
    "barem": "3p: $(1\\circ 2)\\circ 3\\circ\\ldots=2\\circ(3\\circ\\ldots)$ using associativity; 2p: result $2$",
    "trap": "Trying to compute the long product term by term instead of using the absorbing element $2$."
@@ -152,7 +170,9 @@
    "statement": "Calculați $\\lim_{x\\to 0}\\frac{f(x)-f(0)}{x}$.",
    "kind": "answer",
    "answer": "0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "The limit is the definition of $f'(0)$. From III.1a, $f'(0)=\\frac{0}{1}=0$.",
    "barem": "3p: limit identified as $f'(0)$; 2p: $f'(0)=0$",
    "trap": "Computing $f(0)$ wrongly (it is $-1$) and then subtracting it incorrectly."
@@ -163,7 +183,9 @@
    "statement": "Calculați $\\lim_{x\\to+\\infty}\\left(\\frac{x+1}{x-1}\\right)^{f(x)}$.",
    "kind": "answer",
    "answer": "e^2",
-   "accepted": ["e^2"],
+   "accepted": [
+    "e^2"
+   ],
    "solution": "Write $\\frac{x+1}{x-1}=1+\\frac{2}{x-1}$. Then $\\left(1+\\frac{2}{x-1}\\right)^{\\frac{x-1}{2}}\\to e$, and the exponent $f(x)\\cdot\\frac{2}{x-1}\\to 2$ as $x\\to+\\infty$, since $f(x)\\sim x$. The limit is $e^2$.",
    "barem": "1p: $\\lim_{x\\to+\\infty}\\frac{x+1}{x-1}=1$; 2p: rewriting as $\\left(1+\\frac{2}{x-1}\\right)^{\\frac{x-1}{2}\\cdot\\frac{2f(x)}{x-1}}$; 2p: result $e^2$",
    "trap": "Forgetting that the exponent $f(x)$ tends to infinity, so the classical $1^\\infty$ limit must be computed with the exponent $\\frac{2f(x)}{x-1}$."

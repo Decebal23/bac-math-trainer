@@ -9,7 +9,9 @@
    "statement": "Determinați partea reală a numărului complex $\\left(\\sqrt{3}+i\\right)^6$.",
    "kind": "answer",
    "answer": "-64",
-   "accepted": ["-64"],
+   "accepted": [
+    "-64"
+   ],
    "solution": "Write $\\sqrt{3}+i=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)$. By de Moivre, $z^6=2^6\\left(\\cos\\pi+i\\sin\\pi\\right)=-64$. The real part is $-64$.",
    "barem": "2p: trigonometric form $z=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)$; 3p: $z^6=2^6(\\cos\\pi+i\\sin\\pi)$ and $\\operatorname{Re}z^6=-64$",
    "trap": "Expanding the binomial directly and dropping a sign of the $i^k$ terms."
@@ -20,7 +22,9 @@
    "statement": "Se consideră funcția $f:(0,\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{\\sqrt[3]{x}}$. Calculați $(f\\circ f)(512)$.",
    "kind": "answer",
    "answer": "2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "$f(512)=\\frac{1}{\\sqrt[3]{512}}=\\frac{1}{8}$. Then $(f\\circ f)(512)=f\\left(\\frac{1}{8}\\right)=\\frac{1}{\\sqrt[3]{1/8}}=\\frac{1}{1/2}=2$.",
    "barem": "2p: $f(512)=\\frac{1}{8}$; 3p: $(f\\circ f)(512)=f\\left(\\frac{1}{8}\\right)=2$",
    "trap": "Computing $f(512)$ as $\\frac{1}{512}$ or using a square root instead of a cube root."
@@ -31,7 +35,7 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\cos 2x+\\sin x=0$.",
    "kind": "answer",
    "answer": "S=\\left\\{\\frac{\\pi}{2}+2k\\pi \\mid k\\in\\mathbb{Z}\\right\\}\\cup\\left\\{(-1)^{k+1}\\frac{\\pi}{6}+k\\pi \\mid k\\in\\mathbb{Z}\\right\\}",
-   "accepted": ["pi/2+2k*pi,(-1)^(k+1)*pi/6+k*pi", "x=pi/2+2k*pi,x=(-1)^(k+1)*pi/6+k*pi"],
+   "accepted": [],
    "solution": "Use $\\cos 2x=1-2\\sin^2 x$ to get $2\\sin^2 x-\\sin x-1=0$, so $\\sin x=-\\frac{1}{2}$ or $\\sin x=1$. The case $\\sin x=1$ gives $x=\\frac{\\pi}{2}+2k\\pi$. The case $\\sin x=-\\frac{1}{2}$ gives $x=(-1)^{k+1}\\frac{\\pi}{6}+k\\pi$.",
    "barem": "3p: equation $2\\sin^2x-\\sin x-1=0$ with solutions $\\sin x=-\\frac{1}{2}$ and $\\sin x=1$; 2p: $x=\\frac{\\pi}{2}+2k\\pi$ and $x=(-1)^{k+1}\\frac{\\pi}{6}+k\\pi$, $k\\in\\mathbb{Z}$",
    "trap": "Using $\\cos 2x=\\cos^2 x-\\sin^2 x$ inconsistently, or losing the $(-1)^{k+1}$ pattern in the second family."
@@ -39,10 +43,12 @@
   "I.4": {
    "category": "Combinatorics and probability",
    "stem": "",
-   "statement": "Se consideră mulțimea $M=\\{0,1,2,3,4,5\\}$. Determinați numărul triplelor $(a,b,c)$ cu proprietatea că $a,b,c\\in M$ și $a<b<c$.",
+   "statement": "Se consideră mulțimea $M=\\{0,1,2,3,4,5\\}$. Determinați numărul tripletelor $(a,b,c)$ cu proprietatea că $a,b,c\\in M$ și $a<b<c$.",
    "kind": "answer",
    "answer": "20",
-   "accepted": ["20"],
+   "accepted": [
+    "20"
+   ],
    "solution": "A triple with $a<b<c$ is determined by choosing a 3-element subset of $M$. So the count is $C_6^3=\\frac{6!}{3!\\,3!}=20$.",
    "barem": "3p: the triples correspond to 3-element subsets of $M$; 2p: $C_6^3=20$",
    "trap": "Counting ordered triples ($6^3$ or $A_6^3$) instead of strictly increasing ones."
@@ -53,7 +59,10 @@
    "statement": "Calculați distanța dintre dreptele paralele de ecuații $x+2y=6$ și $2x+4y=11$.",
    "kind": "answer",
    "answer": "\\frac{\\sqrt{5}}{10}",
-   "accepted": ["sqrt(5)/10", "1/sqrt(20)"],
+   "accepted": [
+    "sqrt(5)/10",
+    "1/sqrt(20)"
+   ],
    "solution": "Point $A(0,3)$ lies on $x+2y=6$. The distance from $A$ to $2x+4y-11=0$ is $\\frac{|2\\cdot0+4\\cdot3-11|}{\\sqrt{2^2+4^2}}=\\frac{1}{\\sqrt{20}}=\\frac{\\sqrt{5}}{10}$.",
    "barem": "2p: $A(0,3)$ lies on the first line; 3p: $d=\\frac{|2\\cdot0+4\\cdot3-11|}{\\sqrt{2^2+4^2}}=\\frac{1}{\\sqrt{20}}=\\frac{\\sqrt{5}}{10}$",
    "trap": "Forgetting to normalise the second equation so that its coefficients match $x+2y$ before taking the distance formula."
@@ -64,7 +73,9 @@
    "statement": "Paralelogramul $ABCD$ are $AB=1$, $BC=2$ și $m(\\angle BAD)=60^\\circ$. Calculați produsul scalar $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}$.",
    "kind": "answer",
    "answer": "5",
-   "accepted": ["5"],
+   "accepted": [
+    "5"
+   ],
    "solution": "Write $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$. Then $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+|\\overrightarrow{AD}|^2$. Here $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=1\\cdot2\\cos60^\\circ=1$ and $|\\overrightarrow{AD}|^2=4$, so the result is $5$.",
    "barem": "3p: $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+\\overrightarrow{AD}^2$; 1p: $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=1$; 1p: result $1+2^2=5$",
    "trap": "Using $AD=1$ instead of $BC=2$ for the length of $\\overrightarrow{AD}$."
@@ -86,7 +97,10 @@
    "statement": "Rezolvați sistemul în cazul în care este compatibil determinat.",
    "kind": "answer",
    "answer": "(x,y,z)=(0,1,0)",
-   "accepted": ["0,1,0", "(0,1,0)"],
+   "accepted": [
+    "0,1,0",
+    "(0,1,0)"
+   ],
    "solution": "If the system is Cramer ($\\Delta\\neq0$), it has a unique solution. Check $(x,y,z)=(0,1,0)$: the three equations become $b=b$, $a=a$, $c=c$. So this is the solution.",
    "barem": "3p: $(0,1,0)$ satisfies the system; 2p: since the solution is unique, it is the required solution",
    "trap": "Solving by Cramer's rule with the wrong column replaced, leading to sign or index errors."
@@ -108,7 +122,9 @@
    "statement": "Determinați numărul elementelor mulțimii $G$.",
    "kind": "answer",
    "answer": "64",
-   "accepted": ["64"],
+   "accepted": [
+    "64"
+   ],
    "solution": "Each of $a,b,c$ takes one of 4 values in $\\mathbb{Z}_4$, and different triples give different matrices. So $|G|=4^3=64$.",
    "barem": "3p: each of $a,b,c$ has 4 possible values; 2p: $4^3=64$ matrices",
    "trap": "Forgetting that $a,b,c$ are independent, or using $\\mathbb{Z}$ instead of $\\mathbb{Z}_4$."
@@ -118,8 +134,8 @@
    "stem": "Se consideră mulțimea $G=\\left\\{\\begin{pmatrix} a & b \\\\ \\hat{0} & c \\end{pmatrix} \\mid a,b,c\\in\\mathbb{Z}_4\\right\\}$.",
    "statement": "Dați un exemplu de matrice $A\\in G$ cu proprietatea că $\\det A\\neq\\hat{0}$ și $\\det A^2=\\hat{0}$.",
    "kind": "answer",
-   "answer": "A=\\begin{pmatrix} \\hat{1} & \\hat{0} \\\\ \\hat{0} & \\hat{2} \\end{pmatrix}",
-   "accepted": ["[[1,0],[0,2]]", "1 0 0 2"],
+   "answer": "\\text{exemplu: }A=\\begin{pmatrix} \\hat{1} & \\hat{0} \\\\ \\hat{0} & \\hat{2} \\end{pmatrix}",
+   "accepted": [],
    "solution": "Take $A=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat2\\end{pmatrix}\\in G$. Then $\\det A=\\hat2\\neq\\hat0$, and $A^2=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat0\\end{pmatrix}$, so $\\det A^2=\\hat0$.",
    "barem": "3p: $A=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat2\\end{pmatrix}$; 2p: $\\det A=\\hat2$ and $\\det A^2=\\hat0$",
    "trap": "Choosing a matrix with $\\det A=\\hat0$ in $\\mathbb{Z}_4$, which fails the first condition."
@@ -130,7 +146,9 @@
    "statement": "Determinați numărul soluțiilor ecuației $X^2=\\begin{pmatrix} \\hat{1} & \\hat{0} \\\\ \\hat{0} & \\hat{0} \\end{pmatrix}$, $X\\in G$.",
    "kind": "answer",
    "answer": "4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "For $X=\\begin{pmatrix}a&b\\\\\\hat0&c\\end{pmatrix}$, $X^2=\\begin{pmatrix}a^2&b(a+c)\\\\\\hat0&c^2\\end{pmatrix}$. The equation becomes $a^2=\\hat1$, $b(a+c)=\\hat0$, $c^2=\\hat0$. This gives $a\\in\\{\\hat1,\\hat3\\}$, $c\\in\\{\\hat0,\\hat2\\}$, $b=\\hat0$, so there are $2\\cdot2\\cdot1=4$ solutions.",
    "barem": "2p: $X^2=\\begin{pmatrix}a^2&b(a+c)\\\\\\hat0&c^2\\end{pmatrix}$; 1p: $a^2=\\hat1$, $b(a+c)=\\hat0$, $c^2=\\hat0$; 2p: $a\\in\\{\\hat1,\\hat3\\}$, $c\\in\\{\\hat0,\\hat2\\}$, $b=\\hat0$, so 4 solutions",
    "trap": "Forgetting the constraint $b(a+c)=\\hat0$, which forces $b=\\hat0$ in this case."
@@ -141,7 +159,9 @@
    "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=x",
-   "accepted": ["y=x"],
+   "accepted": [
+    "y=x"
+   ],
    "solution": "Compute $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$. Then $n=\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)$. Since $f(x)-x=\\frac{1}{x+1}\\to0$, we get $n=0$. So the oblique asymptote is $y=x$.",
    "barem": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=1$; 3p: $\\lim_{x\\to\\infty}(f(x)-x)=0$, so the asymptote is $y=x$",
    "trap": "Stopping after finding $m$ and forgetting to compute the intercept $n$."
@@ -152,7 +172,9 @@
    "statement": "Calculați $f'(x)$, $x\\in\\mathbb{R}\\setminus\\{-1\\}$.",
    "kind": "answer",
    "answer": "f'(x)=\\frac{x^2+2x}{(x+1)^2}",
-   "accepted": ["(x^2+2x)/(x+1)^2"],
+   "accepted": [
+    "(x^2+2x)/(x+1)^2"
+   ],
    "solution": "By the quotient rule, $f'(x)=\\frac{(2x+1)(x+1)-(x^2+x+1)}{(x+1)^2}$. The numerator expands to $x^2+2x$, so $f'(x)=\\frac{x^2+2x}{(x+1)^2}$.",
    "barem": "3p: quotient rule $\\frac{(2x+1)(x+1)-(x^2+x+1)}{(x+1)^2}$; 2p: simplified $\\frac{x^2+2x}{(x+1)^2}$",
    "trap": "Expanding $(2x+1)(x+1)$ incorrectly, which gives the wrong numerator."
@@ -174,7 +196,9 @@
    "statement": "Calculați $\\int_0^\\pi f_2(x)\\,dx$.",
    "kind": "answer",
    "answer": "2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "Here $f_2(x)=|\\sin 2x|$. Split at $\\frac{\\pi}{2}$: $\\int_0^\\pi|\\sin 2x|\\,dx=\\int_0^{\\pi/2}\\sin 2x\\,dx-\\int_{\\pi/2}^{\\pi}\\sin 2x\\,dx$. Each piece equals $1$, so the total is $2$.",
    "barem": "2p: $\\int_0^\\pi|\\sin 2x|\\,dx=\\int_0^{\\pi/2}\\sin 2x\\,dx-\\int_{\\pi/2}^{\\pi}\\sin 2x\\,dx$; 2p: primitive $\\frac{-\\cos 2x}{2}$ evaluated; 1p: $I=2$",
    "trap": "Forgetting the minus sign on the interval where $\\sin 2x<0$, $x\\in(\\frac{\\pi}{2},\\pi)$."

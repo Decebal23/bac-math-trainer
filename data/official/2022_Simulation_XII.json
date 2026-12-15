@@ -20,7 +20,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+4x+m$, unde $m$ este număr real. Determinați valorile reale ale lui $m$ pentru care $f(x)>0$, pentru orice număr real $x$.",
    "kind": "answer",
    "answer": "m\\in(4,+\\infty)",
-   "accepted": ["(4,inf)"],
+   "accepted": [
+    "(4,inf)"
+   ],
    "solution": "$f(x)>0$ for all real x requires the parabola to have no real roots and open upward: $\\Delta=16-4m<0$, so $m>4$.",
    "barem": "3p: $\\Delta<0$ and $\\Delta=16-4m$; 2p: $16-4m<0$, $m\\in(4,+\\infty)$",
    "trap": "Using $\\Delta\\le 0$ instead of strict inequality, which wrongly includes $m=4$."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $1+2\\log_2\\sqrt{x-2}=\\log_2 x$.",
    "kind": "answer",
    "answer": "x=4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "Domain: $x>2$. Then $1+\\log_2(x-2)=\\log_2 x$, so $\\log_2\\frac{x}{x-2}=1$, giving $\\frac{x}{x-2}=2$ and $x=4$, which satisfies $x>2$.",
    "barem": "3p: $1+\\log_2(x-2)=\\log_2 x$, deci $\\log_2\\frac{x}{x-2}=1$, de unde $\\frac{x}{x-2}=2$; 2p: $x=4$, care convine",
    "trap": "Forgetting the domain $x>2$ from $\\sqrt{x-2}$, or misplacing the factor 2 in $2\\log_2\\sqrt{x-2}$."
@@ -42,7 +46,9 @@
    "statement": "Se consideră mulțimea $A$, a numerelor naturale de două cifre. Calculați probabilitatea ca, alegând un număr din mulțimea $A$, acesta să aibă exact doi multipli în mulțimea $A$.",
    "kind": "answer",
    "answer": "p=\\frac{8}{45}",
-   "accepted": ["8/45"],
+   "accepted": [
+    "8/45"
+   ],
    "solution": "$A$ has 90 elements. A number $n$ has exactly two multiples in $A$ iff $2n\\le 99<3n$, i.e. $34\\le n\\le 49$: 16 numbers. So $p=\\frac{16}{90}=\\frac{8}{45}$.",
    "barem": "2p: 90 de cazuri posibile; 3p: $2n\\le 99<3n$, 16 cazuri favorabile (34,...,49), $p=\\frac{16}{90}=\\frac{8}{45}$",
    "trap": "Using $2n\\le 99$ only, or counting the boundary values incorrectly (answer range is 34 to 49 inclusive)."
@@ -53,7 +59,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-2,-2)$, $B(3,1)$ și $M(2,4)$. Determinați coordonatele punctului $N$, știind că patrulaterul $ABMN$ este paralelogram.",
    "kind": "answer",
    "answer": "N(-3,1)",
-   "accepted": ["(-3,1)"],
+   "accepted": [
+    "(-3,1)",
+    "-3,1"
+   ],
    "solution": "In parallelogram ABMN the diagonals are AM and BN, so they share a midpoint. The midpoint of AM is $P(0,1)$. Then $N=2P-B=(0-3,\\,2-1)=(-3,1)$.",
    "barem": "2p: $P(0,1)$ midpoint of $AM$; 3p: segments $AM$ and $BN$ have the same midpoint, so $N(-3,1)$",
    "trap": "Assuming AB and MN are the diagonals instead of AM and BN."
@@ -152,7 +161,9 @@
    "statement": "Determinați ecuația asimptotei oblice spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=x",
-   "accepted": ["y=x"],
+   "accepted": [
+    "y=x"
+   ],
    "solution": "$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\frac{\\sqrt{x^4+16}}{x^2}=1$. Also $\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}\\frac{\\sqrt{x^4+16}-x^2}{x}=\\lim\\frac{16}{x(\\sqrt{x^4+16}+x^2)}=0$. So the oblique asymptote is $y=x$.",
    "barem": "2p: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$; 3p: $n=\\lim_{x\\to+\\infty}(f(x)-x)=0$, so $y=x$",
    "trap": "Computing $\\lim (f(x)-x)$ with a wrong rationalization, e.g. dropping the $x^2$ term."
@@ -163,7 +174,9 @@
    "statement": "Determinați valorile reale ale lui $m$ pentru care ecuația $f(x)+f\\left(\\frac{4}{x}\\right)=m$ are exact două soluții.",
    "kind": "answer",
    "answer": "m\\in\\left(4\\sqrt{2},+\\infty\\right)",
-   "accepted": ["(4sqrt(2),inf)"],
+   "accepted": [
+    "(4sqrt(2),inf)"
+   ],
    "solution": "For $x>0$, $f(4/x)=f(x)$, so $g(x)=f(x)+f(4/x)=2f(x)$. $f'(x)<0$ on $(0,2)$ and $f'(x)>0$ on $(2,+\\infty)$, so g decreases on $(0,2)$ and increases on $(2,+\\infty)$, with $g(2)=4\\sqrt{2}$, $g\\to+\\infty$ at both ends. The equation $g(x)=m$ has exactly two solutions iff $m\\in(4\\sqrt{2},+\\infty)$.",
    "barem": "2p: $f'(x)=0\\Leftrightarrow x=2$, sign of $f'$ on $(0,2)$ and $(2,+\\infty)$; 3p: $g(x)=2f(x)$, $g(2)=4\\sqrt{2}$, limits at $0$ and $+\\infty$ are $+\\infty$, so $m\\in(4\\sqrt{2},+\\infty)$",
    "trap": "Using $g(x)=f(x)+f(4/x)$ without simplifying, which hides the monotonicity argument."
@@ -196,7 +209,9 @@
    "statement": "Determinați numărul real $a$ pentru care $\\int_0^1\\frac{x^3}{\\sqrt{e^xf(x)}}dx=\\frac{a-\\sqrt{2}}{3}$.",
    "kind": "answer",
    "answer": "a=2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "$\\sqrt{e^xf(x)}=\\sqrt{x^2+1}$, so the integral is $\\int_0^1\\frac{x^3}{\\sqrt{x^2+1}}dx$. Substitute $t=x^2+1$, $x\\,dx=\\frac{dt}{2}$: $\\frac{1}{2}\\int_1^2\\left(\\sqrt{t}-\\frac{1}{\\sqrt{t}}\\right)dt=\\frac{1}{2}\\left.\\left(\\frac{2}{3}t\\sqrt{t}-2\\sqrt{t}\\right)\\right|_1^2=\\frac{2-\\sqrt{2}}{3}$, so $a=2$.",
    "barem": "3p: $\\frac{1}{2}\\int_0^1(x^2+1)'\\cdot\\left(\\sqrt{x^2+1}-\\frac{1}{\\sqrt{x^2+1}}\\right)dx$ and its antiderivative; 2p: value $\\frac{2-\\sqrt{2}}{3}$, so $a=2$",
    "trap": "Losing the $-\\frac{1}{\\sqrt{x^2+1}}$ term when splitting $\\frac{x^3}{\\sqrt{x^2+1}}$."

@@ -9,7 +9,9 @@
    "statement": "Se consideră numărul complex $z=1+i$. Calculați $z^2$.",
    "kind": "answer",
    "answer": "z^2=2i",
-   "accepted": ["2i"],
+   "accepted": [
+    "2i"
+   ],
    "solution": "$z^2=(1+i)^2=1+2i+i^2=1+2i-1=2i$.",
    "barem": "2p: $(1+i)^2=1+2i+i^2$; 3p: $z^2=2i$",
    "trap": "Forgetting $i^2=-1$ and keeping $1+2i+i^2$ as the answer."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x-3)=\\log_2(x+1)$.",
    "kind": "answer",
    "answer": "x=4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "The domain needs $2x-3>0$ and $x+1>0$. Equal logarithms with base 2 give $2x-3=x+1$, so $x=4$. Check: $\\log_2 5=\\log_2 5$.",
    "barem": "2p: $2x-3=x+1$; 3p: $x=4$, care verifică ecuația",
    "trap": "Not checking the domain, or solving $2x-3=x+1$ incorrectly."
@@ -42,7 +46,10 @@
    "statement": "Calculați probabilitatea ca alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie impar.",
    "kind": "answer",
    "answer": "\\frac{1}{2}",
-   "accepted": ["1/2", "0.5"],
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
    "solution": "There are $90$ two-digit natural numbers ($10$ to $99$). Of these, $45$ are odd, since they alternate with the even ones. So $p=\\frac{45}{90}=\\frac{1}{2}$.",
    "barem": "2p: sunt 45 de numere impare de două cifre; 1p: sunt 90 de numere de două cifre; 2p: $p=\\frac{45}{90}=\\frac{1}{2}$",
    "trap": "Counting the number $0$ or miscounting the total as $100$."
@@ -86,7 +93,9 @@
    "statement": "Determinați numerele reale $m$ știind că $\\det(A(m))=0$.",
    "kind": "answer",
    "answer": "m\\in\\{0,2\\}",
-   "accepted": ["0,2"],
+   "accepted": [
+    "0,2"
+   ],
    "solution": "$\\det A(m)=m^2-2m$, computed by expansion. Setting it to zero gives $m(m-2)=0$, so $m\\in\\{0,2\\}$.",
    "barem": "3p: $\\det(A(m))=m^2-2m$; 2p: $m^2-2m=0\\Leftrightarrow m_1=0$ și $m_2=2$",
    "trap": "Recovering only one root of $m^2-2m=0$."
@@ -97,7 +106,9 @@
    "statement": "Determinați numerele reale $a$ astfel încât $A(a)\\cdot A(a)-A(a^2)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 5 & -5 \\\\ 1 & -5 & 5 \\end{pmatrix}$.",
    "kind": "answer",
    "answer": "a=-1",
-   "accepted": ["-1"],
+   "accepted": [
+    "-1"
+   ],
    "solution": "Compute $A(a)\\cdot A(a)=\\begin{pmatrix} 3 & a+3 & a+3 \\\\ a+3 & a^2+5 & 4a+1 \\\\ a+3 & 4a+1 & a^2+5 \\end{pmatrix}$ and $A(a^2)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & a^2 & 2 \\\\ 1 & 2 & a^2 \\end{pmatrix}$. The difference has entry $(1,2)$ equal to $a+2$ and entry $(2,2)$ equal to $5$. Matching the target matrix gives $a+2=1$, so $a=-1$. Check: $4a-1=-5$.",
    "barem": "3p: $A(a)\\cdot A(a)$ și $A(a^2)$ calculate; 2p: diferența egală cu matricea dată $\\Leftrightarrow a=-1$",
    "trap": "Arithmetic errors in $A(a)\\cdot A(a)$, especially in the $(2,3)$ entry $4a+1$."
@@ -108,7 +119,9 @@
    "statement": "Calculați $1*3$.",
    "kind": "answer",
    "answer": "3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "$1*3=3\\cdot 1+3\\cdot 3-1\\cdot 3-6=3+9-3-6=3$.",
    "barem": "3p: $1*3=3\\cdot 1+3\\cdot 3-1\\cdot 3-6$; 2p: $1*3=3$",
    "trap": "Sign error when computing $-xy$."
@@ -130,7 +143,9 @@
    "statement": "Determinați numerele reale $x$ pentru care $\\underbrace{x*x*\\ldots*x}_{x\\text{ de }2014\\text{ ori}}=x$.",
    "kind": "answer",
    "answer": "x\\in\\{2,3\\}",
-   "accepted": ["2,3"],
+   "accepted": [
+    "2,3"
+   ],
    "solution": "By part b), the $2014$-fold composition is $3-(x-3)^{2014}$. Setting it equal to $x$ and writing $t=x-3$: $3-t^{2014}=t+3$, so $t+t^{2014}=0$, i.e. $t(1+t^{2013})=0$. Hence $t=0$ or $t^{2013}=-1$, which gives $t=-1$. So $x\\in\\{2,3\\}$.",
    "barem": "3p: $3-(x-3)^{2014}=x$; 2p: $x_1=3$ și $x_2=2$",
    "trap": "Missing the root $x=2$ (that is, $t=-1$) when solving $t+t^{2014}=0$."
@@ -152,7 +167,10 @@
    "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=0",
-   "accepted": ["y=0"],
+   "accepted": [
+    "y=0",
+    "0"
+   ],
    "solution": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-2}{x^2-4x+5}=0$ because the degree of the denominator is larger. So the horizontal asymptote toward $+\\infty$ is $y=0$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-2}{x^2-4x+5}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$",
    "trap": "Treating the asymptote as oblique, or stating it without computing the limit."
@@ -163,7 +181,7 @@
    "statement": "Determinați intervalele de monotonie ale funcției $f$.",
    "kind": "answer",
    "answer": "f \\text{ descrescătoare pe } (-\\infty,1] \\text{ și } [3,+\\infty),\\ f \\text{ crescătoare pe } [1,3]",
-   "accepted": ["(-inf,1],[3,inf) decreasing; [1,3] increasing"],
+   "accepted": [],
    "solution": "From $f'(x)=\\frac{(1-x)(x-3)}{(x^2-4x+5)^2}$ with the denominator positive, $f'(x)=0$ iff $x=1$ or $x=3$. $f'\\leq 0$ on $(-\\infty,1]$ and $[3,+\\infty)$, so $f$ is decreasing there. $f'\\geq 0$ on $[1,3]$, so $f$ is increasing there.",
    "barem": "2p: $f'(x)=0\\Leftrightarrow x_1=1$ și $x_2=3$; 1p: $f'\\leq 0$ pe $(-\\infty,1]$, $f$ descrescătoare; 1p: $f'\\geq 0$ pe $[1,3]$, $f$ crescătoare; 1p: $f'\\leq 0$ pe $[3,+\\infty)$, $f$ descrescătoare",
    "trap": "Giving the wrong monotonicity direction on one of the intervals."

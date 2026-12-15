@@ -20,7 +20,11 @@
    "statement": "Determinați valorile reale ale lui $m$ pentru care graficul funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+mx+4$ intersectează axa $Ox$ în două puncte distincte.",
    "kind": "answer",
    "answer": "m\\in(-\\infty,-4)\\cup(4,+\\infty)",
-   "accepted": ["(-inf,-4) U (4,inf)"],
+   "accepted": [
+    "(-inf,-4) U (4,inf)",
+    "(-inf,-4)U(4,inf)",
+    "R\\[-4,4]"
+   ],
    "solution": "The graph meets $Ox$ in two distinct points when $f(x)=0$ has two distinct real roots, so $\\Delta=m^2-16>0$. Hence $m\\in(-\\infty,-4)\\cup(4,+\\infty)$.",
    "barem": "2p: $f(x)=0$ has two distinct real solutions; 1p: $\\Delta=m^2-16>0$; 2p: $m\\in(-\\infty,-4)\\cup(4,+\\infty)$",
    "trap": "Writing $m^2>16$ as $m>4$ only, or using $\\Delta\\geq 0$ instead of $\\Delta>0$."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(2-x^2\\right)=\\log_2 x$.",
    "kind": "answer",
    "answer": "x=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Equal bases give $2-x^2=x$, i.e. $x^2+x-2=0$, with roots $x_1=1$ and $x_2=-2$. The domain requires $x>0$, so $x=-2$ is rejected and $x=1$ is the only solution.",
    "barem": "1p: $2-x^2=x$; 2p: $x_1=1$, $x_2=-2$; 2p: $x_1$ convine, $x_2$ nu convine",
    "trap": "Keeping $x=-2$ without checking $x>0$ for $\\log_2 x$."
@@ -42,7 +48,9 @@
    "statement": "Calculați probabilitatea ca, alegând la întâmplare una dintre submulțimile mulțimii $A=\\{1,2,3,4,5,6,7\\}$, aceasta să aibă cel mult un element.",
    "kind": "answer",
    "answer": "p=\\frac{1}{16}",
-   "accepted": ["1/16"],
+   "accepted": [
+    "1/16"
+   ],
    "solution": "Subsets with at most one element: the empty set and the 7 singletons, so $C_7^0+C_7^1=8$ favourable cases. The set $A$ has $2^7=128$ subsets, so $p=\\frac{8}{128}=\\frac{1}{16}$.",
    "barem": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: $C_7^0+C_7^1=8$ favourable; 1p: $2^7=128$ possible; 1p: $p=\\frac{1}{16}$",
    "trap": "Forgetting the empty set, which gives $7$ instead of $8$ favourable subsets."
@@ -53,7 +61,9 @@
    "statement": "Se consideră punctele $A$, $B$ și $C$ astfel încât $\\overrightarrow{AB}=\\vec{i}+6\\vec{j}$ și $\\overrightarrow{BC}=4\\vec{i}+6\\vec{j}$. Determinați lungimea segmentului $[AC]$.",
    "kind": "answer",
    "answer": "AC=13",
-   "accepted": ["13"],
+   "accepted": [
+    "13"
+   ],
    "solution": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=5\\vec{i}+12\\vec{j}$. So $AC=\\sqrt{5^2+12^2}=13$.",
    "barem": "3p: $\\overrightarrow{AC}=5\\vec{i}+12\\vec{j}$; 2p: $AC=\\sqrt{5^2+12^2}=13$",
    "trap": "Subtracting the two vectors instead of adding them."
@@ -75,7 +85,9 @@
    "statement": "Calculați $D(-1,2)$.",
    "kind": "answer",
    "answer": "14",
-   "accepted": ["14"],
+   "accepted": [
+    "14"
+   ],
    "solution": "$D(-1,2)=\\begin{vmatrix}-1&1&2\\\\2&-1&1\\\\1&2&-1\\end{vmatrix}=-1+1+8+2+2+2=14$ (Sarrus).",
    "barem": "1p: determinant set up; 3p: $D(-1,2)=-1+1+8+2+2+2$; 1p: $D(-1,2)=14$",
    "trap": "Sign errors in the Sarrus products that contain $-1$ entries."
@@ -86,7 +98,9 @@
    "statement": "Determinați numărul real $q$ pentru care matricea $A(2,q)$ are rangul egal cu $2$.",
    "kind": "answer",
    "answer": "q=-\\frac{1}{2}",
-   "accepted": ["-1/2"],
+   "accepted": [
+    "-1/2"
+   ],
    "solution": "$A(2,q)=\\begin{pmatrix}2&1&2\\\\2&2&1\\\\1&q&2\\end{pmatrix}$. The minor $\\begin{vmatrix}2&1\\\\2&2\\end{vmatrix}=2\\neq 0$, so the rank is at least 2. Rank exactly 2 requires $D(2,q)=0$, which gives $q=-\\frac{1}{2}$.",
    "barem": "1p: $A(2,q)$ written; 1p: minor $d=2\\neq 0$, so $\\text{rang}\\,A(2,q)\\geq 2$; 1p: rank $2 \\Rightarrow D(2,q)=0$; 2p: $q=-\\frac{1}{2}$",
    "trap": "Forgetting that rank $2$ needs $D(2,q)=0$, not merely a nonzero minor."
@@ -108,7 +122,9 @@
    "statement": "Determinați $m$ astfel încât restul împărțirii polinomului $f(X)$ la $X-1$ să fie egal cu $8$.",
    "kind": "answer",
    "answer": "m=-6",
-   "accepted": ["-6"],
+   "accepted": [
+    "-6"
+   ],
    "solution": "By the remainder theorem the remainder is $f(1)=1+1-m=2-m$. Setting $2-m=8$ gives $m=-6$.",
    "barem": "2p: $f(1)=2-m$; 2p: $f(1)=8$; 1p: $m=-6$",
    "trap": "Using $f(1)=1-m$ by forgetting the $X$ term contributes $1$."
@@ -130,7 +146,9 @@
    "statement": "În cazul $m=2$ determinați patru numere întregi $a,b,c,d$, cu $a>0$, astfel încât polinomul $g=aX^3+bX^2+cX+d$ să aibă rădăcinile $\\frac{1}{x_1},\\frac{1}{x_2},\\frac{1}{x_3}$.",
    "kind": "answer",
    "answer": "a=2,\\ b=-1,\\ c=0,\\ d=-1",
-   "accepted": ["2,-1,0,-1"],
+   "accepted": [
+    "2,-1,0,-1"
+   ],
    "solution": "For $m=2$, $f=X^3+X-2$ with roots $x_1,x_2,x_3$. The polynomial with roots $\\frac{1}{x_i}$ is $-2X^3+X^2+1$ (reverse of $f$). Multiplying by $-1$ gives $2X^3-X^2-1$, so $a=2$, $b=-1$, $c=0$, $d=-1$ (one valid example; $a>0$).",
    "barem": "2p: roots of $-2X^3+X^2+1$ are $\\frac{1}{x_i}$; 2p: $g=2X^3-X^2-1$ up to sign with $a>0$; 1p: one example $a=2,\\ b=-1,\\ c=0,\\ d=-1$",
    "trap": "Forgetting to reverse the polynomial (using $X^3+X-2$ directly) or choosing $a<0$."
@@ -141,7 +159,9 @@
    "statement": "Calculați $f'(0)$.",
    "kind": "answer",
    "answer": "0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "$f'(x)=e^x-1$ for all real $x$, so $f'(0)=e^0-1=0$.",
    "barem": "3p: $f'(x)=e^x-1$; 2p: $f'(0)=0$",
    "trap": "Writing $f'(x)=e^x-x$ (forgetting that the derivative of $-x$ is $-1$)."
@@ -174,7 +194,9 @@
    "statement": "Calculați aria suprafeței $S$.",
    "kind": "answer",
    "answer": "1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "On $\\left[0,\\frac{\\pi}{2}\\right]$, $f(x)=\\cos x\\geq 0$. So $A=\\int_0^{\\pi/2}\\cos x\\,dx=\\left.\\sin x\\right|_0^{\\pi/2}=1$.",
    "barem": "2p: $A=\\int_0^{\\pi/2}|f(x)|\\,dx=\\int_0^{\\pi/2}\\cos x\\,dx$; 3p: $=\\sin x\\big|_0^{\\pi/2}=1$",
    "trap": "Using $\\int_0^{\\pi/2}\\cos x\\,dx=\\cos$ at endpoints instead of $\\sin$ (or $-1$ as the answer)."
@@ -185,7 +207,9 @@
    "statement": "Calculați volumul corpului obținut prin rotația suprafeței $S$ în jurul axei $Ox$.",
    "kind": "answer",
    "answer": "\\frac{\\pi^2}{4}",
-   "accepted": ["pi^2/4"],
+   "accepted": [
+    "pi^2/4"
+   ],
    "solution": "$V=\\pi\\int_0^{\\pi/2}\\cos^2x\\,dx=\\frac{\\pi}{2}\\int_0^{\\pi/2}(1+\\cos 2x)\\,dx=\\frac{\\pi}{2}\\left.\\left(x+\\frac{1}{2}\\sin 2x\\right)\\right|_0^{\\pi/2}=\\frac{\\pi^2}{4}$.",
    "barem": "1p: $V=\\pi\\int_0^{\\pi/2}\\cos^2x\\,dx$; 4p: $\\frac{\\pi}{2}\\int_0^{\\pi/2}(1+\\cos 2x)\\,dx=\\frac{\\pi^2}{4}$",
    "trap": "Forgetting the factor $\\pi$ in the volume formula or using $\\cos x$ instead of $\\cos^2 x$."

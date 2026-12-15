@@ -31,7 +31,10 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $9^{x^2}=3\\cdot3^x$.",
    "kind": "answer",
    "answer": "x\\in\\left\\{-\\frac12,\\,1\\right\\}",
-   "accepted": ["-1/2,1", "1,-1/2"],
+   "accepted": [
+    "-1/2,1",
+    "1,-1/2"
+   ],
    "solution": "Write $9^{x^2}=3^{2x^2}$ and $3\\cdot3^x=3^{x+1}$. Equal bases give $2x^2=x+1$, i.e. $2x^2-x-1=0$, with roots $x=1$ and $x=-\\frac12$.",
    "barem": "2p: $3^{2x^2}=3^{x+1}\\Leftrightarrow2x^2=x+1$; 3p: $2x^2-x-1=0$, so $x=-\\frac12$ or $x=1$",
    "trap": "Writing $9^{x^2}=3^{x^2}$ (forgetting the factor 2 in the exponent)."
@@ -42,7 +45,9 @@
    "statement": "Determinați numărul natural nenul $n$, știind că mulțimea $A=\\{1,2,3,\\ldots,n\\}$ are exact $10$ submulțimi cu două elemente.",
    "kind": "answer",
    "answer": "n=5",
-   "accepted": ["5"],
+   "accepted": [
+    "5"
+   ],
    "solution": "The number of two-element subsets is $C_n^2=\\frac{n!}{2!(n-2)!}=\\frac{n(n-1)}{2}$. Setting this to 10 gives $n^2-n-20=0$, so $n=5$ or $n=-4$. Since $n$ is a natural number, $n=5$.",
    "barem": "2p: $C_n^2=\\frac{n!}{2!(n-2)!}=10$; 3p: $n^2-n-20=0$, and $n$ natural gives $n=5$",
    "trap": "Keeping the negative root $n=-4$ or miscounting the two-element subsets as $n$ instead of $C_n^2$."
@@ -64,7 +69,9 @@
    "statement": "Se consideră $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ pentru care $3\\cos x-2=2\\cos2x$. Calculați $\\cos x$.",
    "kind": "answer",
    "answer": "\\cos x=\\frac34",
-   "accepted": ["3/4"],
+   "accepted": [
+    "3/4"
+   ],
    "solution": "Use $\\cos2x=2\\cos^2x-1$: $3\\cos x-2=4\\cos^2x-2$, so $4\\cos^2x-3\\cos x=0$, i.e. $\\cos x(4\\cos x-3)=0$. Since $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, $\\cos x>0$, so $\\cos x=\\frac34$.",
    "barem": "3p: $4\\cos^2x-3\\cos x=0\\Leftrightarrow\\cos x(4\\cos x-3)=0$; 2p: $\\cos x=\\frac34$ since $\\cos x\\neq0$ on $\\left(0,\\frac{\\pi}{2}\\right)$",
    "trap": "Dividing by $\\cos x$ and losing the solution, or failing to exclude $\\cos x=0$ and the wrong root."
@@ -97,7 +104,9 @@
    "statement": "Determinați numărul natural $a$ pentru care sistemul are soluție unică $(x_0,y_0,z_0)$ și $x_0$, $y_0$, $z_0$ sunt numere naturale.",
    "kind": "answer",
    "answer": "a=0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "A unique solution requires $\\det(A(a))\\neq0$, so for natural $a$ we need $a\\notin\\{1,3\\}$. From the second equation, $ax_0+y_0+z_0=2-a$ with $x_0,y_0,z_0\\in\\mathbb{N}$, so $2-a\\in\\mathbb{N}$, forcing $a\\in\\{0,1,2\\}$; with $a\\notin\\{1,3\\}$ this gives $a\\in\\{0,2\\}$. For $a=2$ the solution is not in $\\mathbb{N}^3$, so it is rejected. For $a=0$ the system gives $(x_0,y_0,z_0)=(1,0,2)$, which is natural, so $a=0$. Hence $a=0$.",
    "barem": "3p: unique solution requires $\\det(A(a))\\neq0$, so $a\\in\\mathbb{N}\\setminus\\{1,3\\}$, and $2-a\\in\\mathbb{N}$ gives $a\\in\\{0,2\\}$; 2p: $a=2$ does not work and $a=0$ works",
    "trap": "Accepting $a=2$ without checking that the solution is natural, or forgetting to exclude $a=1,3$."
@@ -130,7 +139,9 @@
    "statement": "Determinați numărul real $x$ pentru care $(x*x)*x=3+\\log_23$.",
    "kind": "answer",
    "answer": "x=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "$x*x=\\log_2\\left(2^{x+1}\\right)=x+1$. Then $(x*x)*x=(x+1)*x=\\log_2\\left(2^{x+1}+2^x\\right)=\\log_2\\left(3\\cdot2^x\\right)=\\log_23+x$. Setting this equal to $3+\\log_23$ gives $x=3$.",
    "barem": "3p: $(x*x)*x=\\log_2\\left(2^{x+1}\\right)*x=\\log_2\\left(2^{x}\\cdot3\\right)$; 2p: $\\log_2\\left(2^x\\cdot3\\right)=3+\\log_23$, so $x=3$",
    "trap": "Computing $x*x$ incorrectly as $\\log_2(2^x)$ instead of $\\log_2(2^{x+1})=x+1$."
@@ -152,7 +163,9 @@
    "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=1$, situat pe graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=x",
-   "accepted": ["y=x"],
+   "accepted": [
+    "y=x"
+   ],
    "solution": "$f(1)=\\sqrt{1-1+1}=1$ and $f'(1)=\\frac{1\\cdot(2-1)}{\\sqrt{1}}=1$. The tangent is $y-f(1)=f'(1)(x-1)$, i.e. $y=x$.",
    "barem": "2p: $f(1)=1$, $f'(1)=1$; 3p: $y-f(1)=f'(1)(x-1)$, i.e. $y=x$",
    "trap": "Using $f'(x)$ with the wrong sign of the factor $(2x^2-1)$ at $x=1$."

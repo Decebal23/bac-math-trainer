@@ -20,7 +20,10 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-3x+5$. Determinați numerele reale $a$ pentru care punctul $A(a,5)$ aparține graficului funcției $f$.",
    "kind": "answer",
    "answer": "S=\\{0,3\\}",
-   "accepted": ["0,3"],
+   "accepted": [
+    "0,3",
+    "3,0"
+   ],
    "solution": "$A(a,5)$ lies on the graph iff $f(a)=5$, i.e. $a^2-3a+5=5$, so $a^2-3a=0$, giving $a=0$ or $a=3$.",
    "barem": "3p: $f(a)=5$, de unde $a^2-3a=0$; 2p: $a=0$ sau $a=3$",
    "trap": "Dropping one of the two roots $a=0$ or $a=3$."
@@ -31,7 +34,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_6(7x-5)=\\log_6(x+1)+\\frac{1}{\\log_x 6}$.",
    "kind": "answer",
    "answer": "x=5",
-   "accepted": ["5"],
+   "accepted": [
+    "5"
+   ],
    "solution": "Since $\\frac{1}{\\log_x 6}=\\log_6 x$, the equation becomes $\\log_6(7x-5)=\\log_6(x^2+x)$, so $x^2-6x+5=0$, giving $x=1$ or $x=5$. The value $x=1$ is rejected (base $x$ must satisfy $x\\neq 1$); $x=5$ satisfies all conditions.",
    "barem": "3p: $\\log_6(7x-5)=\\log_6(x^2+x)$, de unde $x^2-6x+5=0$; 2p: $x=1$ nu convine, $x=5$ convine",
    "trap": "Keeping $x=1$ without checking the domain of $\\log_x$ (requires $x\\neq 1$)."
@@ -42,7 +47,9 @@
    "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie multiplu impar al lui $9$.",
    "kind": "answer",
    "answer": "p=\\frac{1}{18}",
-   "accepted": ["1/18"],
+   "accepted": [
+    "1/18"
+   ],
    "solution": "There are $90$ two-digit numbers, so $90$ equally likely cases. The odd multiples of $9$ among them are $27,45,63,81,99$: $5$ favourable cases. Thus $p=\\frac{5}{90}=\\frac{1}{18}$.",
    "barem": "2p: 90 cazuri posibile; 3p: 5 cazuri favorabile (27, 45, 63, 81, 99), $p=\\frac{5}{90}=\\frac{1}{18}$",
    "trap": "Including even multiples of 9 (18, 36, 54, 72, 90) among the favourable cases."
@@ -53,7 +60,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,0)$, $B(2,4)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că dreptele $OB$ și $AC$ sunt paralele.",
    "kind": "answer",
    "answer": "a=6",
-   "accepted": ["6"],
+   "accepted": [
+    "6"
+   ],
    "solution": "$m_{OB}=\\frac{4-0}{2-0}=2$ and $m_{AC}=\\frac{a-0}{5-2}=\\frac{a}{3}$. Parallel lines have equal slopes, so $\\frac{a}{3}=2$, giving $a=6$.",
    "barem": "2p: $m_{OB}=2$; 3p: $m_{AC}=\\frac{a}{3}$, $m_{OB}=m_{AC}$, de unde $a=6$",
    "trap": "Computing the slope of $AC$ as $\\frac{3}{a}$ or $\\frac{a}{5}$ (wrong coordinate differences)."
@@ -119,7 +128,10 @@
    "statement": "Determinați numerele reale nenule $x$ pentru care $x*\\frac{2}{x}=9x$.",
    "kind": "answer",
    "answer": "x=-1,\\ x=1",
-   "accepted": ["-1,1"],
+   "accepted": [
+    "-1,1",
+    "1,-1"
+   ],
    "solution": "$x*\\frac{2}{x}=2x+\\frac{4}{x}+x+\\frac{2}{x}=\\frac{3x^2+6}{x}$. The equation $\\frac{3x^2+6}{x}=9x$ gives $3x^2+6=9x^2$, so $x^2=1$ and $x=\\pm 1$, both valid since $x\\neq 0$.",
    "barem": "3p: $x*\\frac{2}{x}=\\frac{3x^2+6}{x}$; 2p: $\\frac{3x^2+6}{x}=9x$, de unde $x=-1$ sau $x=1$",
    "trap": "Dropping the negative root $x=-1$."
@@ -130,7 +142,9 @@
    "statement": "Determinați perechile $(m,n)$ de numere întregi, cu $m\\le n$, pentru care $m*n=1$.",
    "kind": "answer",
    "answer": "(m,n)=(0,1),\\ (-2,1)",
-   "accepted": ["(0,1),(-2,1)"],
+   "accepted": [
+    "(0,1),(-2,1)"
+   ],
    "solution": "$m*n=(m+n)(mn+1)$. For integers, $(m+n)(mn+1)=1$ forces $m+n=mn+1=1$ or $m+n=mn+1=-1$. The first case gives $mn=0$, $m+n=1$, so $(m,n)=(0,1)$. The second gives $mn=-2$, $m+n=-1$, so $\\{m,n\\}=\\{-2,1\\}$ and with $m\\le n$, $(m,n)=(-2,1)$.",
    "barem": "2p: $m*n=(m+n)(mn+1)$; 3p: $(m+n)(mn+1)=1$, de unde $(m,n)=(0,1)$ și $(-2,1)$",
    "trap": "Missing the case where both factors equal $-1$."
@@ -152,7 +166,9 @@
    "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=0",
-   "accepted": ["y=0"],
+   "accepted": [
+    "y=0"
+   ],
    "solution": "By l'Hôpital, $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x^3}=\\lim_{x\\to+\\infty}\\frac{\\frac{1}{x}}{3x^2}=0$, so the line $y=0$ is the horizontal asymptote towards $+\\infty$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x^3}=\\lim_{x\\to+\\infty}\\frac{1/x}{3x^2}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$",
    "trap": "Writing only the limit value without stating the equation of the asymptote, $y=0$."
@@ -163,7 +179,9 @@
    "statement": "Determinați mulțimea numerelor reale $m$ pentru care ecuația $f(x)=m$ are cel puțin o soluție.",
    "kind": "answer",
    "answer": "m\\in\\left(-\\infty,\\frac{1}{3e}\\right]",
-   "accepted": ["(-inf,1/(3e)]"],
+   "accepted": [
+    "(-inf,1/(3e)]"
+   ],
    "solution": "$f'(x)=0$ iff $x=\\sqrt[3]{e}$. $f$ is increasing on $(0,\\sqrt[3]{e}]$ and decreasing on $[\\sqrt[3]{e},+\\infty)$. Since $\\lim_{x\\to0}f(x)=-\\infty$, $f$ is continuous, and its maximum is $f(\\sqrt[3]{e})=\\frac{1}{3e}$, the range is $\\left(-\\infty,\\frac{1}{3e}\\right]$ (the decreasing branch tends to $0$ and covers $(0,\\frac{1}{3e}]$).",
    "barem": "2p: monotonia lui $f$ ($f'(x)=0 \\Rightarrow x=\\sqrt[3]{e}$); 3p: $\\lim_{x\\to0}f(x)=-\\infty$, $f(\\sqrt[3]{e})=\\frac{1}{3e}$, mulțimea $\\left(-\\infty,\\frac{1}{3e}\\right]$",
    "trap": "Writing the open interval $\\left(-\\infty,\\frac{1}{3e}\\right)$ and excluding the maximum value $\\frac{1}{3e}$."

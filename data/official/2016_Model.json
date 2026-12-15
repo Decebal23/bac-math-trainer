@@ -9,7 +9,9 @@
    "statement": "Determinați numărul real $x$, știind că numerele $7$, $3x$ și $x^2+2$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.",
    "kind": "answer",
    "answer": "x=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "In an arithmetic progression the middle term is the average of its neighbours: $2\\cdot3x=7+x^2+2$. So $x^2-6x+9=0$, i.e. $(x-3)^2=0$, giving $x=3$.",
    "barem": "3p: 7+x^2+2=2·3x; 2p: x^2-6x+9=0 <=> x=3",
    "trap": "Writing $3x=\\frac{7+x^2+2}{2}$ or the condition $7+3x=x^2+2$ instead of the middle-term average."
@@ -20,7 +22,9 @@
    "statement": "Determinați numărul real $m$, știind că parabola asociată funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$ este tangentă axei $Ox$.",
    "kind": "answer",
    "answer": "m=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Tangency to $Ox$ means the quadratic has a double root, so $\\Delta=4-4m=0$. Hence $m=1$.",
    "barem": "3p: Δ=0 <=> 4-4m=0; 2p: m=1",
    "trap": "Using $\\Delta>0$ instead of $\\Delta=0$."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left(\\frac{1}{2}\\right)^{4x-9}=32^x$.",
    "kind": "answer",
    "answer": "x=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Write $\\left(\\frac{1}{2}\\right)^{4x-9}=2^{9-4x}$ and $32^x=2^{5x}$. Equating exponents: $9-4x=5x$, so $x=1$.",
    "barem": "3p: (2^{-1})^{4x-9}=2^{5x} <=> -4x+9=5x; 2p: x=1",
    "trap": "Losing the minus sign in $\\left(\\frac{1}{2}\\right)^{4x-9}=2^{9-4x}$."
@@ -42,7 +48,10 @@
    "statement": "Calculați probabilitatea ca, alegând o submulțime a mulțimii $A=\\left\\{\\sqrt1,\\sqrt2,\\sqrt3,\\sqrt4,\\sqrt5,\\sqrt6\\right\\}$, aceasta să aibă cel mult două elemente.",
    "kind": "answer",
    "answer": "\\frac{11}{32}",
-   "accepted": ["11/32"],
+   "accepted": [
+    "11/32",
+    "0.34375"
+   ],
    "solution": "$A$ has $6$ elements, so it has $2^6=64$ subsets. Subsets with at most two elements number $\\binom60+\\binom61+\\binom62=1+6+15=22$. So $p=\\frac{22}{64}=\\frac{11}{32}$.",
    "barem": "2p: 2^6=64 possible cases; 2p: C(6,0)+C(6,1)+C(6,2)=22 favourable cases; 1p: p=22/64=11/32",
    "trap": "Counting only subsets with exactly two elements, or using $6!$ instead of $2^6$ for the total."
@@ -53,7 +62,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$, $B(1,0)$ și $C(1,4)$. Determinați ecuația dreptei care trece prin punctul $B$ și este paralelă cu mediana din $A$ a triunghiului $ABC$.",
    "kind": "answer",
    "answer": "y=x-1",
-   "accepted": ["y=x-1"],
+   "accepted": [
+    "y=x-1"
+   ],
    "solution": "The midpoint of $BC$ is $M(1,2)$. The median $AM$ has slope $\\frac{2-0}{1-(-1)}=1$. A line through $B(1,0)$ with slope $1$ is $y=x-1$.",
    "barem": "1p: M(1,2) is the midpoint of BC; 2p: m_AM=(2-0)/(1-(-1))=1; 2p: y=x-1",
    "trap": "Using $C$ instead of the midpoint $M$ when computing the median slope."
@@ -64,7 +75,9 @@
    "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$ în care $A=\\frac{3\\pi}{4}$ și $BC=\\sqrt2$.",
    "kind": "answer",
    "answer": "R=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "By the extended law of sines, $\\frac{BC}{\\sin A}=2R$. Since $\\sin\\frac{3\\pi}{4}=\\frac{\\sqrt2}{2}$, we get $R=\\frac{\\sqrt2}{2\\cdot\\frac{\\sqrt2}{2}}=1$.",
    "barem": "3p: R=√2/(2 sin(3π/4)); 2p: R=1",
    "trap": "Using the wrong value of $\\sin\\frac{3\\pi}{4}$, for example $\\frac{1}{2}$."
@@ -86,10 +99,12 @@
    "statement": "Determinați numerele reale $x$, știind că $A(x)\\cdot A(2x)=A\\left(x^2+2\\right)$.",
    "kind": "answer",
    "answer": "x\\in\\{1,2\\}",
-   "accepted": ["1,2"],
+   "accepted": [
+    "1,2"
+   ],
    "solution": "$A(x)A(y)=A(x+y)$, so $A(x)A(2x)=A(3x)$. The equation becomes $A(3x)=A(x^2+2)$, which gives $3x=x^2+2$, i.e. $x^2-3x+2=0$. Hence $x=1$ or $x=2$.",
    "barem": "2p: A(x)A(2x)=A(3x); 3p: A(3x)=A(x^2+2) <=> x^2-3x+2=0, x1=1 and x2=2",
-   "trap": "Forgetting that $A(x)A(2x)=A(3x)$ needs the product rule $A(x)A(y)=A(x+y)$ proved in general, or missing one root of the quadratic."
+   "trap": "Missing one root of the quadratic $x^2-3x+2=0$."
   },
   "II.1c": {
    "category": "Matrices and determinants",
@@ -98,7 +113,7 @@
    "kind": "proof",
    "answer": "",
    "accepted": [],
-   "solution": "By $A(x)A(y)=A(x+y)$, the product equals $A(1+2+\\cdots+2016)=A\\left(\\frac{2016\\cdot2017}{2}\\right)=A(2017\\cdot1008)$. Since $A$ is injective in its first entry, $n=2017\\cdot1008$, which is divisible by $2017$.",
+   "solution": "By $A(x)A(y)=A(x+y)$, the product equals $A(1+2+\\cdots+2016)=A\\left(\\frac{2016\\cdot2017}{2}\\right)=A(2017\\cdot1008)$. Comparing the $(1,2)$ entries of $A(n)$ and $A(2017\\cdot1008)$ gives $n=2017\\cdot1008$, which is divisible by $2017$.",
    "barem": "3p: A(n)=A(1+2+...+2016)=A(2017·1008); 2p: n=2017·1008, so n is divisible by 2017",
    "trap": "Using the wrong sum $\\sum k$ (for example $2016$ terms without the factor $\\frac{2016\\cdot2017}{2}$)."
   },
@@ -119,7 +134,9 @@
    "statement": "Determinați numărul real $a$ pentru care $x_1^3+x_2^3+x_3^3=2016-4a$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "a=2016",
-   "accepted": ["2016"],
+   "accepted": [
+    "2016"
+   ],
    "solution": "By Viète, $x_1+x_2+x_3=0$ and $x_1x_2+x_1x_3+x_2x_3=-5$, $x_1x_2x_3=-a$. Then $x_1^3+x_2^3+x_3^3=5(x_1+x_2+x_3)-3a=-3a$. Setting $-3a=2016-4a$ gives $a=2016$.",
    "barem": "3p: x1+x2+x3=0 and x1^3+x2^3+x3^3=5(x1+x2+x3)-3a=-3a; 2p: -3a=2016-4a, a=2016",
    "trap": "Using the wrong identity for the sum of cubes, for example omitting the $-3a$ term."
@@ -131,7 +148,7 @@
    "kind": "proof",
    "answer": "",
    "accepted": [],
-   "solution": "Suppose $f$ has two distinct integer roots $x_1$ and $x_2$. Then the third root $x_3=-(x_1+x_2)$ is also an integer. Since $x_1^2+x_2^2+x_3^2=-2e_2=10$ for $x_1x_2+x_1x_3+x_2x_3=-5$, the integer triples satisfying $\\sum x_i^2=10$ and $\\sum x_i=0$ are checked: $(\\pm3,\\pm1,0)$ types do not satisfy $\\sum x_i=0$ with two distinct roots, so no two distinct integer roots exist.",
+   "solution": "Suppose $f$ has at least two integer roots $x_1$, $x_2$. Since $x_1+x_2+x_3=0$, the third root $x_3$ is also an integer. From $x_1x_2+x_1x_3+x_2x_3=-5$ we get $x_1^2+x_2^2+x_3^2=0+10=10$. Ordering $x_1^2\\ge x_2^2\\ge x_3^2$ forces $x_1^2=9$, $x_2^2=1$, $x_3^2=0$, so $|x_1|=3$, $|x_2|=1$, $x_3=0$. But $\\pm3\\pm1+0\\neq0$, contradicting $x_1+x_2+x_3=0$. So $f$ has at most one integer root.",
    "barem": "1p: assume two integer roots x1, x2, so x3 in Z since x1+x2+x3=0; 2p: x1^2+x2^2+x3^2=10 with x1^2≥x2^2≥x3^2 gives x1^2=9, x2^2=1, x3^2=0; 2p: these values do not satisfy x1+x2+x3=0, so f has at most one integer root",
    "trap": "Forgetting to use the relation $x_1+x_2+x_3=0$ to reject the candidate triple."
   },
@@ -152,7 +169,9 @@
    "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{f'(x)}{f(x)}$.",
    "kind": "answer",
    "answer": "1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "The limit has the form $\\frac{\\infty}{\\infty}$. Applying l'Hospital's rule twice to $\\frac{e^x-x-1}{e^x-\\frac12x^2-x-1}$ reduces it to $\\lim_{x\\to+\\infty}\\frac{e^x}{e^x-1}=1$.",
    "barem": "3p: l'Hospital applied to (e^x-x-1)/(e^x-x^2/2-x-1); 2p: lim e^x/(e^x-1)=1",
    "trap": "Applying l'Hospital once and concluding with a wrong form, or not checking the $\\frac{\\infty}{\\infty}$ condition."

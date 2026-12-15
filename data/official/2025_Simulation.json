@@ -9,7 +9,9 @@
    "statement": "Determinați termenul $b_1$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_3=40$ și $b_4=80$.",
    "kind": "answer",
    "answer": "b_1=10",
-   "accepted": ["10"],
+   "accepted": [
+    "10"
+   ],
    "solution": "The ratio is $q=\\frac{b_4}{b_3}=2$. Then $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$.",
    "barem": "2p: $q=\\frac{b_4}{b_3}=2$; 3p: $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$",
    "trap": "Using $b_1=\\frac{b_3}{q}$ instead of $\\frac{b_3}{q^2}$."
@@ -20,7 +22,9 @@
    "statement": "Determinați mulțimea numerelor reale $m$ pentru care graficul funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$ intersectează axa $Ox$ în două puncte distincte.",
    "kind": "answer",
    "answer": "m\\in(-\\infty,1)",
-   "accepted": ["(-inf,1)"],
+   "accepted": [
+    "(-inf,1)"
+   ],
    "solution": "Two distinct real roots require the discriminant to be positive: $\\Delta=4-4m>0$, so $m<1$.",
    "barem": "3p: $f(x)=0$ are două soluții reale distincte, deci $4-4m>0$; 2p: $m\\in(-\\infty,1)$",
    "trap": "Using $\\Delta\\ge0$ (includes the double root $m=1$) or forgetting the factor 4 in $4-4m$."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x+2\\cdot3^{x+1}=63$.",
    "kind": "answer",
    "answer": "x=2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "$3^{x+1}=3\\cdot3^x$, so $3^x+6\\cdot3^x=63$, i.e. $7\\cdot3^x=63$, $3^x=9$, hence $x=2$.",
    "barem": "3p: $3^x+6\\cdot3^x=63$, deci $3^x=9$; 2p: $x=2$",
    "trap": "Writing $2\\cdot3^{x+1}=2\\cdot3^x$ instead of $6\\cdot3^x$."
@@ -42,7 +48,9 @@
    "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, $n^2$ să fie număr natural de trei cifre.",
    "kind": "answer",
    "answer": "p=\\frac{11}{45}",
-   "accepted": ["11/45"],
+   "accepted": [
+    "11/45"
+   ],
    "solution": "There are $90$ two-digit numbers. $n^2$ has three digits iff $10^2\\le n^2\\le 31^2$ (since $32^2=1024$), i.e. $n\\in\\{10,\\dots,31\\}$: $22$ favourable cases. So $p=\\frac{22}{90}=\\frac{11}{45}$.",
    "barem": "2p: 90 cazuri posibile; 3p: $10^2\\le n^2\\le 31^2$, deci 22 cazuri favorabile, $p=\\frac{22}{90}=\\frac{11}{45}$",
    "trap": "Counting 21 or 23 values of $n$, for example by mishandling the bound $31^2=961$ or $32^2=1024$."
@@ -53,7 +61,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$, $B(7,4)$ și $C$, astfel încât $\\overrightarrow{AB}=2\\overrightarrow{AC}$. Determinați coordonatele punctului $D$ pentru care $\\overrightarrow{OD}=\\overrightarrow{CB}$.",
    "kind": "answer",
    "answer": "D(3,1)",
-   "accepted": ["(3,1)"],
+   "accepted": [
+    "(3,1)",
+    "3,1"
+   ],
    "solution": "$\\overrightarrow{AB}=(6,2)$, so $\\overrightarrow{CB}=\\overrightarrow{AB}-\\overrightarrow{AC}=\\frac{1}{2}\\overrightarrow{AB}=(3,1)$. Since $\\overrightarrow{OD}=\\overrightarrow{CB}$, $D$ has coordinates $(3,1)$.",
    "barem": "3p: $\\overrightarrow{CB}=\\frac{1}{2}\\overrightarrow{AB}$ and $\\overrightarrow{AB}=6\\vec{i}+2\\vec{j}$; 2p: $\\overrightarrow{OD}=3\\vec{i}+\\vec{j}$, deci $D(3,1)$",
    "trap": "Writing $\\overrightarrow{CB}=2\\overrightarrow{AB}$ or confusing the vector $\\overrightarrow{OD}$ with the point $C$."
@@ -86,7 +97,11 @@
    "statement": "Determinați mulțimea numerelor reale $a$ pentru care sistemul are soluție unică.",
    "kind": "answer",
    "answer": "a\\in\\mathbb{R}\\setminus\\{-2,1\\}",
-   "accepted": ["(-inf,-2)U(-2,1)U(1,inf)", "R-{-2,1}"],
+   "accepted": [
+    "(-inf,-2)U(-2,1)U(1,inf)",
+    "R-{-2,1}",
+    "R\\{-2,1}"
+   ],
    "solution": "$\\det A(a)=a^2+a-2=(a-1)(a+2)$. The system (Cramer) has a unique solution iff $\\det A(a)\\neq0$, i.e. $a\\in\\mathbb{R}\\setminus\\{-2,1\\}$.",
    "barem": "2p: $\\det A(a)=a^2+a-2$; 3p: $\\det A(a)=0\\Leftrightarrow a=-2$ sau $a=1$, deci $a\\in\\mathbb{R}\\setminus\\{-2,1\\}$",
    "trap": "Including $a=1$ or $a=-2$ in the answer, or making an error in $\\det A(a)$ (check the expansion)."
@@ -97,7 +112,9 @@
    "statement": "Pentru $a=1$, determinați soluțiile $(x_1,y_1,z_1)$ și $(x_2,y_2,z_2)$ ale sistemului de ecuații pentru care $y_1=x_2$ și $z_1=y_2$.",
    "kind": "answer",
    "answer": "(x_1,y_1,z_1)=(2,3,4),\\ (x_2,y_2,z_2)=(3,4,6)",
-   "accepted": ["(2,3,4),(3,4,6)"],
+   "accepted": [
+    "(2,3,4),(3,4,6)"
+   ],
    "solution": "For $a=1$ the general solution is $(\\alpha,\\alpha+1,2\\alpha)$, $\\alpha\\in\\mathbb{C}$. Write $(x_1,y_1,z_1)=(\\alpha_1,\\alpha_1+1,2\\alpha_1)$ and $(x_2,y_2,z_2)=(\\alpha_2,\\alpha_2+1,2\\alpha_2)$. The conditions $y_1=x_2$ and $z_1=y_2$ give $\\alpha_1+1=\\alpha_2$ and $2\\alpha_1=\\alpha_2+1$, so $\\alpha_1=2$, $\\alpha_2=3$. The solutions are $(2,3,4)$ and $(3,4,6)$.",
    "barem": "2p: soluțiile $(\\alpha,\\alpha+1,2\\alpha)$, $\\alpha\\in\\mathbb{C}$, și $\\alpha_1+1=\\alpha_2$, $2\\alpha_1=\\alpha_2+1$; 3p: $\\alpha_1=2$, $\\alpha_2=3$, soluțiile $(2,3,4)$ și $(3,4,6)$",
    "trap": "Solving the conditions $y_1=x_2$, $z_1=y_2$ with the wrong parametrization, or swapping the roles of the two solutions."
@@ -119,7 +136,9 @@
    "statement": "Determinați $x\\in M$ pentru care $x*x=1$.",
    "kind": "answer",
    "answer": "x=\\frac{1}{2},\\ x=1",
-   "accepted": ["1/2,1"],
+   "accepted": [
+    "1/2,1"
+   ],
    "solution": "$x*x=2x+\\frac{1}{x}-2=\\frac{2x^2-2x+1}{x}$. Setting this equal to $1$: $2x^2-2x+1=x$, so $2x^2-3x+1=0$, giving $x=1$ or $x=\\frac{1}{2}$, both in $M$.",
    "barem": "2p: $x*x=\\frac{2x^2-2x+1}{x}$; 3p: $\\frac{2x^2-2x+1}{x}=1$, deci $2x^2-3x+1=0$, de unde $x=\\frac{1}{2}$ sau $x=1$",
    "trap": "Writing $x*x$ incorrectly as $2x-2+\\frac{1}{x}$ with a wrong sign on $-2$."
@@ -152,7 +171,9 @@
    "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=2",
-   "accepted": ["y=2"],
+   "accepted": [
+    "y=2"
+   ],
    "solution": "$\\lim_{x\\to+\\infty}\\frac{2x-2}{x+2}=2$ and $\\lim_{x\\to+\\infty}\\ln\\frac{x+2}{x}=\\ln1=0$, so $\\lim_{x\\to+\\infty}f(x)=2$ and the asymptote is $y=2$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=2+0=2$; 2p: dreapta $y=2$ este asimptotă orizontală spre $+\\infty$",
    "trap": "Forgetting that $\\ln\\frac{x+2}{x}\\to0$ and stating the limit as $\\ln 2$ or $2\\ln$."
@@ -163,7 +184,9 @@
    "statement": "Determinați numerele naturale $n$ pentru care ecuația $f(x)=n$ **nu** are soluții.",
    "kind": "answer",
    "answer": "n\\in\\{0,1\\}",
-   "accepted": ["0,1"],
+   "accepted": [
+    "0,1"
+   ],
    "solution": "$f'(x)=0$ iff $x=1$. $f$ decreases on $(0,1]$ from $+\\infty$ to $f(1)=\\ln3$, and increases on $[1,+\\infty)$ from $\\ln3$ towards $2$ (not reached). So the range is $[\\ln3,+\\infty)$. Since $1<\\ln3<2$, the equation $f(x)=n$ has no solution exactly for $n=0$ and $n=1$.",
    "barem": "2p: $f'(x)=0\\Leftrightarrow x=1$, monotonia pe $(0,1]$ și $[1,+\\infty)$; 3p: $\\lim_{x\\to0}f(x)=+\\infty$, $f(1)=\\ln3$, $1<\\ln3<2$, deci $n=0$ sau $n=1$",
    "trap": "Forgetting that $f$ takes values $\\ge\\ln 3$, or including $n=2$ (the limit $2$ is not attained)."

@@ -9,7 +9,9 @@
    "statement": "Determinați termenul $a_6$ al progresiei aritmetice $(a_n)_{n\\ge 1}$, cu $a_1=3$ și $a_5=23$.",
    "kind": "answer",
    "answer": "a_6=28",
-   "accepted": ["28"],
+   "accepted": [
+    "28"
+   ],
    "solution": "$a_5=a_1+4r$ gives $23=3+4r$, so $r=5$. Then $a_6=a_5+r=28$.",
    "barem": "3p: $4r=a_5-a_1=20$, deci $r=5$; 2p: $a_6=a_5+r=28$",
    "trap": "Using $a_6=a_1+6r$ with the wrong common difference, or computing $r$ as $\\frac{a_5-a_1}{5}$."
@@ -20,7 +22,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-6x+8$. Determinați numărul real $m$, știind că punctul $A(m,-1)$ aparține graficului funcției $f$.",
    "kind": "answer",
    "answer": "m=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "$f(m)=-1$ gives $m^2-6m+8=-1$, i.e. $m^2-6m+9=0=(m-3)^2$, so $m=3$.",
    "barem": "3p: $f(m)=-1$, de unde $m^2-6m+9=0$; 2p: $m=3$",
    "trap": "Dropping the $+8$ or solving $(m-3)^2=0$ and reporting two roots."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^{2x-1}=9\\cdot 3^{x+1}$.",
    "kind": "answer",
    "answer": "x=4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "$9\\cdot 3^{x+1}=3^{x+3}$, so $2x-1=x+3$ and $x=4$.",
    "barem": "3p: $3^{2x-1}=3^{x+3}$, de unde $2x-1=x+3$; 2p: $x=4$",
    "trap": "Writing $9\\cdot 3^{x+1}$ as $3^{x+2}$ instead of $3^{x+3}$."
@@ -42,7 +48,9 @@
    "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5\\}$. Determinați numărul submulțimilor nevide ale mulțimii $A$, care au cel mult două elemente.",
    "kind": "answer",
    "answer": "15",
-   "accepted": ["15"],
+   "accepted": [
+    "15"
+   ],
    "solution": "Nonempty subsets with one element: $C_5^1=5$; with two elements: $C_5^2=10$. Total $15$.",
    "barem": "3p: $C_5^1+C_5^2$; 2p: $5+10=15$",
    "trap": "Including the empty set, which gives 16 instead of 15."
@@ -53,7 +61,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,1)$ și $B(4,4)$. Determinați coordonatele punctului $C$, știind că $\\overrightarrow{OA}=\\overrightarrow{BC}$.",
    "kind": "answer",
    "answer": "C(7,5)",
-   "accepted": ["(7,5)"],
+   "accepted": [
+    "(7,5)",
+    "7,5"
+   ],
    "solution": "$\\overrightarrow{OA}=3\\vec{i}+\\vec{j}$ and $\\overrightarrow{BC}=(x_C-4)\\vec{i}+(y_C-4)\\vec{j}$. So $x_C-4=3$ and $y_C-4=1$, giving $C(7,5)$.",
    "barem": "2p: $\\overrightarrow{BC}=(x_C-4)\\vec{i}+(y_C-4)\\vec{j}$; 3p: $x_C=7$ și $y_C=5$",
    "trap": "Computing $\\overrightarrow{OA}$ incorrectly as $\\overrightarrow{AO}$, which gives the wrong sign."
@@ -97,7 +108,9 @@
    "statement": "Determinați numerele reale $x$ și $y$ pentru care $A(-1)\\cdot A(3)\\cdot A(x)=A(y)$.",
    "kind": "answer",
    "answer": "x=5,\\ y=-15",
-   "accepted": ["5,-15"],
+   "accepted": [
+    "5,-15"
+   ],
    "solution": "By part b, $A(-1)A(3)=A(-3)+(-1+3-2)A(0)=A(-3)$. Then $A(-3)A(x)=A(-3x)+(x-5)A(0)$. The equation $A(-3x)+(x-5)A(0)=A(y)$ forces $x=5$ and $y=-15$.",
    "barem": "2p: $A(-1)\\cdot A(3)\\cdot A(x)=A(-3)A(x)=A(-3x)+(x-5)A(0)$; 3p: $A(-3x)+(x-5)A(0)=A(y)$, de unde $x=5$ și $y=-15$",
    "trap": "Forgetting to apply part b a second time to $A(-3)A(x)$."
@@ -119,7 +132,14 @@
    "statement": "Pentru $m=0$, determinați rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "x_1=x_2=0,\\ x_3=-4,\\ x_4=2",
-   "accepted": ["0,0,-4,2"],
+   "accepted": [
+    "0,0,-4,2",
+    "0,-4,2",
+    "-4,0,2",
+    "-4,0,0,2",
+    "0,0,2,-4",
+    "0,2,-4"
+   ],
    "solution": "For $m=0$: $f=X^4+2X^3-8X^2=X^2(X^2+2X-8)=X^2(X+4)(X-2)$. Roots: $0$ (double), $-4$, $2$.",
    "barem": "2p: $f=X^2\\left(X^2+2X-8\\right)$; 3p: $x_1=x_2=0$, $x_3=-4$, $x_4=2$",
    "trap": "Missing the double root $0$ by writing only three distinct roots."
@@ -130,7 +150,9 @@
    "statement": "Determinați numărul rațional $m$ pentru care polinomul $f$ are rădăcina $x_1=1+\\sqrt{3}$.",
    "kind": "answer",
    "answer": "m=-4",
-   "accepted": ["-4"],
+   "accepted": [
+    "-4"
+   ],
    "solution": "Since $f$ has rational coefficients, $1-\\sqrt{3}$ is also a root. So $f=(X^2-2X-2)(X^2+pX+q)$. Comparing coefficients: $p-2=2$, $q-2p-2=-8$, so $p=4$, $q=2$. The coefficient of $X$ gives $-2q-2p=3m$, i.e. $-12=3m$, so $m=-4$ (consistent with the constant term $-2q=m=-4$).",
    "barem": "2p: $x_2=1-\\sqrt{3}$ is also a root, sums and products by Vieta; 3p: $x_3+x_4=-4$, $x_3x_4=2$, and $m=-4$ (which is rational)",
    "trap": "Forgetting that rational coefficients force the conjugate root $1-\\sqrt{3}$ to be a root too."
@@ -196,7 +218,9 @@
    "statement": "Determinați numărul real $a$, știind că aria suprafeței plane delimitată de graficul funcției $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=f(x^2)$, axa $Ox$ și dreptele de ecuații $x=0$ și $x=1$ este egală cu $a\\pi+\\ln 2$.",
    "kind": "answer",
    "answer": "a=\\frac{1}{2}",
-   "accepted": ["1/2"],
+   "accepted": [
+    "1/2"
+   ],
    "solution": "$g(x)=6x^2+\\ln(x^2+1)\\ge 0$ on $[0,1]$, so the area is $\\int_0^1 g(x)dx=2+\\int_0^1\\ln(x^2+1)dx$. Integrating by parts, $\\int_0^1\\ln(x^2+1)dx=\\ln 2-\\int_0^1\\frac{2x^2}{x^2+1}dx=\\ln 2-2+\\frac{\\pi}{2}$. So the area is $\\frac{\\pi}{2}+\\ln 2$, giving $a=\\frac{1}{2}$.",
    "barem": "3p: $\\mathcal{A}=\\int_0^1 g(x)dx=2x^3\\big|_0^1+\\int_0^1 x'\\ln(x^2+1)dx=2+\\ln 2-\\int_0^1\\frac{2x^2}{x^2+1}dx$; 2p: $2+\\ln 2-2+\\frac{\\pi}{2}=a\\pi+\\ln 2$, so $a=\\frac{1}{2}$",
    "trap": "Losing the $\\ln 2$ term or dividing $\\int_0^1\\frac{2x^2}{x^2+1}dx$ incorrectly (it is $2-\\frac{\\pi}{2}$)."

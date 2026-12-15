@@ -9,7 +9,10 @@
    "statement": "Determinați numărul complex $z$, știind că $2\\bar{z}-z=1-3i$, unde $\\bar{z}$ este conjugatul lui $z$.",
    "kind": "answer",
    "answer": "z=1+i",
-   "accepted": ["1+i", "z=1+i"],
+   "accepted": [
+    "1+i",
+    "z=1+i"
+   ],
    "solution": "Let $z=a+bi$, so $\\bar{z}=a-bi$. Then $2\\bar{z}-z=2a-2bi-a-bi=a-3bi$. Matching $a-3bi=1-3i$ gives $a=1$ and $b=1$, so $z=1+i$.",
    "barem": "3p: $2\\bar{z}-z=a-3bi$; 2p: $a=1$, $b=1$, $z=1+i$",
    "trap": "Treating $\\bar{z}$ as $z$, or getting the sign of the imaginary part wrong."
@@ -20,7 +23,10 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-mx+1$, unde $m$ este număr real. Determinați numerele reale $m$, știind că vârful parabolei asociate funcției $f$ se află pe axa $Ox$.",
    "kind": "answer",
    "answer": "m\\in\\{-2,2\\}",
-   "accepted": ["-2,2"],
+   "accepted": [
+    "-2,2",
+    "2,-2"
+   ],
    "solution": "The vertex lies on $Ox$ exactly when its ordinate is 0, i.e. $y_V=-\\frac{\\Delta}{4}=0$, so $\\Delta=0$. Here $\\Delta=m^2-4$, so $m^2=4$, giving $m=\\pm 2$.",
    "barem": "3p: $y_V=0 \\Leftrightarrow \\Delta=0$ and $\\Delta=m^2-4$; 2p: $m=-2$ or $m=2$",
    "trap": "Using $x_V=0$ instead of $y_V=0$."
@@ -31,7 +37,10 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\frac{\\lg x}{\\lg(x+2)}=\\frac{1}{2}$.",
    "kind": "answer",
    "answer": "x=2",
-   "accepted": ["2", "x=2"],
+   "accepted": [
+    "2",
+    "x=2"
+   ],
    "solution": "The domain requires $x>0$ and $x+2>0$ with $\\lg(x+2)\\neq 0$, so $x>0$ and $x\\neq -1$. Cross-multiplying gives $2\\lg x=\\lg(x+2)$, i.e. $x^2=x+2$, so $x^2-x-2=0$, giving $x=-1$ or $x=2$. Only $x=2$ lies in the domain.",
    "barem": "3p: $\\lg x^2=\\lg(x+2)$ giving $x^2-x-2=0$; 2p: $x=-1$ rejected, $x=2$ accepted",
    "trap": "Keeping $x=-1$ without checking that $\\lg x$ is defined only for $x>0$."
@@ -42,7 +51,9 @@
    "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele distincte și impare.",
    "kind": "answer",
    "answer": "\\frac{2}{9}",
-   "accepted": ["2/9"],
+   "accepted": [
+    "2/9"
+   ],
    "solution": "There are $90$ two-digit numbers, all equally likely. The favourable numbers have two distinct odd digits: the tens digit has 5 choices and the units digit has 4 choices, giving $20$. So $p=\\frac{20}{90}=\\frac{2}{9}$.",
    "barem": "1p: 90 possible cases; 2p: 20 favourable cases; 2p: $p=\\frac{2}{9}$",
    "trap": "Counting 0 as a possible tens or units digit, or forgetting that the digits must be distinct."
@@ -53,7 +64,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctul $A(-5,2)$ și dreapta $d$ de ecuație $y=x+1$. Determinați ecuația dreptei care trece prin punctul $A$ și este perpendiculară pe dreapta $d$.",
    "kind": "answer",
    "answer": "y=-x-3",
-   "accepted": ["y=-x-3"],
+   "accepted": [
+    "y=-x-3",
+    "x+y+3=0"
+   ],
    "solution": "The slope of $d$ is $m_d=1$, so a line perpendicular to $d$ has slope $-1$. Through $A(-5,2)$: $y-2=-(x+5)$, which gives $y=-x-3$.",
    "barem": "3p: perpendicular slope $m=-1$; 2p: $y=-x-3$",
    "trap": "Using the same slope $1$ instead of the negative reciprocal."
@@ -86,7 +100,10 @@
    "statement": "Determinați numerele reale $m$, știind că $\\det(M(m))=0$.",
    "kind": "answer",
    "answer": "m\\in\\{-1,\\frac{1}{2}\\}",
-   "accepted": ["-1,1/2", "1/2,-1"],
+   "accepted": [
+    "-1,1/2",
+    "1/2,-1"
+   ],
    "solution": "It is a known factorisation: $\\det(M(m))=2(m+1)(2m-1)^2$. Setting it to zero gives $m=-1$ or $m=\\frac{1}{2}$.",
    "barem": "3p: $\\det(M(m))=2(m+1)(2m-1)^2$; 2p: $m=-1$ or $m=\\frac{1}{2}$",
    "trap": "Dropping the double root $m=\\frac{1}{2}$ or writing $(2m-1)^2$ as $(m-1)^2$."
@@ -119,7 +136,11 @@
    "statement": "Determinați numărul real $x$ pentru care $x*x*x=-\\frac{1}{2}$.",
    "kind": "answer",
    "answer": "x=-\\frac{1}{2}",
-   "accepted": ["-1/2", "x=-1/2"],
+   "accepted": [
+    "-1/2",
+    "x=-1/2",
+    "-0.5"
+   ],
    "solution": "By part a), $x*x*x=16\\left(x+\\frac{3}{4}\\right)^3-\\frac{3}{4}$. Setting this to $-\\frac{1}{2}$ gives $\\left(x+\\frac{3}{4}\\right)^3=\\frac{1}{64}$, so $x+\\frac{3}{4}=\\frac{1}{4}$ and $x=-\\frac{1}{2}$.",
    "barem": "2p: $x*x*x=16\\left(x+\\frac{3}{4}\\right)^3-\\frac{3}{4}$; 3p: $\\left(x+\\frac{3}{4}\\right)^3=\\frac{1}{64}$, so $x=-\\frac{1}{2}$",
    "trap": "Computing $x*x*x$ as $(x*x)*x$ with a wrong intermediate step, or losing the $-\\frac{3}{4}$ term."
@@ -130,7 +151,10 @@
    "statement": "Determinați numerele reale $a$, știind că $f(x)*f(y)=f(x+y)$, pentru orice numere reale $x$ și $y$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=ae^x-\\frac{3}{4}$.",
    "kind": "answer",
    "answer": "a\\in\\{0,\\frac{1}{4}\\}",
-   "accepted": ["0,1/4", "1/4,0"],
+   "accepted": [
+    "0,1/4",
+    "1/4,0"
+   ],
    "solution": "Using part a), $f(x)*f(y)=4\\left(ae^x\\right)\\left(ae^y\\right)-\\frac{3}{4}=4a^2e^{x+y}-\\frac{3}{4}$. The right side is $f(x+y)=ae^{x+y}-\\frac{3}{4}$. Comparing coefficients of $e^{x+y}$ gives $4a^2=a$, so $a=0$ or $a=\\frac{1}{4}$.",
    "barem": "2p: $f(x)*f(y)=4a^2e^{x+y}-\\frac{3}{4}$; 3p: $4a^2=a$, so $a=0$ or $a=\\frac{1}{4}$",
    "trap": "Forgetting the case $a=0$, which is also a solution."

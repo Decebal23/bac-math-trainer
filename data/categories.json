@@ -11,10 +11,10 @@
     "Modulus is multiplicative: $|z_1z_2|=|z_1||z_2|$; $|z|=\\sqrt{a^2+b^2}$. Write the form the statement asks for.",
     "Geometry: $|z-z_0|=r$ is a circle, $|z-a|=|z-b|$ is the perpendicular bisector of $[AB]$."
    ],
-   "weight": 180,
-   "count": 36,
-   "vaultItems": 36,
-   "vaultPoints": 180
+   "weight": 270,
+   "count": 54,
+   "vaultItems": 54,
+   "vaultPoints": 270
   },
   {
    "id": "exp-log",
@@ -27,10 +27,10 @@
     "Substitution $t=a^x$ turns $a^{2x}+ba^x+c=0$ into a quadratic; discard roots with $t\\le 0$.",
     "Monotonicity: for $a>1$, $a^x$ is increasing; for $0<a<1$ it is decreasing. Use it to compare numbers."
    ],
-   "weight": 340,
-   "count": 68,
-   "vaultItems": 68,
-   "vaultPoints": 340
+   "weight": 415,
+   "count": 83,
+   "vaultItems": 83,
+   "vaultPoints": 415
   },
   {
    "id": "quadratic",
@@ -43,10 +43,10 @@
     "Vertex $x_V=-\\frac{b}{2a}$. The sign of $a$ decides whether the parabola has a minimum or a maximum.",
     "Sign table: $ax^2+bx+c\\ge 0$ on $\\mathbb{R}$ requires $a>0$ and $\\Delta\\le 0$."
    ],
-   "weight": 205,
-   "count": 41,
-   "vaultItems": 41,
-   "vaultPoints": 205
+   "weight": 270,
+   "count": 54,
+   "vaultItems": 54,
+   "vaultPoints": 270
   },
   {
    "id": "progressions",
@@ -59,10 +59,10 @@
     "Recognise the progression from a condition on $a_k$ and $S_k$, then solve the system for $a_1$ and $r$ (or $q$).",
     "A sum of terms in a given progression: check the number of terms $n$ (off-by-one is the usual loss)."
    ],
-   "weight": 120,
-   "count": 24,
-   "vaultItems": 24,
-   "vaultPoints": 120
+   "weight": 150,
+   "count": 30,
+   "vaultItems": 30,
+   "vaultPoints": 150
   },
   {
    "id": "combinatorics",
@@ -75,10 +75,10 @@
     "Binomial: $(a+b)^n=\\sum_{k=0}^{n}C_n^k a^{n-k}b^k$. General term $T_{k+1}=C_n^k a^{n-k}b^k$.",
     "Complementary counting and the complement event: $P(\\bar A)=1-P(A)$ often saves a whole case analysis."
    ],
-   "weight": 370,
-   "count": 74,
-   "vaultItems": 74,
-   "vaultPoints": 370
+   "weight": 495,
+   "count": 99,
+   "vaultItems": 99,
+   "vaultPoints": 495
   },
   {
    "id": "vectors",
@@ -91,10 +91,10 @@
     "Distance from $M(x_0,y_0)$ to $ax+by+c=0$ is $d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$.",
     "Area of a triangle: $\\frac{1}{2}\\left|\\det(\\overrightarrow{AB},\\overrightarrow{AC})\\right|$. Midpoint: $M=\\left(\\frac{x_A+x_B}{2},\\frac{y_A+y_B}{2}\\right)$."
    ],
-   "weight": 405,
-   "count": 81,
-   "vaultItems": 81,
-   "vaultPoints": 405
+   "weight": 545,
+   "count": 109,
+   "vaultItems": 109,
+   "vaultPoints": 545
   },
   {
    "id": "trig",
@@ -107,10 +107,10 @@
     "Triangle relations: law of sines $\\frac{a}{\\sin A}=2R$, law of cosines $a^2=b^2+c^2-2bc\\cos A$.",
     "Equations: list all solutions in the given interval and check the domain (for $\\tan$, $\\cos x\\neq 0$)."
    ],
-   "weight": 350,
-   "count": 70,
-   "vaultItems": 70,
-   "vaultPoints": 350
+   "weight": 475,
+   "count": 95,
+   "vaultItems": 95,
+   "vaultPoints": 475
   },
   {
    "id": "functions",
@@ -123,10 +123,10 @@
     "Composition $(g\\circ f)(x)=g(f(x))$: compute the inner function first, and keep its domain.",
     "Equations with radicals or modulus: isolate the root, square with the domain condition, and check every solution back in the original equation."
    ],
-   "weight": 290,
-   "count": 58,
-   "vaultItems": 58,
-   "vaultPoints": 290
+   "weight": 425,
+   "count": 85,
+   "vaultItems": 85,
+   "vaultPoints": 425
   },
   {
    "id": "matrices",
@@ -139,10 +139,10 @@
     "Inverse of $2\\times 2$: $A^{-1}=\\frac{1}{\\det A}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$, exists iff $\\det A\\neq 0$.",
     "Powers and identities: $A^n$ by finding $A^2$ and a pattern, or by $A=I+N$ with $N^2=0$ when the statement suggests it."
    ],
-   "weight": 1020,
-   "count": 204,
-   "vaultItems": 204,
-   "vaultPoints": 1020
+   "weight": 1355,
+   "count": 271,
+   "vaultItems": 271,
+   "vaultPoints": 1355
   },
   {
    "id": "systems",
@@ -155,10 +155,10 @@
     "Gauss elimination: keep an equivalent system at each step and write the final solution set with parameters.",
     "Homogeneous systems always have $x=0$; they have nonzero solutions iff $\\det A=0$."
    ],
-   "weight": 175,
-   "count": 35,
-   "vaultItems": 35,
-   "vaultPoints": 175
+   "weight": 255,
+   "count": 51,
+   "vaultItems": 51,
+   "vaultPoints": 255
   },
   {
    "id": "groups",
@@ -171,10 +171,10 @@
     "Morphisms and finite groups: order of an element $x^n=e$; a subgroup needs $e$ and closure under the operation and inverses.",
     "Monoid or group? A set with an operation is a group only if every element has an inverse in the same set."
    ],
-   "weight": 610,
-   "count": 122,
-   "vaultItems": 122,
-   "vaultPoints": 610
+   "weight": 775,
+   "count": 155,
+   "vaultItems": 155,
+   "vaultPoints": 775
   },
   {
    "id": "polynomials",
@@ -187,10 +187,10 @@
     "Division and roots: a root $\\alpha$ gives $(x-\\alpha)\\mid f(x)$. Factor first, then solve.",
     "Rational roots: the candidates are $\\pm\\frac{p}{q}$ with $p\\mid d$ and $q\\mid a$."
    ],
-   "weight": 400,
-   "count": 80,
-   "vaultItems": 80,
-   "vaultPoints": 400
+   "weight": 595,
+   "count": 119,
+   "vaultItems": 119,
+   "vaultPoints": 595
   },
   {
    "id": "limits",
@@ -203,10 +203,10 @@
     "One-sided limits for piecewise functions and for $|x|$, $\\frac{1}{x}$ at $0$. Compare left and right limits.",
     "Asymptotes: $\\lim_{x\\to\\infty} f(x)=L$ gives $y=L$; a vertical asymptote needs an infinite one-sided limit."
    ],
-   "weight": 270,
-   "count": 54,
-   "vaultItems": 54,
-   "vaultPoints": 270
+   "weight": 380,
+   "count": 76,
+   "vaultItems": 76,
+   "vaultPoints": 380
   },
   {
    "id": "sequences",
@@ -219,10 +219,10 @@
     "Recurrent sequences: prove a closed form by induction, then compute the limit from the formula.",
     "Squeeze theorem: sandwich $a_n$ between two sequences with the same limit."
    ],
-   "weight": 110,
-   "count": 22,
-   "vaultItems": 22,
-   "vaultPoints": 110
+   "weight": 140,
+   "count": 28,
+   "vaultItems": 28,
+   "vaultPoints": 140
   },
   {
    "id": "derivatives",
@@ -235,10 +235,10 @@
     "L'Hôpital for $\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$: differentiate numerator and denominator, then recheck the form.",
     "Derivative of $|x|$ or piecewise functions at a junction point: compare the one-sided derivatives."
    ],
-   "weight": 450,
-   "count": 90,
-   "vaultItems": 90,
-   "vaultPoints": 450
+   "weight": 615,
+   "count": 123,
+   "vaultItems": 123,
+   "vaultPoints": 615
   },
   {
    "id": "study",
@@ -251,10 +251,10 @@
     "Inequalities by derivatives: study $g(x)=f(x)-h(x)$ and show $g\\ge 0$ through its minimum.",
     "Number of solutions of $f(x)=m$: read the variation table and count the crossings with the horizontal line $y=m$."
    ],
-   "weight": 420,
-   "count": 84,
-   "vaultItems": 84,
-   "vaultPoints": 420
+   "weight": 575,
+   "count": 115,
+   "vaultItems": 115,
+   "vaultPoints": 575
   },
   {
    "id": "antiderivatives",
@@ -267,10 +267,10 @@
     "Substitution $t=g(x)$: rewrite $dx$ in terms of $dt$ and change the integration variable consistently.",
     "Rational functions: decompose into partial fractions; never forget the constant $C$."
    ],
-   "weight": 65,
-   "count": 13,
-   "vaultItems": 13,
-   "vaultPoints": 65
+   "weight": 80,
+   "count": 16,
+   "vaultItems": 16,
+   "vaultPoints": 80
   },
   {
    "id": "integrals",
@@ -283,10 +283,10 @@
     "Properties: $\\int_a^a f=0$, $\\int_a^b f=-\\int_b^a f$, and additivity over intervals. Use symmetry of even or odd integrands.",
     "Limits of integrals and inequalities: compare $f$ with a simpler bound before you integrate."
    ],
-   "weight": 880,
-   "count": 176,
-   "vaultItems": 176,
-   "vaultPoints": 880
+   "weight": 1185,
+   "count": 237,
+   "vaultItems": 237,
+   "vaultPoints": 1185
   }
  ],
  "guide": "# Perfect 10 guide: Bac math\n\n## The paper you will sit (M_mate-info)\n\n| Part | Items | Points | Notes |\n|---|---|---|---|\n| Oficiu | - | 10 | free |\n| **I** | 6 short items × 5 p | 30 | final answers only, but write the key step |\n| **II** | 2 problems × 3 items × 5 p | 30 | algebra, analysis, geometry, with proofs |\n| **III** | 2 problems × 3 items × 5 p | 30 | matrices, groups, limits, integrals |\n\nEvery item is worth 5 points. The barem gives partial credit for each step, so a correct method with a small slip still scores most of the points.\n\n## Tips that cost points when missed\n\n- **Write every step the barem scores.** Partial credit is given for the correct setup, not only for the final answer.\n- **Check domain conditions**: denominators, square roots, logarithms, and $a>0$, $a\\neq 1$ for exponentials.\n- **Simplify final answers** and give them in the form the statement asks: intervals, sets, exact values such as $\\frac{\\pi}{4}$ or $\\sqrt{2}$.\n- **Verify** a solution by substitution when the statement allows it, especially for equations with radicals or modulus.\n- **Watch the notation**: $(3,+\\infty)$ is an open interval, $\\{-1,2\\}$ is a set, and $z_3$ is not $z^3$.\n"

@@ -20,7 +20,9 @@
    "statement": "Calculați produsul $f(1)f(2)f(3)f(4)$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-3$.",
    "kind": "answer",
    "answer": "0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "Avem $f(3)=3-3=0$, deci produsul $f(1)f(2)f(3)f(4)$ este zero.",
    "barem": "3p: $f(3)=0$; 2p: produsul $f(1)f(2)f(3)f(4)=0$",
    "trap": "Calculul fiecărui factor fără a observa că $f(3)=0$ anulează produsul."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(x^2-4x+4\\right)=0$.",
    "kind": "answer",
    "answer": "S=\\{1,3\\}",
-   "accepted": ["1,3"],
+   "accepted": [
+    "1,3"
+   ],
    "solution": "Ecuația devine $x^2-4x+4=2^0=1$, adică $x^2-4x+3=0$. Rădăcinile sunt $x_1=1$ și $x_2=3$, care verifică ecuația.",
    "barem": "2p: $x^2-4x+4=1 \\Leftrightarrow x^2-4x+3=0$; 3p: $x_1=1$ și $x_2=3$ care verifică ecuația",
    "trap": "Scrierea $\\log_2 (\\cdot)=0$ ca $x^2-4x+4=0$ în loc de $=1$."
@@ -42,7 +46,9 @@
    "statement": "Determinați câte numere naturale impare, de trei cifre distincte, se pot forma cu cifrele $2$, $3$ și $4$.",
    "kind": "answer",
    "answer": "2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "Numărul trebuie să se termine în $3$, deci ultima cifră este fixată. Primele două cifre se ordonează din $\\{2,4\\}$ în $2$ moduri. Avem $2$ numere: $243$ și $423$.",
    "barem": "2p: ultima cifră este $3$; 3p: cifra unităților este $3$ și se obțin $243$, $423$",
    "trap": "Uitarea că numărul trebuie să fie impar (ultima cifră trebuie să fie $3$)."
@@ -53,7 +59,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(2,3)$. Determinați ecuația dreptei $d$ care trece prin punctul $A$ și este perpendiculară pe dreapta $AB$.",
    "kind": "answer",
    "answer": "y=-x+3",
-   "accepted": ["y=-x+3"],
+   "accepted": [
+    "y=-x+3"
+   ],
    "solution": "Panta dreptei $AB$ este $m_{AB}=\\frac{3-2}{2-1}=1$. Din perpendicularitate, $m_d\\cdot m_{AB}=-1$, deci $m_d=-1$. Dreapta $d$ trece prin $A(1,2)$: $y-2=-(x-1)$, adică $y=-x+3$.",
    "barem": "3p: $m_{AB}=1$ și $m_d=-1$; 2p: ecuația dreptei $d$ este $y=-x+3$",
    "trap": "Folosirea pantei $m_{AB}$ în loc de $-\\frac{1}{m_{AB}}$, sau eroare la calculul pantei."
@@ -97,7 +105,9 @@
    "statement": "Determinați numerele reale $x$ pentru care $B\\left(x^2+1\\right)B(x)=B\\left(x^2+x+1\\right)$.",
    "kind": "answer",
    "answer": "x=0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "Calculând produsul, elementul $(1,1)$ este $1+3x(x^2+1)=3x^3+3x+1$, iar elementul $(1,1)$ din membrul drept este $1$. Deci $3x^3+3x=0$, adică $x(x^2+1)=0$. Singura soluție reală este $x=0$. Elementul $(1,3)$ este $x^2+x+1$ în ambii membri, deci nu adaugă restricții.",
    "barem": "3p: calculul produsului și al matricelor; 2p: $3x^3+3x+1=1 \\Leftrightarrow x=0$",
    "trap": "Ignorarea soluțiilor complexe $x^2=-1$ (nu sunt reale), sau eroare la elementul $(1,1)$ al produsului."
@@ -119,7 +129,9 @@
    "statement": "Determinați numerele naturale $n$ pentru care $n\\circ n=11$.",
    "kind": "answer",
    "answer": "n=7",
-   "accepted": ["7"],
+   "accepted": [
+    "7"
+   ],
    "solution": "$n\\circ n=\\frac{1}{2}(n-3)^2+3=11$ dă $(n-3)^2=16$, deci $n-3=\\pm 4$. Soluțiile sunt $n=7$ și $n=-1$. Doar $n=7$ este număr natural.",
    "barem": "2p: $n\\circ n=\\frac{1}{2}(n-3)^2+3$; 3p: $(n-3)^2=16$, $n_1=-1$ (nu convine) și $n_2=7$ (convine)",
    "trap": "Includerea lui $n=-1$, care nu este număr natural."
@@ -130,7 +142,9 @@
    "statement": "Calculați $1\\circ 2\\circ 3\\circ\\dots\\circ 2015$.",
    "kind": "answer",
    "answer": "3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "Pentru orice $x$ avem $x\\circ 3=3$ și $3\\circ y=3$, deci $3$ este element absorbant. Legea fiind asociativă, grupăm $4\\circ 5\\circ\\dots\\circ 2015$ și obținem $3\\circ(\\dots)=3$, deci $1\\circ 2\\circ 3\\circ\\dots\\circ 2015=(1\\circ 2)\\circ 3\\circ(4\\circ\\dots)=3$.",
    "barem": "2p: $x\\circ 3=3$ și $3\\circ y=3$; 3p: $1\\circ 2\\circ 3\\circ\\dots\\circ 2015=3$",
    "trap": "Calculul expresiei fără a observa că $3$ este absorbant."
@@ -163,7 +177,9 @@
    "statement": "Determinați coordonatele punctului situat pe graficul funcției $f$, în care tangenta la graficul funcției $f$ este paralelă cu dreapta de ecuație $y=-3x$.",
    "kind": "answer",
    "answer": "(2,4)",
-   "accepted": ["(2,4)"],
+   "accepted": [
+    "(2,4)"
+   ],
    "solution": "Paralelismul cu $y=-3x$ cere $f'(x)=-3$. Din $-\\frac{3}{(x-1)^2}=-3$ rezultă $(x-1)^2=1$, deci $x=2$ (singura soluție din $(1,+\\infty)$). Atunci $f(2)=\\frac{4}{1}=4$.",
    "barem": "3p: $f'(x)=-3 \\Leftrightarrow (x-1)^2=1$; 2p: $x=2$ și $y=4$",
    "trap": "Pierderea soluției $x=0$ care nu aparține intervalului, sau calculul greșit al lui $f(2)$."
@@ -185,7 +201,12 @@
    "statement": "Determinați primitiva $F$ a funcției $f$ pentru care $F(1)=0$.",
    "kind": "answer",
    "answer": "F(x)=(x-1)e^x",
-   "accepted": ["(x-1)e^x"],
+   "accepted": [
+    "(x-1)e^x",
+    "(x-1)*e^x",
+    "e^x(x-1)",
+    "xe^x-e^x"
+   ],
    "solution": "Integrând prin părți, $\\int xe^x\\,dx=(x-1)e^x+c$. Din $F(1)=0$ rezultă $c=0$, deci $F(x)=(x-1)e^x$.",
    "barem": "3p: $F(x)=(x-1)e^x+c$; 2p: $F(1)=0 \\Rightarrow c=0$",
    "trap": "Eroare la integrarea prin părți (uitarea derivatei lui $x$ sau a semnului)."

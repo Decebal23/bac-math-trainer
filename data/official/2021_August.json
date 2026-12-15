@@ -9,7 +9,9 @@
    "statement": "Calculați media aritmetică a numerelor reale $a=2021-\\sqrt2$ și $b=2021+\\sqrt2$.",
    "kind": "answer",
    "answer": "2021",
-   "accepted": ["2021"],
+   "accepted": [
+    "2021"
+   ],
    "solution": "$m_a=\\frac{a+b}{2}=\\frac{(2021-\\sqrt2)+(2021+\\sqrt2)}{2}=\\frac{2\\cdot2021}{2}=2021$.",
    "barem": "3p: $m_a=\\frac{a+b}{2}=\\frac{2021-\\sqrt2+2021+\\sqrt2}{2}$; 2p: $=\\frac{2\\cdot2021}{2}=2021$",
    "trap": "Adding the two numbers and forgetting to divide by 2, which gives 4042."
@@ -20,7 +22,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-3x+1$. Determinați numărul real $m$, știind că punctul $A(1,m)$ aparține graficului funcției $f$.",
    "kind": "answer",
    "answer": "m=-1",
-   "accepted": ["-1"],
+   "accepted": [
+    "-1"
+   ],
    "solution": "$A(1,m)$ is on the graph iff $f(1)=m$. Then $f(1)=1-3+1=-1$, so $m=-1$.",
    "barem": "3p: $f(1)=m\\Leftrightarrow1-3+1=m$; 2p: $m=-1$",
    "trap": "Computing $f(1)$ with a sign error, for example $1+3+1=5$."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(\\sqrt{x}+3\\right)+\\log_3\\left(\\sqrt{x}-3\\right)=2$.",
    "kind": "answer",
    "answer": "x=18",
-   "accepted": ["18"],
+   "accepted": [
+    "18"
+   ],
    "solution": "Domain: $\\sqrt x>3$, i.e. $x>9$. The equation becomes $\\log_3\\left(x-9\\right)=2$, so $x-9=9$ and $x=18$, which satisfies the domain.",
    "barem": "3p: $\\log_3\\left(\\left(\\sqrt x+3\\right)\\left(\\sqrt x-3\\right)\\right)=2$, so $\\left(\\sqrt x\\right)^2-9=3^2$; 2p: $x-9=9$, so $x=18$, which is valid",
    "trap": "Not checking the domain $x>9$, or squaring incorrectly and losing the condition $\\sqrt{x}>3$."
@@ -42,7 +48,9 @@
    "statement": "Determinați numărul de elemente ale unei mulțimi, știind că aceasta are exact $16$ submulțimi.",
    "kind": "answer",
    "answer": "n=4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "A set with $n$ elements has $2^n$ subsets. So $2^n=16$, giving $n=4$.",
    "barem": "3p: a set with $n$ elements has $2^n$ subsets; 2p: $2^n=16$, so $n=4$",
    "trap": "Confusing the number of subsets $2^n$ with $n$ or with $2n$."
@@ -53,7 +61,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $M(3,0)$, $N(8,3)$ și $P(6,3)$. Determinați coordonatele punctului $Q$, știind că $\\overrightarrow{MN}+\\overrightarrow{MP}=\\overrightarrow{MQ}$.",
    "kind": "answer",
    "answer": "Q(11,6)",
-   "accepted": ["(11,6)", "11,6"],
+   "accepted": [
+    "(11,6)",
+    "11,6"
+   ],
    "solution": "$MNQP$ is a parallelogram with $\\overrightarrow{MN}=(5,3)$ and $\\overrightarrow{MP}=(3,3)$. Then $\\overrightarrow{MQ}=(8,6)$, so $Q=M+(8,6)=(11,6)$.",
    "barem": "3p: $MNQP$ is a parallelogram, so $MQ$ and $PN$ have the same midpoint; 2p: $x_Q=11$ and $y_Q=6$",
    "trap": "Computing $\\overrightarrow{MN}$ and $\\overrightarrow{MP}$ with reversed subtraction (for example $M-N$), which gives the wrong point."
@@ -130,7 +141,9 @@
    "statement": "Determinați numărul real $x$, știind că $\\left(mx^3\\right)\\circ\\left(-mx^2\\right)=m$, pentru orice $m\\in(0,+\\infty)$.",
    "kind": "answer",
    "answer": "x=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "$\\left(mx^3\\right)\\circ\\left(-mx^2\\right)=-m^2x^5-m\\left(mx^3-mx^2\\right)+m^2+m=m$. Dividing by $m^2>0$ and simplifying gives $x^5+x^3-x^2-1=0$, i.e. $\\left(x^2+1\\right)\\left(x^3-1\\right)=0$. Since $x^2+1>0$, $x^3=1$, so $x=1$.",
    "barem": "2p: $-m^2x^5-m\\left(mx^3-mx^2\\right)+m^2+m=m\\Leftrightarrow m^2\\left(x^5+x^3-x^2-1\\right)=0$; 3p: $\\left(x^2+1\\right)\\left(x^3-1\\right)=0$, so $x=1$",
    "trap": "Dropping the factor $m^2$ or the term $+m(m+1)$, which changes the polynomial in $x$."
@@ -152,7 +165,7 @@
    "statement": "Determinați intervalele de monotonie ale funcției $f$.",
    "kind": "answer",
    "answer": "f \\text{ descrescătoare pe } (0,1],\\ f \\text{ crescătoare pe } [1,+\\infty)",
-   "accepted": ["descrescatoare pe (0,1], crescatoare pe [1,inf)", "(0,1] descrescatoare, [1,inf) crescatoare"],
+   "accepted": [],
    "solution": "$f'(x)=0$ iff $x=1$ on $(0,+\\infty)$. On $(0,1)$, $f'(x)<0$, so $f$ is strictly decreasing on $(0,1]$. On $(1,+\\infty)$, $f'(x)>0$, so $f$ is strictly increasing on $[1,+\\infty)$.",
    "barem": "2p: $f'(x)=0\\Leftrightarrow x=1$; 3p: $f'(x)\\le0$ on $(0,1]$, so $f$ is decreasing there, and $f'(x)\\ge0$ on $[1,+\\infty)$, so $f$ is increasing there",
    "trap": "Giving the closed or open endpoints wrongly, or writing the sign of $f'$ on the wrong interval."
@@ -185,7 +198,9 @@
    "statement": "Se consideră $F:\\mathbb{R}\\to\\mathbb{R}$ o primitivă a funcției $f$. Știind că graficul funcției $F$ are asimptotă oblică spre $+\\infty$, determinați panta acestei asimptote.",
    "kind": "answer",
    "answer": "m=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "For an oblique asymptote $y=mx+n$ at $+\\infty$, $m=\\lim_{x\\to+\\infty}\\frac{F(x)}{x}$. By L'Hopital, this equals $\\lim_{x\\to+\\infty}F'(x)=\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(1+\\frac{2x}{x^4+1}\\right)=1$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{F(x)}{x}=\\lim_{x\\to+\\infty}\\frac{F'(x)}{x'}=\\lim_{x\\to+\\infty}f(x)=1$; 2p: the slope of the asymptote is 1",
    "trap": "Taking the slope as $\\lim F(x)$ or as $\\lim f(x)$ without the L'Hopital step, or confusing the slope with the intercept."

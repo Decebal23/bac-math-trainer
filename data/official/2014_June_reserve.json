@@ -9,7 +9,9 @@
    "statement": "Determinați numărul real $x$ știind că numerele $2$, $4$ și $x+5$ sunt termeni consecutivi ai unei progresii geometrice.",
    "kind": "answer",
    "answer": "x=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "In a geometric progression the square of the middle term equals the product of its neighbours: $4^2=2(x+5)$. So $2(x+5)=16$, giving $x+5=8$ and $x=3$.",
    "barem": "2p: $2\\cdot(x+5)=4^2$; 3p: $x=3$",
    "trap": "Using the arithmetic-progression mean condition instead of $b^2=ac$."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{x^2-1}=2$.",
    "kind": "answer",
    "answer": "S=\\{-3,3\\}",
-   "accepted": ["-3,3"],
+   "accepted": [
+    "-3,3"
+   ],
    "solution": "Cube both sides: $x^2-1=8$, so $x^2=9$ and $x\\in\\{-3,3\\}$. Both values satisfy the equation.",
    "barem": "3p: $x^2-1=8\\Leftrightarrow x^2-9=0$; 2p: $x_1=-3$ și $x_2=3$",
    "trap": "Keeping only $x=3$ and forgetting $x=-3$."
@@ -42,7 +46,9 @@
    "statement": "Calculați probabilitatea ca alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă suma cifrelor egală cu $7$.",
    "kind": "answer",
    "answer": "\\frac{7}{90}",
-   "accepted": ["7/90"],
+   "accepted": [
+    "7/90"
+   ],
    "solution": "The two-digit numbers with digit sum 7 are $16,25,34,43,52,61,70$, so there are 7 favourable cases. There are $90$ two-digit numbers, so $p=\\frac{7}{90}$.",
    "barem": "2p: 7 numere de două cifre cu suma cifrelor egală cu 7; 1p: 90 de cazuri posibile; 2p: $p=\\frac{7}{90}$",
    "trap": "Including $70$ or $07$ incorrectly, or miscounting the total of two-digit numbers."
@@ -53,7 +59,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,4)$ și $B(1,2)$. Determinați lungimea vectorului $\\overrightarrow{OM}$, unde punctul $M$ este mijlocul segmentului $AB$.",
    "kind": "answer",
    "answer": "3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "The midpoint is $M\\left(\\frac{-1+1}{2},\\frac{4+2}{2}\\right)=M(0,3)$. Then $OM=\\sqrt{0^2+3^2}=3$.",
    "barem": "2p: $M(0,3)$; 3p: $OM=3$",
    "trap": "Averaging the coordinates incorrectly, for example $M(0,2)$."
@@ -64,7 +72,9 @@
    "statement": "Știind că $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ și $\\cos x=\\frac{\\sqrt{3}}{2}$, calculați $\\sin 2x$.",
    "kind": "answer",
    "answer": "\\frac{\\sqrt{3}}{2}",
-   "accepted": ["sqrt(3)/2"],
+   "accepted": [
+    "sqrt(3)/2"
+   ],
    "solution": "On $\\left(0,\\frac{\\pi}{2}\\right)$, $\\cos x=\\frac{\\sqrt{3}}{2}$ gives $x=\\frac{\\pi}{6}$. Then $\\sin 2x=\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$.",
    "barem": "2p: $x=\\frac{\\pi}{6}$; 3p: $\\sin 2x=\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$",
    "trap": "Computing $\\sin 2x=2\\sin x\\cos x$ with the wrong value of $\\sin x$, or using $\\sin 2x=\\sin x$."
@@ -97,7 +107,9 @@
    "statement": "Determinați numerele reale $x$, $x\\neq-\\frac{1}{4}$, pentru care matricea $A(x)$ este egală cu inversa ei.",
    "kind": "answer",
    "answer": "x\\in\\left\\{0,-\\frac{1}{2}\\right\\}",
-   "accepted": ["0,-1/2"],
+   "accepted": [
+    "0,-1/2"
+   ],
    "solution": "$A(x)=A(x)^{-1}$ means $A(x)\\cdot A(x)=I_3$. By part b), $A(x)\\cdot A(x)=A(2x+4x^2)$, so $A(2x+4x^2)=A(0)=I_3$. Then $2x+4x^2=0$, i.e. $2x(2x+1)=0$, so $x=0$ or $x=-\\frac{1}{2}$. Both satisfy $x\\neq-\\frac{1}{4}$.",
    "barem": "3p: $A(x)\\cdot A(x)=I_3\\Rightarrow A\\left(2x+4x^2\\right)=A(0)\\Rightarrow 2x+4x^2=0$; 2p: $x_1=0$ și $x_2=-\\frac{1}{2}$",
    "trap": "Solving $A(x)=A(x)^{-1}$ without first converting it to $A(x)\\cdot A(x)=I_3$."
@@ -108,7 +120,10 @@
    "statement": "Calculați $f(0)$.",
    "kind": "answer",
    "answer": "2a",
-   "accepted": ["2a"],
+   "accepted": [
+    "2a",
+    "2*a"
+   ],
    "solution": "$f(0)=0^3+0^2-4\\cdot 0+2a=2a$.",
    "barem": "2p: $f(0)=0^3+0^2-4\\cdot 0+2a$; 3p: $f(0)=2a$",
    "trap": "Dropping the constant term $2a$."
@@ -119,7 +134,9 @@
    "statement": "Determinați numărul real $a$ știind că $1+i$ este rădăcină a polinomului $f$.",
    "kind": "answer",
    "answer": "a=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "Since $f$ has real coefficients, $1-i$ is also a root. Let $x_3$ be the third root. From Viète, $(1+i)+(1-i)+x_3=-1$, so $x_3=-3$. Also $x_1x_2x_3=-2a$, and $(1+i)(1-i)=2$, so $2\\cdot(-3)=-2a$, giving $a=3$.",
    "barem": "1p: $x_1=1+i\\Rightarrow x_2=1-i$; 2p: $x_1+x_2+x_3=-1\\Rightarrow x_3=-3$; 2p: $x_1x_2x_3=-2a\\Rightarrow a=3$",
    "trap": "Forgetting that the conjugate $1-i$ is also a root, or using the wrong sign in the product of roots."
@@ -152,7 +169,10 @@
    "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x_0=4$, situat pe graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=8",
-   "accepted": ["y=8"],
+   "accepted": [
+    "y=8",
+    "8"
+   ],
    "solution": "$f(4)=\\frac{16}{2}=8$ and $f'(4)=\\frac{4\\cdot 0}{4}=0$. The tangent line is $y-f(4)=f'(4)(x-4)$, i.e. $y=8$.",
    "barem": "2p: $y-f(4)=f'(4)(x-4)$; 3p: $f(4)=8$, $f'(4)=0$, deci $y=8$",
    "trap": "Miscalculating $f'(4)$ and getting a non-horizontal tangent."
@@ -163,7 +183,7 @@
    "statement": "Determinați intervalele de monotonie ale funcției $f$.",
    "kind": "answer",
    "answer": "f \\text{ descrescătoare pe } (2,4],\\ f \\text{ crescătoare pe } [4,+\\infty)",
-   "accepted": ["(2,4] decreasing; [4,inf) increasing"],
+   "accepted": [],
    "solution": "$f'(x)=\\frac{x(x-4)}{(x-2)^2}$. On $(2,4]$, $f'(x)\\leq 0$, so $f$ is decreasing. On $[4,+\\infty)$, $f'(x)\\geq 0$, so $f$ is increasing.",
    "barem": "1p: $f'(x)=0\\Leftrightarrow x=4$; 2p: $f'(x)\\leq 0$ pentru orice $x\\in(2,4]\\Rightarrow f$ descrescătoare pe $(2,4]$; 2p: $f'(x)\\geq 0$ pentru orice $x\\in[4,+\\infty)\\Rightarrow f$ crescătoare pe $[4,+\\infty)$",
    "trap": "Using the closed interval $[2,4]$ or wrong direction on one of the intervals; the domain starts at $2$ and is open there."
@@ -196,7 +216,9 @@
    "statement": "Calculați $\\lim_{n\\to+\\infty} I_n$.",
    "kind": "answer",
    "answer": "0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "For $x\\in[0,1]$, $x^n\\geq 0$ and $x^3+1>0$, so $I_n\\geq 0$. From part b), $I_{n+3}+I_n=\\frac{1}{n+1}$ and $I_{n+3}\\geq 0$, so $0\\leq I_n\\leq\\frac{1}{n+1}$. Since $\\frac{1}{n+1}\\to 0$, the squeeze theorem gives $\\lim I_n=0$.",
    "barem": "2p: $I_n\\geq 0$ pentru orice $n$; 3p: $0\\leq I_n\\leq\\frac{1}{n+1}\\Rightarrow\\lim_{n\\to+\\infty}I_n=0$",
    "trap": "Claiming the limit without bounding $I_n$ between $0$ and a term tending to $0$."

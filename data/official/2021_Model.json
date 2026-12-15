@@ -31,7 +31,10 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2-5}=\\sqrt{3x-1}$.",
    "kind": "answer",
    "answer": "x=4",
-   "accepted": ["4", "x=4"],
+   "accepted": [
+    "4",
+    "x=4"
+   ],
    "solution": "Square both sides to get $x^2-5=3x-1$, so $x^2-3x-4=0$ with roots $x=-1$ and $x=4$. Check the domain: $x=-1$ gives $3x-1<0$, so it is rejected. For $x=4$, $x^2-5=11$ and $3x-1=11$, so it is valid.",
    "barem": "2p: $x^2-5=3x-1 \\Rightarrow x^2-3x-4=0$; 3p: $x=-1$ rejected, $x=4$ accepted",
    "trap": "Forgetting to check the domain condition $3x-1\\ge 0$ and keeping $x=-1$."
@@ -42,7 +45,9 @@
    "statement": "Determinați numărul de elemente ale unei mulțimi $A$, știind că mulțimea $A$ are exact 15 submulțimi cu două elemente.",
    "kind": "answer",
    "answer": "6",
-   "accepted": ["6"],
+   "accepted": [
+    "6"
+   ],
    "solution": "If $A$ has $n$ elements, the number of its two-element subsets is $C_n^2=\\frac{n(n-1)}{2}$. Set $\\frac{n(n-1)}{2}=15$, so $n(n-1)=30$, giving $n=6$.",
    "barem": "2p: the number of two-element subsets is $C_n^2$ and $C_n^2=15$; 3p: $\\frac{n(n-1)}{2}=15$, so $A$ has 6 elements",
    "trap": "Solving $n(n-1)=15$ instead of $n(n-1)=30$."
@@ -64,7 +69,9 @@
    "statement": "Determinați $x\\in(0,\\pi)$, știind că $\\sin 2x+2\\sin^2 x=0$.",
    "kind": "answer",
    "answer": "x=\\frac{3\\pi}{4}",
-   "accepted": ["3pi/4"],
+   "accepted": [
+    "3pi/4"
+   ],
    "solution": "Use $\\sin 2x=2\\sin x\\cos x$ to get $2\\sin x\\cos x+2\\sin^2 x=0$, i.e. $2\\sin x(\\cos x+\\sin x)=0$. Since $x\\in(0,\\pi)$, $\\sin x\\neq 0$, so $\\cos x+\\sin x=0$, i.e. $\\tan x=-1$. In $(0,\\pi)$ this gives $x=\\frac{3\\pi}{4}$.",
    "barem": "2p: $2\\sin x(\\cos x+\\sin x)=0$; 3p: $x=\\frac{3\\pi}{4}$ since $x\\in(0,\\pi)$",
    "trap": "Dividing by $\\sin x$ without checking $\\sin x\\neq 0$ on $(0,\\pi)$, or missing the factor $\\sin x$ and losing a solution."
@@ -119,7 +126,9 @@
    "statement": "Determinați perechile $(a,b)$, cu $a,b\\in\\mathbb{Z}_3$, pentru care polinomul $f$ este divizibil cu $X+\\hat{2}$.",
    "kind": "answer",
    "answer": "(\\hat{0},\\hat{0}),\\ (\\hat{1},\\hat{2}),\\ (\\hat{2},\\hat{1})",
-   "accepted": ["(0,0),(1,2),(2,1)"],
+   "accepted": [
+    "(0,0),(1,2),(2,1)"
+   ],
    "solution": "$f$ is divisible by $X+\\hat{2}=X-\\hat{1}$ iff $f(\\hat{1})=\\hat{0}$. Compute $f(\\hat{1})=\\hat{1}+a+\\hat{2}+b=a+b$ (since $\\hat{1}+\\hat{2}=\\hat{0}$), so $a+b=\\hat{0}$. In $\\mathbb{Z}_3$ the pairs with $a+b=\\hat{0}$ are $(\\hat{0},\\hat{0})$, $(\\hat{1},\\hat{2})$ and $(\\hat{2},\\hat{1})$.",
    "barem": "3p: $f$ divisible by $X+\\hat{2}$ iff $f(\\hat{1})=\\hat{0}$, so $a+b=\\hat{0}$; 2p: the pairs $(\\hat{0},\\hat{0})$, $(\\hat{1},\\hat{2})$, $(\\hat{2},\\hat{1})$",
    "trap": "Using $f(-\\hat{2})$ with the wrong sign, or listing pairs with $a+b=\\hat{1}$ or $\\hat{2}$."

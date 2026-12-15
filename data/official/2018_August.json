@@ -20,7 +20,10 @@
    "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=11-x$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=1-11x$. Rezolvați în mulțimea numerelor reale inecuația $f(x)\\ge g(x)$.",
    "kind": "answer",
    "answer": "x\\in[-1,+\\infty)",
-   "accepted": ["[-1,inf)"],
+   "accepted": [
+    "[-1,inf)",
+    "x>=-1"
+   ],
    "solution": "The inequality is $11-x\\ge 1-11x$. Adding $11x$ and subtracting 1 gives $10x\\ge -10$, so $x\\ge -1$.",
    "barem": "3p: $11-x\\ge 1-11x \\Leftrightarrow 10x\\ge -10$; 2p: $x\\in[-1,+\\infty)$",
    "trap": "Sign error when moving the $-11x$ term across the inequality."
@@ -31,7 +34,10 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x\\cdot 2^{x+1}=72$.",
    "kind": "answer",
    "answer": "x=2",
-   "accepted": ["2", "x=2"],
+   "accepted": [
+    "2",
+    "x=2"
+   ],
    "solution": "Write $3^x\\cdot 2^{x+1}=2\\cdot 3^x\\cdot 2^x=2\\cdot 6^x$. So $2\\cdot 6^x=72$, giving $6^x=36=6^2$, hence $x=2$.",
    "barem": "3p: $(3\\cdot 2)^x\\cdot 2=72 \\Leftrightarrow 6^x=36$; 2p: $x=2$",
    "trap": "Writing $2^{x+1}$ as $2^x+1$."
@@ -42,7 +48,9 @@
    "statement": "Determinați câte numere naturale de trei cifre distincte se pot forma folosind doar cifre impare.",
    "kind": "answer",
    "answer": "60",
-   "accepted": ["60"],
+   "accepted": [
+    "60"
+   ],
    "solution": "The odd digits are $1,3,5,7,9$: five of them. The hundreds digit has 5 choices, the tens digit has 4 remaining choices, and the units digit has 3. So $5\\cdot 4\\cdot 3=60$ numbers.",
    "barem": "2p: 5 choices for the first digit and 4 for the second; 3p: $5\\cdot 4\\cdot 3=60$",
    "trap": "Allowing 0 as a digit, which is even, or forgetting that the digits must be distinct."
@@ -53,7 +61,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-3,3)$, $B(1,3)$ și $C(1,5)$. Calculați aria triunghiului $ABC$.",
    "kind": "answer",
    "answer": "4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "$AB=|1-(-3)|=4$ (horizontal side) and $BC=|5-3|=2$ (vertical side). The angle at $B$ is right, so the area is $\\frac{AB\\cdot BC}{2}=\\frac{4\\cdot 2}{2}=4$.",
    "barem": "2p: $AB=4$, $BC=2$ and right angle at $B$; 3p: area $=4$",
    "trap": "Using the distance formula incorrectly, or forgetting the factor $\\frac{1}{2}$."
@@ -64,7 +74,10 @@
    "statement": "Calculați lungimea razei cercului circumscris $\\Delta ABC$, știind că $BC=4$, $B=\\frac{\\pi}{3}$ și $C=\\frac{\\pi}{6}$.",
    "kind": "answer",
    "answer": "R=2",
-   "accepted": ["2", "R=2"],
+   "accepted": [
+    "2",
+    "R=2"
+   ],
    "solution": "The angle at $A$ is $A=\\pi-\\frac{\\pi}{3}-\\frac{\\pi}{6}=\\frac{\\pi}{2}$. By the extended law of sines, $\\frac{BC}{\\sin A}=2R$, so $2R=\\frac{4}{1}=4$ and $R=2$.",
    "barem": "2p: $A=\\frac{\\pi}{2}$; 3p: $R=\\frac{BC}{2}=2$",
    "trap": "Forgetting that $\\sin A=1$ and using the wrong side or angle in the sine law."
@@ -97,7 +110,10 @@
    "statement": "Determinați numerele reale $m$ pentru care $A(1)A(2)A(3)\\cdot\\ldots\\cdot A(10)=A\\left(m^2+m+17\\right)$.",
    "kind": "answer",
    "answer": "m\\in\\{-5,4\\}",
-   "accepted": ["-5,4", "4,-5"],
+   "accepted": [
+    "-5,4",
+    "4,-5"
+   ],
    "solution": "By part b), $A(x_1)\\cdots A(x_{10})=A(x_1+\\cdots+x_{10}-18)$. Here $\\sum_{k=1}^{10}k-18=55-18=37$, so the left side is $A(37)$. Then $m^2+m+17=37$, i.e. $m^2+m-20=0$, giving $m=4$ or $m=-5$.",
    "barem": "3p: $A(1)\\cdots A(10)=A(1+2+\\ldots+10-2\\cdot 9)$ and $m^2+m+17=37$; 2p: $m=-5$ or $m=4$",
    "trap": "Forgetting the $-2$ shift in each of the 9 applications, which gives the wrong constant."
@@ -119,7 +135,9 @@
    "statement": "Determinați numărul real $a$, știind că polinomul $f$ este divizibil cu polinomul $X-2$.",
    "kind": "answer",
    "answer": "a=-2",
-   "accepted": ["-2"],
+   "accepted": [
+    "-2"
+   ],
    "solution": "$f$ is divisible by $X-2$ exactly when $f(2)=0$. Here $f(2)=8-16+10+a=a+2$, so $a=-2$.",
    "barem": "2p: $f(2)=0$; 3p: $f(2)=a+2$, so $a=-2$",
    "trap": "Substituting $X=-2$ instead of $X=2$."
@@ -130,7 +148,9 @@
    "statement": "Determinați numărul real $a$, știind că toate rădăcinile polinomului $f$ sunt numere întregi.",
    "kind": "answer",
    "answer": "a=-2",
-   "accepted": ["-2"],
+   "accepted": [
+    "-2"
+   ],
    "solution": "Let the roots be $x_1,x_2,x_3$. Vieta gives $x_1+x_2+x_3=4$ and $x_1x_2+x_1x_3+x_2x_3=5$, so $x_1^2+x_2^2+x_3^2=16-10=6$. The integer solutions are $1,1,2$, since $1+1+4=6$ and $1+1+2=4$. Then $-a=x_1x_2x_3=2$, so $a=-2$.",
    "barem": "2p: Vieta relations and sum of squares $=6$; 3p: roots $1,1,2$ and $a=-2$",
    "trap": "Listing the roots but not checking that they satisfy all three Vieta relations."
@@ -152,7 +172,9 @@
    "statement": "Determinați abscisa punctului situat pe graficul funcției $f$, în care tangenta la graficul funcției $f$ este perpendiculară pe axa $Oy$.",
    "kind": "answer",
    "answer": "a=e^2",
-   "accepted": ["e^2"],
+   "accepted": [
+    "e^2"
+   ],
    "solution": "A tangent perpendicular to $Oy$ is horizontal, so $f'(a)=0$. From part a), $\\frac{2-\\ln a}{2a\\sqrt{a}}=0$, so $\\ln a=2$, i.e. $a=e^2$.",
    "barem": "3p: tangent perpendicular to $Oy$ means $f'(a)=0$; 2p: $2-\\ln a=0$, so $a=e^2$",
    "trap": "Setting $f'(a)$ equal to 1 or $-1$ instead of 0."

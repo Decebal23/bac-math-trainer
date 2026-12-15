@@ -20,7 +20,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+ax-a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care punctul $A(3,-3)$ aparține graficului funcției $f$.",
    "kind": "answer",
    "answer": "a=-6",
-   "accepted": ["-6"],
+   "accepted": [
+    "-6"
+   ],
    "solution": "The point $A(3,-3)$ lies on the graph iff $f(3)=-3$. Compute $f(3)=9+3a-a=9+2a$. Setting $f(3)=-3$ gives $9+2a=-3$, so $2a=-12$ and $a=-6$.",
    "barem": "3p: $f(3)=-3\\Rightarrow 9+3a-a=-3$; 2p: $a=-6$",
    "trap": "Sign slip when simplifying $3a-a$ or substituting $x=3$ wrongly."
@@ -31,7 +33,10 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(x^2+8\\right)=\\log_2\\left(8-2x\\right)$.",
    "kind": "answer",
    "answer": "S=\\{-2,0\\}",
-   "accepted": ["-2,0"],
+   "accepted": [
+    "-2,0",
+    "0,-2"
+   ],
    "solution": "Domain: $8-2x>0$, i.e. $x<4$. Equal logarithms of positive numbers give equal arguments: $x^2+8=8-2x$, so $x^2+2x=0$. Thus $x(x+2)=0$, giving $x=0$ or $x=-2$. Both lie in the domain.",
    "barem": "3p: $x^2+8=8-2x$, de unde $x^2+2x=0$; 2p: $x=-2$ sau $x=0$, care convin",
    "trap": "Forgetting to check the domain or dropping one of the two roots."
@@ -42,7 +47,9 @@
    "statement": "Determinați câte numere naturale de două cifre distincte, cu cifra zecilor pară, se pot forma cu elementele mulțimii $A=\\{1,2,3,4,5\\}$.",
    "kind": "answer",
    "answer": "8",
-   "accepted": ["8"],
+   "accepted": [
+    "8"
+   ],
    "solution": "The tens digit must be even, so it is 2 or 4: 2 choices. The units digit must differ from the tens digit, so 4 choices remain from $A$. Total: $2\\cdot 4=8$ numbers.",
    "barem": "2p: cifra zecilor se poate alege în 2 moduri; 3p: cifra unităților în 4 moduri, deci $2\\cdot 4=8$ numere",
    "trap": "Forgetting that digits must be distinct, which gives 4 instead of 5 choices for the units digit, or using 5."
@@ -53,7 +60,10 @@
    "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(0,3)$ și $B(4,0)$. Determinați coordonatele punctului $C$ pentru care $\\overrightarrow{OA}+\\overrightarrow{OB}=\\overrightarrow{OC}$.",
    "kind": "answer",
    "answer": "C(4,3)",
-   "accepted": ["(4,3)"],
+   "accepted": [
+    "(4,3)",
+    "4,3"
+   ],
    "solution": "$\\overrightarrow{OA}=3\\vec{j}$ and $\\overrightarrow{OB}=4\\vec{i}$. So $\\overrightarrow{OC}=4\\vec{i}+3\\vec{j}$, which gives $C(4,3)$.",
    "barem": "2p: $\\overrightarrow{OA}=3\\vec{j}$, $\\overrightarrow{OB}=4\\vec{i}$; 3p: $\\overrightarrow{OC}=4\\vec{i}+3\\vec{j}$, so $C(4,3)$",
    "trap": "Mixing up the coordinates of $A$ and $B$ or taking $C$ as the midpoint."
@@ -97,7 +107,7 @@
    "statement": "Determinați matricea $X\\in\\mathcal{M}_3(\\mathbb{R})$ pentru care $A(1)\\cdot X\\cdot A(0)=I_3$.",
    "kind": "answer",
    "answer": "X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}",
-   "accepted": ["[[1,0,0],[1,1,1],[0,0,1]]"],
+   "accepted": [],
    "solution": "From $A(1)\\cdot X\\cdot A(0)=I_3$ we get $X=A(1)^{-1}\\cdot A(0)^{-1}$. By part b) with $a=1$, $b=0$ or direct check, $A(1)^{-1}=A(1)$ and $A(0)^{-1}=A(0)$. Multiply $A(1)\\cdot A(0)$ to get $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$.",
    "barem": "2p: $\\left(A(1)\\right)^{-1}=A(1)$, $\\left(A(0)\\right)^{-1}=A(0)$; 3p: $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$",
    "trap": "Using the wrong order of multiplication, $A(0)\\cdot A(1)$ instead of $A(1)\\cdot A(0)$."
@@ -152,7 +162,9 @@
    "statement": "Determinați ecuația asimptotei oblice spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=x",
-   "accepted": ["y=x"],
+   "accepted": [
+    "y=x"
+   ],
    "solution": "Slope: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(1-\\frac{e^{-x}}{x(x-1)}\\right)=1$. Intercept: $n=\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\left(-\\frac{e^{-x}}{x-1}\\right)=0$. So the oblique asymptote is $y=x$.",
    "barem": "3p: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$; 2p: $n=\\lim_{x\\to+\\infty}(f(x)-x)=0$, deci $y=x$",
    "trap": "Computing only the slope and forgetting to find the intercept $n$."

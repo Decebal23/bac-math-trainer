@@ -20,7 +20,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=4x-1$. Calculați $f(1)+f(2)+\\ldots+f(10)$.",
    "kind": "answer",
    "answer": "210",
-   "accepted": ["210"],
+   "accepted": [
+    "210"
+   ],
    "solution": "$f(1)+\\ldots+f(10)=4(1+2+\\ldots+10)-10=4\\cdot 55-10=210$.",
    "barem": "3p: $4(1+2+\\ldots+10)-10$; 2p: $210$",
    "trap": "Forgetting to subtract $10$ (one $-1$ per term) after summing $4x$."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x)=\\log_2(1+x)$.",
    "kind": "answer",
    "answer": "x=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Equal bases give $2x=1+x$, so $x=1$. Check: $2x=2>0$ and $1+x=2>0$, so $x=1$ is valid.",
    "barem": "3p: $2x=1+x$; 2p: $x=1$ (verified)",
    "trap": "Forgetting to check that both arguments of the logarithms are positive."
@@ -42,7 +46,9 @@
    "statement": "După o scumpire cu $10\\%$ prețul unui produs este $2200$ de lei. Calculați prețul produsului înainte de scumpire.",
    "kind": "answer",
    "answer": "2000",
-   "accepted": ["2000"],
+   "accepted": [
+    "2000"
+   ],
    "solution": "Let $x$ be the initial price. Then $x+10\\%\\cdot x=1.1x=2200$, so $x=2000$ lei.",
    "barem": "2p: $x+10\\%\\cdot x=2200$; 3p: $x=2000$ lei",
    "trap": "Taking $10\\%$ of $2200$ and subtracting it, which gives $1980$ instead of $2000$."
@@ -53,7 +59,9 @@
    "statement": "Determinați numărul real $a$ pentru care vectorii $\\vec{u}=\\vec{i}+4\\vec{j}$ și $\\vec{v}=2\\vec{i}+(a+1)\\vec{j}$ sunt coliniari.",
    "kind": "answer",
    "answer": "a=7",
-   "accepted": ["7"],
+   "accepted": [
+    "7"
+   ],
    "solution": "Collinearity gives $\\frac{1}{2}=\\frac{4}{a+1}$, so $a+1=8$ and $a=7$.",
    "barem": "3p: $\\frac{2}{1}=\\frac{a+1}{4}$ (proportion of coordinates); 2p: $a=7$",
    "trap": "Inverting the proportion (writing $\\frac{1}{2}=\\frac{a+1}{4}$ with the wrong order of coordinates)."
@@ -64,7 +72,9 @@
    "statement": "Determinați $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, știind că $\\frac{3\\sin x+\\cos x}{\\sin x}=4$.",
    "kind": "answer",
    "answer": "x=\\frac{\\pi}{4}",
-   "accepted": ["pi/4"],
+   "accepted": [
+    "pi/4"
+   ],
    "solution": "$3\\sin x+\\cos x=4\\sin x$ gives $\\sin x=\\cos x$. On $\\left(0,\\frac{\\pi}{2}\\right)$ this means $x=\\frac{\\pi}{4}$.",
    "barem": "3p: $\\sin x=\\cos x$; 2p: $x=\\frac{\\pi}{4}$",
    "trap": "Forgetting that $\\sin x\\neq 0$ on the interval, so dividing by $\\sin x$ is allowed."
@@ -97,7 +107,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $P_n(n,n^2)$, unde $n$ este un număr natural nenul. Determinați numărul natural $n$, $n\\geq 3$, pentru care aria triunghiului $P_1P_2P_n$ este egală cu $1$.",
    "kind": "answer",
    "answer": "n=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "Area $=\\frac{1}{2}|\\Delta|$ with $\\Delta=\\begin{vmatrix}1&1&1\\\\2&4&1\\\\n&n^2&1\\end{vmatrix}=(n-1)(n-2)$. Setting the area to $1$ gives $(n-1)(n-2)=2$, so $n=3$ (since $n\\geq 3$).",
    "barem": "2p: $\\Delta=(n-1)(n-2)$; 3p: $\\frac{1}{2}|\\Delta|=1 \\Leftrightarrow (n-1)(n-2)=2 \\Leftrightarrow n=3$",
    "trap": "Using the area formula without the factor $\\frac{1}{2}$, which gives $(n-1)(n-2)=1$ instead of $2$."
@@ -119,7 +131,9 @@
    "statement": "Determinați numărul real $m$ pentru care rădăcinile polinomului $f$ verifică relația $x_1+x_2=x_3$.",
    "kind": "answer",
    "answer": "m=-2",
-   "accepted": ["-2"],
+   "accepted": [
+    "-2"
+   ],
    "solution": "By Vieta, $x_1+x_2+x_3=4$. With $x_1+x_2=x_3$ this gives $x_3=2$. Since $f(2)=0$, we get $8-16+6-m=0$, so $m=-2$.",
    "barem": "1p: $x_1+x_2+x_3=4$; 2p: $x_3=2$; 2p: $f(2)=0 \\Leftrightarrow m=-2$",
    "trap": "Using Vieta with the wrong sign for the constant term ($x_1x_2x_3=m$)."
@@ -141,7 +155,11 @@
    "statement": "Calculați $f'(x)$, $x\\in\\mathbb{R}$.",
    "kind": "answer",
    "answer": "f'(x)=x-\\sin x",
-   "accepted": ["x-sin(x)"],
+   "accepted": [
+    "x-sin(x)",
+    "-sin(x)+x",
+    "f'(x)=x-sin(x)"
+   ],
    "solution": "$f'(x)=-\\sin x+2\\cdot\\frac{x}{2}=x-\\sin x$.",
    "barem": "2p: $(\\cos x)'+\\left(\\frac{x^2}{2}\\right)'$; 3p: $f'(x)=x-\\sin x$",
    "trap": "Forgetting the derivative of $\\cos x$ is $-\\sin x$ (not $\\sin x$)."
@@ -152,7 +170,9 @@
    "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x_0=0$, situat pe graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=1",
-   "accepted": ["y=1"],
+   "accepted": [
+    "y=1"
+   ],
    "solution": "$f(0)=1$ and $f'(0)=0$. The tangent equation $y-f(0)=f'(0)(x-0)$ gives $y=1$.",
    "barem": "2p: $y-f(0)=f'(0)(x-0)$; 2p: $f(0)=1$, $f'(0)=0$; 1p: $y=1$",
    "trap": "Using $f'(0)=1$ (sign of $\\sin$ mixed up) instead of $0$."
@@ -174,7 +194,9 @@
    "statement": "Calculați $I_1$.",
    "kind": "answer",
    "answer": "1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Integrate by parts: $I_1=\\left.xe^x\\right|_0^1-\\int_0^1 e^x\\,dx=e-\\left.e^x\\right|_0^1=e-(e-1)=1$.",
    "barem": "3p: $I_1=\\left.xe^x\\right|_0^1-\\int_0^1 e^x\\,dx$; 2p: $I_1=e-(e-1)=1$",
    "trap": "Dropping the minus sign in the integration by parts formula."

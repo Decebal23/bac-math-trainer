@@ -20,7 +20,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$, unde $m$ este număr real. Determinați numărul real $m$, știind că vârful parabolei asociate funcției $f$ are ordonata egală cu $2$.",
    "kind": "answer",
    "answer": "m=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "The discriminant is $\\Delta=4-4m$. The vertex ordinate is $-\\frac{\\Delta}{4}=\\frac{4m-4}{4}=m-1$. Setting $m-1=2$ gives $m=3$.",
    "barem": "2p: $\\Delta=4-4m$; 3p: $\\frac{4m-4}{4}=2$, so $m=3$",
    "trap": "Using $y_V=\\frac{-\\Delta}{4a}$ with the wrong sign, which gives $m=-1$."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x+3}=\\sqrt{9-x}$.",
    "kind": "answer",
    "answer": "x=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "Squaring gives $x+3=9-x$, so $2x=6$ and $x=3$. Check: $\\sqrt{6}=\\sqrt{6}$, so $x=3$ is valid.",
    "barem": "3p: $x+3=9-x\\Rightarrow 2x=6$; 2p: $x=3$, which satisfies the equation",
    "trap": "Not checking the domain conditions $x\\ge-3$ and $x\\le9$ (here $x=3$ satisfies them anyway)."
@@ -42,7 +46,9 @@
    "statement": "Determinați numărul submulțimilor cu cel puțin $8$ elemente ale unei mulțimi cu exact $10$ elemente.",
    "kind": "answer",
    "answer": "56",
-   "accepted": ["56"],
+   "accepted": [
+    "56"
+   ],
    "solution": "Subsets with at least 8 elements have 8, 9 or 10 elements: $C_{10}^8+C_{10}^9+C_{10}^{10}=45+10+1=56$.",
    "barem": "3p: $C_{10}^8+C_{10}^9+C_{10}^{10}$; 2p: $=45+10+1=56$",
    "trap": "Using $C_{10}^7$ or leaving out the 10 element subset."
@@ -53,7 +59,9 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(5,1)$, $B(-1,3)$ și $C(8,10)$. Determinați lungimea segmentului $CD$, unde punctul $D$ este mijlocul segmentului $AB$.",
    "kind": "answer",
    "answer": "10",
-   "accepted": ["10"],
+   "accepted": [
+    "10"
+   ],
    "solution": "The midpoint is $D=\\left(\\frac{5-1}{2},\\frac{1+3}{2}\\right)=(2,2)$. Then $CD=\\sqrt{(8-2)^2+(10-2)^2}=\\sqrt{100}=10$.",
    "barem": "2p: $D(2,2)$; 3p: $CD=10$",
    "trap": "Averaging the coordinates wrongly, for example $D=(2,2)$ mistaken as $(1,2)$."
@@ -97,7 +105,9 @@
    "statement": "Determinați numărul natural $n$ pentru care $A(0)A(1)A(2)\\ldots A(2019)=n!\\,A(0)$.",
    "kind": "answer",
    "answer": "n=2020",
-   "accepted": ["2020"],
+   "accepted": [
+    "2020"
+   ],
    "solution": "By II.1b with $a=0$ and $b=a$: $A(0)A(a)=(a+1)A(0)$. Hence $A(0)A(1)\\cdots A(2019)=(2\\cdot3\\cdots2020)A(0)=2020!\\,A(0)$, so $n=2020$.",
    "barem": "2p: $A(0)A(a)=(a+1)A(0)$; 3p: product $=2\\cdot3\\cdot\\ldots\\cdot2020\\,A(0)$, so $n=2020$",
    "trap": "Getting $n=2019$ by forgetting that the product of $(a+1)$ over $a=0,\\ldots,2019$ starts at $1$ and ends at $2020$."
@@ -108,7 +118,9 @@
    "statement": "Determinați numărul real $m$, știind că $f(1)=0$.",
    "kind": "answer",
    "answer": "m=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "$f(1)=1-m+2+3-m=6-2m$. Setting $6-2m=0$ gives $m=3$.",
    "barem": "3p: $f(1)=6-2m$; 2p: $6-2m=0$, $m=3$",
    "trap": "Arithmetic slip in $f(1)$, such as dropping the constant $3-m$."
@@ -119,7 +131,9 @@
    "statement": "Pentru $m=3$, determinați rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "x_1=0,\\ x_2=1,\\ x_3=2",
-   "accepted": ["0,1,2"],
+   "accepted": [
+    "0,1,2"
+   ],
    "solution": "With $m=3$, $f=X^3-3X^2+2X=X(X^2-3X+2)=X(X-1)(X-2)$. The roots are $0$, $1$ and $2$.",
    "barem": "2p: $f=X(X^2-3X+2)$; 3p: roots $x_1=0$, $x_2=1$, $x_3=2$",
    "trap": "Forgetting the root $X=0$ from the factor $X$ and listing only $1$ and $2$."
@@ -130,7 +144,9 @@
    "statement": "Determinați numărul real $m$ pentru care $x_1^3+x_2^3+x_3^3=(x_1+x_2+x_3)^3-12$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "m=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Vieta: $x_1+x_2+x_3=m$, $x_1x_2+x_1x_3+x_2x_3=2$, $x_1x_2x_3=m-3$. Then $x_1^3+x_2^3+x_3^3=m^3-3m\\cdot2+3(m-3)=m^3-3m-9$. The equation becomes $m^3-3m-9=m^3-12$, so $m=1$.",
    "barem": "3p: $x_1^3+x_2^3+x_3^3=m^3-3m-9$; 2p: $m^3-3m-9=m^3-12$, so $m=1$",
    "trap": "Using the wrong sign for $x_1x_2x_3=m-3$ in Vieta's formulas."
@@ -152,7 +168,9 @@
    "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=1",
-   "accepted": ["y=1"],
+   "accepted": [
+    "y=1"
+   ],
    "solution": "$\\lim_{x\\to+\\infty}\\frac{2}{x+1}=0$ and $\\lim_{x\\to+\\infty}\\ln\\frac{x}{x+1}=\\ln1=0$. So $\\lim_{x\\to+\\infty}f(x)=1$, and the horizontal asymptote towards $+\\infty$ is $y=1$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=1-0-0=1$; 2p: asymptote $y=1$",
    "trap": "Writing $\\ln\\frac{x}{x+1}\\to\\infty$ or forgetting the $\\ln$ term entirely."
@@ -196,7 +214,10 @@
    "statement": "Calculați $\\lim_{x\\to0}\\frac{1}{x^4}\\int_0^x t^3f(t)\\,dt$.",
    "kind": "answer",
    "answer": "\\frac{1}{2}",
-   "accepted": ["1/2"],
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
    "solution": "The limit has form $\\frac{0}{0}$. By l'Hôpital's rule, with the derivative of the integral $x^3f(x)$, we get $\\lim_{x\\to0}\\frac{x^3f(x)}{4x^3}=\\lim_{x\\to0}\\frac{f(x)}{4}=\\frac{f(0)}{4}=\\frac{2}{4}=\\frac{1}{2}$.",
    "barem": "3p: $\\lim_{x\\to0}\\frac{1}{x^4}\\int_0^x t^3f(t)\\,dt=\\lim_{x\\to0}\\frac{x^3f(x)}{4x^3}$; 2p: $=\\lim_{x\\to0}\\frac{\\sqrt{x^2+4}}{4}=\\frac{1}{2}$",
    "trap": "Forgetting to differentiate the integral with respect to its upper limit, or using $f(0)=0$ instead of $f(0)=2$."

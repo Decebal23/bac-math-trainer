@@ -9,7 +9,9 @@
    "statement": "Suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\\ge1}$ este egală cu $30$. Determinați $a_2$.",
    "kind": "answer",
    "answer": "a_2=10",
-   "accepted": ["10"],
+   "accepted": [
+    "10"
+   ],
    "solution": "In an arithmetic progression $a_2=\\frac{a_1+a_3}{2}$, so $a_1+a_3=2a_2$. Then $a_1+a_2+a_3=3a_2=30$, giving $a_2=10$.",
    "barem": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow 2a_2=a_1+a_3$; 2p: $a_1+a_2+a_3=3a_2=30$, so $a_2=10$",
    "trap": "Using $a_1+a_2+a_3=30$ with $a_2$ unknown in a different way, or confusing $a_2$ with the common difference."
@@ -31,7 +33,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(x-6)=6-\\log_2(x+6)$.",
    "kind": "answer",
    "answer": "x=10",
-   "accepted": ["10"],
+   "accepted": [
+    "10"
+   ],
    "solution": "Domain: $x>6$. The equation becomes $\\log_2\\left((x-6)(x+6)\\right)=6$, so $x^2-36=64$, i.e. $x^2=100$ and $x=\\pm10$. Only $x=10$ satisfies $x>6$.",
    "barem": "3p: $(x-6)(x+6)=2^6\\Rightarrow x^2-100=0$; 2p: $x=-10$ rejected and $x=10$ accepted",
    "trap": "Forgetting the domain condition $x>6$ and keeping $x=-10$."
@@ -42,7 +46,9 @@
    "statement": "Determinați câte numere naturale de două cifre distincte se pot forma cu elementele mulțimii $\\{0,1,2,3,4,5\\}$.",
    "kind": "answer",
    "answer": "25",
-   "accepted": ["25"],
+   "accepted": [
+    "25"
+   ],
    "solution": "The tens digit is nonzero, so it has 5 choices. The units digit must differ from the tens digit, so it has 5 choices among the remaining digits (including 0). Total $5\\cdot5=25$.",
    "barem": "2p: the tens digit (nonzero) has 5 choices; 3p: the units digit has 5 choices, so $5\\cdot5=25$ numbers",
    "trap": "Allowing 0 as the tens digit, or counting the units digit as 4 choices."
@@ -64,7 +70,9 @@
    "statement": "Se consideră triunghiul $ABC$ cu $AB=2\\sqrt{3}$, $A=\\frac{\\pi}{4}$ și $B=\\frac{5\\pi}{12}$. Determinați raza cercului circumscris triunghiului $ABC$.",
    "kind": "answer",
    "answer": "R=2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "$C=\\pi-\\left(A+B\\right)=\\frac{\\pi}{3}$, so $\\sin C=\\frac{\\sqrt3}{2}$. By the law of sines, $\\frac{AB}{\\sin C}=2R$, so $2R=\\frac{2\\sqrt3}{\\sqrt3/2}=4$ and $R=2$.",
    "barem": "3p: $C=\\pi-(A+B)=\\frac{\\pi}{3}$, $\\sin C=\\frac{\\sqrt3}{2}$; 2p: $\\frac{AB}{\\sin C}=2R$ gives $R=2$",
    "trap": "Using $R=\\frac{AB}{\\sin C}$ instead of $\\frac{AB}{2\\sin C}$, which gives $R=4$."
@@ -86,7 +94,9 @@
    "statement": "Determinați numerele reale $a$ pentru care matricea $A(a)$ are rangul $2$.",
    "kind": "answer",
    "answer": "a\\in\\{-1,1\\}",
-   "accepted": ["-1,1"],
+   "accepted": [
+    "-1,1"
+   ],
    "solution": "Expanding, $\\det(A(a))=a(4a+1)-2(a^2-1)+(-a-4)=2a^2-2=2(a^2-1)$. The minor $\\begin{vmatrix}2&1\\\\4&1\\end{vmatrix}=-2\\neq0$, so the rank is at least 2 for every $a$; it equals 2 exactly when $\\det(A(a))=0$, i.e. $a=-1$ or $a=1$.",
    "barem": "2p: $\\det(A(a))=2(a^2-1)$ and the minor $\\begin{vmatrix}2&1\\\\4&1\\end{vmatrix}\\neq0$; 3p: rank 2 $\\Leftrightarrow\\det(A(a))=0$, so $a=-1$ or $a=1$",
    "trap": "Forgetting to check the nonzero $2\\times2$ minor, or solving $2(a^2-1)=0$ incorrectly."
@@ -97,7 +107,9 @@
    "statement": "Determinați numărul real $a$, știind că sistemul are soluție unică $(x_0,y_0,z_0)$ și $x_0^2+y_0^2+z_0^2=3$.",
    "kind": "answer",
    "answer": "a=-3",
-   "accepted": ["-3"],
+   "accepted": [
+    "-3"
+   ],
    "solution": "A unique solution requires $\\det(A(a))\\neq0$, i.e. $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$. Solving the system by Cramer's rule gives $(x_0,y_0,z_0)=\\left(\\frac{2}{a+1},1,\\frac{2}{a+1}\\right)$. Then $\\frac{8}{(a+1)^2}+1=3$, so $(a+1)^2=4$, i.e. $a=1$ or $a=-3$. Since $a\\neq1$, $a=-3$.",
    "barem": "3p: unique solution for $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$ and $(x_0,y_0,z_0)=\\left(\\frac{2}{a+1},1,\\frac{2}{a+1}\\right)$; 2p: $\\left(\\frac{2}{a+1}\\right)^2+1+\\left(\\frac{2}{a+1}\\right)^2=3$ and $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$ give $a=-3$",
    "trap": "Forgetting to exclude $a=1$ from the solutions of $(a+1)^2=4$."
@@ -119,7 +131,9 @@
    "statement": "Determinați numerele reale nenule $x$ pentru care $\\frac1x*x*\\frac1x=x*\\frac1x*x$.",
    "kind": "answer",
    "answer": "x\\in\\{-1,\\frac12,1,2\\}",
-   "accepted": ["-1,1/2,1,2"],
+   "accepted": [
+    "-1,1/2,1,2"
+   ],
    "solution": "Using associativity and the form from a), both sides reduce to a product of factors of the form $(\\frac1x-\\frac12)$, $(x-\\frac12)$ and $(\\frac1x-x)$: the equation becomes $\\left(\\frac1x-\\frac12\\right)\\left(x-\\frac12\\right)\\left(\\frac1x-x\\right)=0$. So $\\frac1x=\\frac12$ gives $x=2$; $x=\\frac12$; and $\\frac1x-x=0$ gives $x=\\pm1$, with $x=-1$ and $x=1$ both valid. The solutions are $x\\in\\{-1,\\frac12,1,2\\}$.",
    "barem": "1p: the equation reduces to $\\left(\\frac1x-\\frac12\\right)\\left(x-\\frac12\\right)\\left(\\frac1x-x\\right)=0$; 1p: $\\frac1x-\\frac12=0\\Rightarrow x=2$; 1p: $x-\\frac12=0\\Rightarrow x=\\frac12$; 2p: $\\frac1x-x=0\\Rightarrow x=-1$ or $x=1$",
    "trap": "Dropping $x=-1$ (only the positive root of $x^2=1$) or missing one of the factor-product solutions."
@@ -152,7 +166,10 @@
    "statement": "Determinați ecuația dreptei care trece prin punctul $A(3,3)$ și este paralelă cu tangenta la graficul funcției $f$ în punctul de abscisă $x=2$, situat pe graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=3",
-   "accepted": ["y=3"],
+   "accepted": [
+    "y=3",
+    "3"
+   ],
    "solution": "The required line has slope $f'(2)$. From a), $f'(2)=0$, so the slope is 0. A horizontal line through $A(3,3)$ is $y=3$.",
    "barem": "2p: the slope equals $f'(2)$; 3p: $f'(2)=0$, so the line is $y=3$",
    "trap": "Using the wrong slope (for example $f(2)$ instead of $f'(2)$), which does not give a horizontal line."

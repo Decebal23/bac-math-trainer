@@ -20,7 +20,10 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+ax-1$, unde $a$ este număr real. Determinați numerele reale $a$ pentru care $(f\\circ f)(1)=1$.",
    "kind": "answer",
    "answer": "a\\in\\{-1,1\\}",
-   "accepted": ["-1,1"],
+   "accepted": [
+    "-1,1",
+    "1,-1"
+   ],
    "solution": "$f(1)=1+a-1=a$. Then $(f\\circ f)(1)=f(f(1))=f(a)=a^2+a^2-1=2a^2-1$. Setting $2a^2-1=1$ gives $a^2=1$, so $a=-1$ or $a=1$.",
    "barem": "2p: $f(1)=a$, $(f\\circ f)(1)=2a^2-1$; 3p: $2a^2-1=1$, de unde $a=-1$ sau $a=1$",
    "trap": "Computing $f(f(1))$ as $f(1)^2+a\\cdot 1-1$ instead of $f(a)$, or losing one root."
@@ -31,7 +34,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{x+1}\\cdot 8^x=32$.",
    "kind": "answer",
    "answer": "x=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Write $8^x=2^{3x}$, so $2^{x+1}\\cdot 2^{3x}=2^{4x+1}=2^5$. Equal bases give $4x+1=5$, so $x=1$.",
    "barem": "3p: $2^{x+1}\\cdot 2^{3x}=2^5$, deci $2^{4x+1}=2^5$, de unde $4x+1=5$; 2p: $x=1$",
    "trap": "Forgetting to rewrite $8=2^3$, or solving $4x+1=5$ incorrectly."
@@ -42,7 +47,9 @@
    "statement": "Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\\sqrt{n+100}$ să fie natural.",
    "kind": "answer",
    "answer": "\\frac{2}{45}",
-   "accepted": ["2/45"],
+   "accepted": [
+    "2/45"
+   ],
    "solution": "There are $90$ two-digit numbers, so $90$ equally likely outcomes. For $n\\in[10,99]$ we have $110\\le n+100\\le 199$. The perfect squares in this range are $121,144,169,196$, giving $n=21,44,69,96$. So $p=\\frac{4}{90}=\\frac{2}{45}$.",
    "barem": "2p: $90$ cazuri posibile; 3p: $110\\le n+100\\le 199$, pătrate perfecte $121,144,169,196$, deci $n\\in\\{21,44,69,96\\}$, $p=\\frac{4}{90}=\\frac{2}{45}$",
    "trap": "Missing one of the four perfect squares or using the wrong count of two-digit numbers."
@@ -53,7 +60,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,4)$, $B(4,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\\overrightarrow{OD}=\\frac{1}{2}\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$.",
    "kind": "answer",
    "answer": "D(3,0)",
-   "accepted": ["(3,0)"],
+   "accepted": [
+    "(3,0)",
+    "3,0"
+   ],
    "solution": "$\\overrightarrow{AB}=3\\vec{i}+2\\vec{j}$ and $\\overrightarrow{AC}=3\\vec{i}-2\\vec{j}$. Their sum is $6\\vec{i}$, so $\\overrightarrow{OD}=\\frac{1}{2}\\cdot 6\\vec{i}=3\\vec{i}$. Hence $D(3,0)$.",
    "barem": "3p: $\\overrightarrow{OD}=\\frac{1}{2}\\left(3\\vec{i}+2\\vec{j}+3\\vec{i}-2\\vec{j}\\right)=3\\vec{i}$; 2p: $x_D=3$, $y_D=0$",
    "trap": "Using $\\overrightarrow{AB}=B-O$ instead of $B-A$."
@@ -97,7 +107,7 @@
    "statement": "Se consideră matricea $B\\in\\mathcal{M}_{2,3}(\\mathbb{R})$, $B=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Determinați matricea $X\\in\\mathcal{M}_{2,3}(\\mathbb{R})$ pentru care $X\\cdot\\left(A(0)\\right)^{-1}=B\\cdot A(0)$, unde $\\left(A(0)\\right)^{-1}$ este inversa matricei $A(0)$.",
    "kind": "answer",
    "answer": "X=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}",
-   "accepted": ["[[2,-1,1],[-1,1,0]]"],
+   "accepted": [],
    "solution": "Multiplying on the right by $A(0)$ gives $X=B\\cdot A(0)\\cdot A(0)=B\\cdot A(0)^2$. Here $A(0)^2=\\begin{pmatrix} 2 & -1 & 0 \\\\ -1 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Then $B\\cdot A(0)^2=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}$.",
    "barem": "2p: $X=B\\cdot A(0)\\cdot A(0)$; 3p: $X=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}$",
    "trap": "Multiplying by $A(0)^{-1}$ on the wrong side, or forgetting to multiply $A(0)$ twice."
@@ -130,7 +140,9 @@
    "statement": "Determinați perechile $(m,n)$ de numere naturale pentru care $m*n=5$.",
    "kind": "answer",
    "answer": "(m,n)\\in\\{(0,5),(4,5),(5,0),(5,4)\\}",
-   "accepted": ["(0,5),(4,5),(5,0),(5,4)"],
+   "accepted": [
+    "(0,5),(4,5),(5,0),(5,4)"
+   ],
    "solution": "$m*n=5$ gives $m^2+n^2+m+n=5(m+n+1)$, i.e. $m^2-4m+n^2-4n=5$. Completing squares: $(m-2)^2+(n-2)^2=13$. Since $13=4+9$, one of $|m-2|,|n-2|$ is $2$ and the other is $3$. With $m,n$ natural, this gives $m\\in\\{0,4,5\\}$ and $n\\in\\{0,4,5\\}$ with the pairing constraint, so the pairs are $(0,5),(4,5),(5,0),(5,4)$.",
    "barem": "3p: $m^2+n^2+m+n=5(m+n+1)$, de unde $(m-2)^2+(n-2)^2=13$; 2p: $(0,5),(4,5),(5,0),(5,4)$",
    "trap": "Missing some pairs by not checking all combinations of $|m-2|=2,|n-2|=3$ and $|m-2|=3,|n-2|=2$."
@@ -152,7 +164,7 @@
    "statement": "Determinați intervalele de monotonie a funcției $f$.",
    "kind": "answer",
    "answer": "f \\text{ este crescătoare pe } (-\\infty,-2] \\text{ și pe } [-1,+\\infty), \\ f \\text{ este descrescătoare pe } [-2,-1]",
-   "accepted": ["(-inf,-2] and [-1,inf) increasing, [-2,-1] decreasing"],
+   "accepted": [],
    "solution": "$f'(x)=\\frac{2(x+1)(x+2)}{\\sqrt{x^2+4}}$. Since the denominator is positive, $f'(x)\\ge 0$ for $x\\le -2$ or $x\\ge -1$, and $f'(x)\\le 0$ for $-2\\le x\\le -1$. So $f$ is increasing on $(-\\infty,-2]$ and on $[-1,+\\infty)$, and decreasing on $[-2,-1]$.",
    "barem": "2p: $f'(x)=0\\Leftrightarrow x=-2$ sau $x=-1$; 3p: $f$ crescătoare pe $(-\\infty,-2]$, descrescătoare pe $[-2,-1]$, crescătoare pe $[-1,+\\infty)$",
    "trap": "Giving closed or open endpoints inconsistently, or mixing up the sign of $f'$ on the middle interval."

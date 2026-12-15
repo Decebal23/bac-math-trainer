@@ -198,7 +198,9 @@ def main():
             statement = stem + "\n\n" + statement if stem else statement
             answer = (it.get("answer") or "").strip()
             solution = (it.get("solution") or "").strip()
-            answer_md = ("$" + answer + "$\n\n" if answer else "") + solution
+            barem = (it.get("barem") or "").strip()
+            answer_md = ("$" + answer + "$\n\n" if answer else "") + solution + ("\n\n**Barem:** " + barem if barem else "")
+            mcq = it.get("kind") == "mcq" and it.get("options")
             qid = f"{pid}|{label}"
             for field, text in (("statement", statement), ("answer", answer_md)):
                 if has_unclosed_dollar(text):
@@ -218,13 +220,13 @@ def main():
                 "statement": statement,
                 "asked": "",
                 "prompt": "",
-                "kind": "typed" if accepted else "open",
+                "kind": "mcq" if mcq else ("typed" if accepted else "open"),
                 "typed": accepted,
-                "options": None,
-                "correct": None,
+                "options": it["options"] if mcq else None,
+                "correct": it.get("correct") if mcq else None,
                 "answer": answer_md,
                 "trap": (it.get("trap") or "").strip(),
-                "skill": (it.get("barem") or "").strip(),
+                "skill": "",  # barem shown after answering (in answer), not as a pre-answer hint
                 "study": cat_info[cid][0],
                 "code": [],
                 "layoutOld": False,

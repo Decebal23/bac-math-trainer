@@ -9,7 +9,9 @@
    "statement": "Se consideră numerele complexe $z_1=1+i$, $z_2=3-2i$ și numărul real $a$ astfel încât numărul $z_3=az_1+iz_2$ este real. Determinați $z_3$.",
    "kind": "answer",
    "answer": "z_3=-1",
-   "accepted": ["-1"],
+   "accepted": [
+    "-1"
+   ],
    "solution": "Compute $z_3=a(1+i)+i(3-2i)=a+2+(a+3)i$. The number is real when the imaginary part vanishes: $a+3=0$, so $a=-3$. Then $z_3=-3+2=-1$.",
    "barem": "3p: z_3=a+ai+3i-2i^2=a+2+(a+3)i; 2p: a+3=0, so a=-3 and z_3=-1",
    "trap": "Forgetting that $i z_2=i(3-2i)=3i+2$ (the factor $i$ multiplies $z_2$), which gives the wrong real part."
@@ -20,7 +22,9 @@
    "statement": "Se consideră funcția inversabilă $f:\\mathbb{R}\\to(3,+\\infty)$, $f(x)=2^x+3$. Determinați $t\\in(3,+\\infty)$ astfel încât $f^{-1}(t)=0$, unde $f^{-1}$ este inversa funcției $f$.",
    "kind": "answer",
    "answer": "t=4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "$f^{-1}(t)=0$ means $f(0)=t$. Compute $f(0)=2^0+3=4$, so $t=4$. This value lies in $(3,+\\infty)$.",
    "barem": "3p: f(0)=t; 2p: t=2^0+3, so t=4",
    "trap": "Trying to compute $f^{-1}$ explicitly instead of using $f(0)=t$ directly."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $x\\sqrt{2}-\\sqrt{2}=\\sqrt{x^2+2}$.",
    "kind": "answer",
    "answer": "x=4",
-   "accepted": ["4"],
+   "accepted": [
+    "4"
+   ],
    "solution": "Square both sides: $2x^2-4x+2=x^2+2$, so $x^2-4x=0$, giving $x=0$ or $x=4$. The left side must be nonnegative, so $x\\sqrt{2}\\ge\\sqrt{2}$, i.e. $x\\ge 1$. Hence $x=0$ is rejected and $x=4$ is the solution (check: $3\\sqrt{2}=\\sqrt{18}$).",
    "barem": "2p: 2x^2-4x+2=x^2+2, so x^2-4x=0; 2p: x=0 does not satisfy, x=4 satisfies",
    "trap": "Keeping $x=0$ without checking it in the original equation."
@@ -42,7 +48,9 @@
    "statement": "Determinați câte submulțimi nevide, cu cel mult două elemente, are mulțimea $A=\\{1,3,5,7\\}$.",
    "kind": "answer",
    "answer": "10",
-   "accepted": ["10"],
+   "accepted": [
+    "10"
+   ],
    "solution": "Singletons: $\\binom{4}{1}=4$. Pairs: $\\binom{4}{2}=6$. The empty set is excluded. Total: $4+6=10$.",
    "barem": "2p: 4 subsets with one element; 3p: 6 subsets with two elements, total 4+6=10",
    "trap": "Including the empty set, which gives 11."
@@ -64,7 +72,9 @@
    "statement": "Se consideră triunghiul $ABC$, cu $AB=AC$, $A=\\frac{2\\pi}{3}$ și $R=2$, unde $R$ este raza cercului circumscris triunghiului $ABC$. Determinați distanța de la punctul $B$ la dreapta $AC$.",
    "kind": "answer",
    "answer": "\\sqrt{3}",
-   "accepted": ["sqrt(3)"],
+   "accepted": [
+    "sqrt(3)"
+   ],
    "solution": "By the law of sines, $BC=2R\\sin A=2\\cdot 2\\cdot\\sin\\frac{2\\pi}{3}=2\\sqrt{3}$. Since $AB=AC$, the base angle is $C=\\frac{\\pi}{6}$. Let $D$ be the foot of the perpendicular from $B$ to $AC$. In the right triangle $BDC$, $BD=BC\\sin C=2\\sqrt{3}\\cdot\\frac{1}{2}=\\sqrt{3}$.",
    "barem": "2p: BC=2R sin(2pi/3)=2sqrt(3); 3p: C=pi/6, triangle BDC right at D, BD=BC/2=sqrt(3)",
    "trap": "Using $A$ instead of $C$ in the right triangle, which gives the wrong height."
@@ -97,7 +107,9 @@
    "statement": "Determinați numerele reale $a$ și $b$ pentru care $A(x)\\cdot A(x)\\cdot A(x)=aA(x)+bI_3$, pentru orice număr real $x$.",
    "kind": "answer",
    "answer": "a=3,\\ b=-2",
-   "accepted": ["3,-2"],
+   "accepted": [
+    "3,-2"
+   ],
    "solution": "From II.1b with $y=x$: $A(x)^2=2I_3-A(x)$. Then $A(x)^3=A(x)\\cdot A(x)^2=2A(x)-A(x)^2=2A(x)-(2I_3-A(x))=3A(x)-2I_3$. Comparing with $aA(x)+bI_3$ for all $x$ gives $a=3$ and $b=-2$.",
    "barem": "2p: A(x)^2=2I_3-A(x) and A(x)^3=3A(x)-2I_3; 3p: (3-a)A(x)=(b+2)I_3 for all x, so a=3 and b=-2",
    "trap": "Dropping the $-2I_3$ term when rewriting $A(x)^3$, which gives $b=2$ instead of $b=-2$."
@@ -119,7 +131,10 @@
    "statement": "Determinați numărul real $a$ pentru care $a*x=x$, pentru orice număr real $x$.",
    "kind": "answer",
    "answer": "a=\\frac{3}{2}",
-   "accepted": ["3/2"],
+   "accepted": [
+    "3/2",
+    "1.5"
+   ],
    "solution": "$a*x=2(a-1)(x-2)+2=x$ for all $x$. Expanding: $x(2a-3)-4a+6=0$ for all $x$. So $2a-3=0$ and $-4a+6=0$, giving $a=\\frac{3}{2}$.",
    "barem": "2p: 2(a-1)(x-2)+2=x, so x(2a-3)-4a+6=0 for all x; 3p: a=3/2",
    "trap": "Only comparing the coefficient of $x$ and not checking the constant term."
@@ -130,7 +145,9 @@
    "statement": "Determinați tripletele $(m,n,p)$ de numere naturale nenule, cu $m\\le n\\le p$, pentru care $m*(n*p)=26$.",
    "kind": "answer",
    "answer": "(m,n,p)\\in\\{(2,2,8),(2,3,5),(2,4,4)\\}",
-   "accepted": ["(2,2,8),(2,3,5),(2,4,4)"],
+   "accepted": [
+    "(2,2,8),(2,3,5),(2,4,4)"
+   ],
    "solution": "We get $n*p=2(n-1)(p-2)+2$ and $m*(n*p)=4(m-1)(n-1)(p-2)+2$. Setting this to 26 gives $(m-1)(n-1)(p-2)=6$. With $m\\le n\\le p$ and $m\\ge 2$: for $m=2$, $(n-1)(p-2)=6$ gives $(n,p)=(2,8),(3,5),(4,4)$; for $m\\ge 3$ no valid triple exists since $n\\ge m$ and $p\\ge n$ force the product to exceed 6 or violate $n\\le p$. Solutions: $(2,2,8)$, $(2,3,5)$, $(2,4,4)$.",
    "barem": "3p: 4(m-1)(n-1)(p-2)+2=26, so (m-1)(n-1)(p-2)=6; 2p: the triples (2,2,8), (2,3,5), (2,4,4)",
    "trap": "Missing one triple, or forgetting the constraint $m\\le n\\le p$ and listing permutations."
@@ -152,7 +169,9 @@
    "statement": "Determinați numerele $a\\in(0,+\\infty)$ pentru care tangenta la graficul funcției $f$ în punctul $A(a,f(a))$ este paralelă cu axa $Ox$.",
    "kind": "answer",
    "answer": "a\\in\\{1,3\\}",
-   "accepted": ["1,3"],
+   "accepted": [
+    "1,3"
+   ],
    "solution": "The tangent is parallel to $Ox$ when $f'(a)=0$. From III.1a, $f'(a)=\\frac{\\sqrt{a}(a-1)(a-3)}{2a^3}=0$. Since $a>0$, the factor $\\sqrt{a}/(2a^3)$ is nonzero, so $a=1$ or $a=3$.",
    "barem": "3p: tangent parallel to Ox iff f'(a)=0; 2p: sqrt(a)(a-1)(a-3)/(2a^3)=0 with a>0, so a=1 or a=3",
    "trap": "Forgetting to use $a>0$ or dropping one of the two roots."

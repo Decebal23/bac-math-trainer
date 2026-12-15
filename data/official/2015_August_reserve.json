@@ -9,7 +9,9 @@
    "statement": "Calculați rația progresiei aritmetice $(a_n)_{n\\geq 1}$, știind că $a_1=1$ și $a_2=2015$.",
    "kind": "answer",
    "answer": "r=2014",
-   "accepted": ["2014"],
+   "accepted": [
+    "2014"
+   ],
    "solution": "Rația este $r=a_2-a_1$. Substituind $a_2=2015$ și $a_1=1$ obținem $r=2015-1=2014$.",
    "barem": "3p: $r=a_2-a_1=2015-1$; 2p: $r=2014$",
    "trap": "Confuzia dintre rație și al doilea termen, sau scăderea în ordinea greșită."
@@ -20,7 +22,9 @@
    "statement": "Determinați valoarea maximă a funcției $f:[1,4]\\to\\mathbb{R}$, $f(x)=x+1$.",
    "kind": "answer",
    "answer": "5",
-   "accepted": ["5"],
+   "accepted": [
+    "5"
+   ],
    "solution": "Funcția $f(x)=x+1$ este strict crescătoare, deci maximul pe $[1,4]$ se atinge în $x=4$. Avem $f(4)=4+1=5$.",
    "barem": "3p: valoarea maximă este $f(4)$; 2p: $f(4)=4+1=5$",
    "trap": "Calculul lui $f(1)$ sau $f(4)$ fără justificarea monotoniei; alegerea capătului greșit."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(x^2-8x\\right)=\\log_3 9$.",
    "kind": "answer",
    "answer": "S=\\{-1,9\\}",
-   "accepted": ["-1,9"],
+   "accepted": [
+    "-1,9"
+   ],
    "solution": "Ecuația echivalentă este $x^2-8x=9$, adică $x^2-8x-9=0$. Rădăcinile sunt $x_1=-1$ și $x_2=9$. Ambele verifică condiția $x^2-8x>0$, deci sunt soluții.",
    "barem": "3p: $x^2-8x=9 \\Leftrightarrow x^2-8x-9=0$; 2p: $x_1=-1$, $x_2=9$ care verifică ecuația",
    "trap": "Uitarea verificării condiției de existență a logaritmului (domeniul $x^2-8x>0$)."
@@ -42,7 +48,9 @@
    "statement": "Determinați câte numere naturale de trei cifre distincte se pot forma cu elementele mulțimii $A=\\{1,2,3,4\\}$.",
    "kind": "answer",
    "answer": "24",
-   "accepted": ["24"],
+   "accepted": [
+    "24"
+   ],
    "solution": "Prima cifră are 4 alegeri, a doua are 3 (diferită de prima), a treia are 2. Total $4\\cdot 3\\cdot 2=24$ de numere.",
    "barem": "2p: prima cifră are 4 moduri, a doua are 3; 3p: a treia are 2 moduri, deci $4\\cdot 3\\cdot 2=24$",
    "trap": "Contarea cu repetiție ($4^3=64$) sau formula combinărilor $C_4^3$ fără ordine."
@@ -53,7 +61,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,3)$, $B(6,3)$ și $C(4,0)$. Determinați coordonatele punctului $D$, știind că $ABCD$ este paralelogram.",
    "kind": "answer",
    "answer": "D(1,0)",
-   "accepted": ["(1,0)"],
+   "accepted": [
+    "(1,0)",
+    "1,0"
+   ],
    "solution": "În paralelogramul $ABCD$ diagonalele se înjumătățesc, deci $x_A+x_C=x_B+x_D$ și $y_A+y_C=y_B+y_D$. Avem $3+4=6+x_D$, deci $x_D=1$, și $3+0=3+y_D$, deci $y_D=0$.",
    "barem": "3p: $x_A+x_C=x_B+x_D \\Rightarrow x_D=1$; 2p: $y_A+y_C=y_B+y_D \\Rightarrow y_D=0$",
    "trap": "Folosirea condiției $\\overrightarrow{AB}=\\overrightarrow{DC}$ cu ordinea vârfurilor inversată."
@@ -64,7 +75,9 @@
    "statement": "Calculați lungimea laturii $BC$ a triunghiului $ABC$ în care $AB=1$, $B=\\frac{\\pi}{3}$ și $C=\\frac{\\pi}{6}$.",
    "kind": "answer",
    "answer": "BC=2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "Din $A=\\pi-B-C=\\frac{\\pi}{2}$ rezultă $\\sin A=1$. Teorema sinusurilor: $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C}$, deci $BC=\\frac{1}{1/2}=2$.",
    "barem": "2p: $A=\\frac{\\pi}{2}$; 3p: $BC=2$ (teorema sinusurilor)",
    "trap": "Aplicarea teoremei sinusurilor cu unghiul greșit la numărător (de exemplu $\\sin B$ în loc de $\\sin A$)."
@@ -86,7 +99,9 @@
    "statement": "Determinați numerele reale $a$, știind că $A^2(a)-2A(a)+I_3=O_3$, unde $A^2(a)=A(a)A(a)$.",
    "kind": "answer",
    "answer": "S=\\{-2,0\\}",
-   "accepted": ["-2,0"],
+   "accepted": [
+    "-2,0"
+   ],
    "solution": "Calculând $A^2(a)$ și $2A(a)$ și făcând combinația cerută se obține matricea $\\begin{pmatrix} 0 & 0 & a^2+2a \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Ea este nulă dacă și numai dacă $a^2+2a=0$, adică $a\\in\\{-2,0\\}$.",
    "barem": "2p: calculul $A^2(a)$ și $2A(a)$; 1p: matricea $A^2(a)-2A(a)+I_3$; 2p: $a^2+2a=0$, $a_1=-2$ și $a_2=0$",
    "trap": "Pierderea uneia dintre cele două soluții sau erori la calculul elementului $(1,3)$ din $A^2(a)$."
@@ -119,7 +134,9 @@
    "statement": "Determinați numărul real $m$ pentru care $x_1=x_2+x_3$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "m=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "Din relațiile lui Viète, $x_1+x_2+x_3=4$. Cu $x_1=x_2+x_3$ rezultă $x_1=2$. Atunci $f(2)=0$, adică $8-16+2m+2=0$, deci $m=3$.",
    "barem": "2p: $x_1+x_2+x_3=4$ și $x_1=2$; 3p: $f(2)=0 \\Leftrightarrow 2m-6=0 \\Rightarrow m=3$",
    "trap": "Folosirea relației $x_1=x_2+x_3$ fără a calcula $x_1$ prin suma rădăcinilor."
@@ -152,7 +169,7 @@
    "statement": "Determinați intervalele de monotonie ale funcției $f$.",
    "kind": "answer",
    "answer": "f \\text{ crescătoare pe } (-\\infty,1] \\text{ și } [3,+\\infty), \\ f \\text{ descrescătoare pe } [1,3]",
-   "accepted": ["crescatoare pe (-inf,1] si [3,inf), descrescatoare pe [1,3]"],
+   "accepted": [],
    "solution": "Din $f'(x)=e^x(x-1)(x-3)$ rezolvăm $f'(x)=0$ pentru $x_1=1$ și $x_2=3$. Semnul lui $f'$ este $+$ pe $(-\\infty,1]$, $-$ pe $[1,3]$ și $+$ pe $[3,+\\infty)$. Deci $f$ crește pe $(-\\infty,1]$ și pe $[3,+\\infty)$ și scade pe $[1,3]$.",
    "barem": "2p: $f'(x)=0 \\Leftrightarrow x_1=1$ și $x_2=3$; 1p+1p+1p+1p: semnul lui $f'$ și concluziile de monotonie pe cele trei intervale",
    "trap": "Scrierea semnului lui $f'$ fără factorul $e^x>0$ sau închiderea greșită a intervalelor."

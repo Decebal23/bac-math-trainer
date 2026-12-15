@@ -9,7 +9,9 @@
    "statement": "Calculați suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\\geq 1}$ știind că $a_1=6$ și $a_2=12$.",
    "kind": "answer",
    "answer": "36",
-   "accepted": ["36"],
+   "accepted": [
+    "36"
+   ],
    "solution": "The common difference is $r=a_2-a_1=6$, so $a_3=a_2+r=18$. Then $a_1+a_2+a_3=6+12+18=36$.",
    "barem": "2p: $a_3=18$; 3p: $a_1+a_2+a_3=36$",
    "trap": "Summing only the first two terms, or computing $r$ incorrectly."
@@ -20,7 +22,10 @@
    "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+2x+4$.",
    "kind": "answer",
    "answer": "V(-1,3)",
-   "accepted": ["(-1,3)"],
+   "accepted": [
+    "(-1,3)",
+    "-1,3"
+   ],
    "solution": "For $f(x)=ax^2+bx+c$ the vertex abscissa is $x_V=-\\frac{b}{2a}=-\\frac{2}{2}=-1$. Then $y_V=f(-1)=1-2+4=3$.",
    "barem": "2p: $x_V=-1$; 3p: $y_V=3$",
    "trap": "Using $y_V=-\\frac{\\Delta}{4a}$ with the wrong sign, or swapping the coordinates."
@@ -31,7 +36,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left(3^x-1\\right)\\left(3^x-3\\right)=0$.",
    "kind": "answer",
    "answer": "S=\\{0,1\\}",
-   "accepted": ["0,1"],
+   "accepted": [
+    "0,1"
+   ],
    "solution": "The product is zero when $3^x=1$ or $3^x=3$. These give $x=0$ and $x=1$.",
    "barem": "2p: $3^x=1$ sau $3^x=3$; 3p: $x=0$ sau $x=1$",
    "trap": "Dropping one of the two factors, or writing $3^x=3$ as $x=3$."
@@ -42,7 +49,10 @@
    "statement": "Calculați probabilitatea ca alegând un număr din mulțimea numerelor naturale de două cifre, acesta să conțină cifra $1$.",
    "kind": "answer",
    "answer": "\\frac{1}{5}",
-   "accepted": ["1/5", "0.2"],
+   "accepted": [
+    "1/5",
+    "0.2"
+   ],
    "solution": "The two-digit numbers containing the digit $1$ are $10,\\dots,19$ (10 numbers) and $21,31,\\dots,91$ (8 numbers), so there are 18 favourable cases. There are $90$ two-digit numbers, so $p=\\frac{18}{90}=\\frac{1}{5}$.",
    "barem": "2p: 18 numere de două cifre care conțin cifra 1; 1p: 90 de cazuri posibile; 2p: $p=\\frac{18}{90}=\\frac{1}{5}$",
    "trap": "Counting $11$ twice, which gives 19 instead of 18."
@@ -53,7 +63,9 @@
    "statement": "Se consideră triunghiul echilateral $ABC$ cu $AB=2$. Calculați lungimea vectorului $\\overrightarrow{AB}+\\overrightarrow{BC}$.",
    "kind": "answer",
    "answer": "2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "By the triangle rule, $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$. In an equilateral triangle $AC=AB=2$, so the length is $2$.",
    "barem": "2p: $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$; 3p: triunghiul echilateral $\\Rightarrow AC=2$",
    "trap": "Thinking the length is $AB+BC=4$ rather than the length of the sum vector."
@@ -64,7 +76,9 @@
    "statement": "Calculați aria triunghiului isoscel $ABC$ știind că $A=\\frac{\\pi}{2}$ și $AC=4$.",
    "kind": "answer",
    "answer": "8",
-   "accepted": ["8"],
+   "accepted": [
+    "8"
+   ],
    "solution": "Angle $A=\\frac{\\pi}{2}$ and the triangle is isosceles, so $AB=AC=4$. The area is $\\frac{AB\\cdot AC}{2}=\\frac{4\\cdot 4}{2}=8$.",
    "barem": "2p: triunghi dreptunghic isoscel $\\Rightarrow AB=4$; 3p: $\\mathcal{A}_{ABC}=\\frac{4\\cdot 4}{2}=8$",
    "trap": "Assuming $BC=4$ instead of $AB=4$, which puts the isosceles sides in the wrong place."
@@ -86,7 +100,9 @@
    "statement": "Determinați numerele reale $a$ pentru care $\\det(A(a))=0$.",
    "kind": "answer",
    "answer": "a\\in\\{-2,2\\}",
-   "accepted": ["-2,2"],
+   "accepted": [
+    "-2,2"
+   ],
    "solution": "$\\det A(a)=(a-2)^2(a+2)$. This is zero when $a=2$ or $a=-2$.",
    "barem": "3p: $\\det(A(a))=(a-2)^2(a+2)$; 2p: $(a-2)^2(a+2)=0\\Leftrightarrow a=-2$ sau $a=2$",
    "trap": "Recovering only $a=-2$ and missing the double root $a=2$."
@@ -97,7 +113,10 @@
    "statement": "Determinați matricea $X=\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}$ știind că $A(1)\\cdot X=\\begin{pmatrix} 4 \\\\ 5 \\\\ 4 \\end{pmatrix}$.",
    "kind": "answer",
    "answer": "X=\\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}",
-   "accepted": ["[1,1,1]", "(1,1,1)"],
+   "accepted": [
+    "[1,1,1]",
+    "(1,1,1)"
+   ],
    "solution": "With $A(1)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 1 & 1 & 2 \\end{pmatrix}$, the product gives $2x+y+z=4$, $x+2y+2z=5$, $x+y+2z=4$. Subtracting the last two gives $y=1$ and then $z=1$, so $x=1$. Check: $2+1+1=4$, $1+2+2=5$, $1+1+2=4$.",
    "barem": "2p: sistemul $2x+y+z=4$, $x+2y+2z=5$, $x+y+2z=4$; 3p: $X=\\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}$",
    "trap": "Arithmetic slip in solving the 3x3 linear system by elimination."
@@ -108,7 +127,9 @@
    "statement": "Calculați $f(1)$.",
    "kind": "answer",
    "answer": "m+2",
-   "accepted": ["m+2"],
+   "accepted": [
+    "m+2"
+   ],
    "solution": "$f(1)=1^3-2\\cdot 1^2+3\\cdot 1+m=1-2+3+m=m+2$.",
    "barem": "2p: $f(1)=1^3-2\\cdot 1^2+3\\cdot 1+m$; 3p: $f(1)=m+2$",
    "trap": "Sign slip when computing $-2\\cdot 1^2$ or dropping $m$."
@@ -130,7 +151,9 @@
    "statement": "Determinați numărul real $m$ știind că $x_1^3+x_2^3+x_3^3=8$.",
    "kind": "answer",
    "answer": "m=-6",
-   "accepted": ["-6"],
+   "accepted": [
+    "-6"
+   ],
    "solution": "Using $x_1+x_2+x_3=2$, $x_1x_2+x_1x_3+x_2x_3=3$ and $x_1x_2x_3=-m$: $x_1^3+x_2^3+x_3^3=(\\sum x_i)^3-3(\\sum x_i)(\\sum x_ix_j)+3x_1x_2x_3=8-18-3m$. Setting this to $8$ gives $-3m-10=8$, so $m=-6$.",
    "barem": "2p: $(x_1^3+x_2^3+x_3^3)-2(x_1^2+x_2^2+x_3^2)+3(x_1+x_2+x_3)+3m=0$; 3p: $x_1^3+x_2^3+x_3^3=-3m-10$, deci $m=-6$",
    "trap": "Getting the sign of $x_1x_2x_3=-m$ wrong, which flips the sign of $m$."
@@ -152,7 +175,10 @@
    "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=0",
-   "accepted": ["y=0"],
+   "accepted": [
+    "y=0",
+    "0"
+   ],
    "solution": "$\\lim_{x\\to+\\infty}\\frac{\\ln x}{x}=0$, since $\\ln x$ grows more slowly than $x$. So the horizontal asymptote toward $+\\infty$ is $y=0$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x}=\\lim_{x\\to+\\infty}\\frac{1}{x}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$",
    "trap": "Stating the limit without justification, or treating the asymptote as oblique."
@@ -196,7 +222,9 @@
    "statement": "Determinați numărul real pozitiv $a$ știind că $\\int_0^a\\frac{2x+1}{f(x)}\\,dx=\\ln 3$.",
    "kind": "answer",
    "answer": "a=1",
-   "accepted": ["1"],
+   "accepted": [
+    "1"
+   ],
    "solution": "Since $(x^2+x+1)'=2x+1$, the integral equals $\\left.\\ln(x^2+x+1)\\right|_0^a=\\ln(a^2+a+1)$. Setting $\\ln(a^2+a+1)=\\ln 3$ gives $a^2+a-2=0$, so $a=1$ or $a=-2$. The positive solution is $a=1$.",
    "barem": "3p: $\\int_0^a\\frac{2x+1}{x^2+x+1}\\,dx=\\left.\\ln(x^2+x+1)\\right|_0^a=\\ln(a^2+a+1)$; 2p: $a^2+a+1=3$, care are soluția pozitivă $a=1$",
    "trap": "Keeping the root $a=-2$, which is excluded because the problem asks for a positive $a$."

@@ -20,7 +20,9 @@
    "statement": "Să se determine imaginea funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-x+2$.",
    "kind": "answer",
    "answer": "\\operatorname{Im} f=\\left[\\frac{7}{4},+\\infty\\right)",
-   "accepted": ["[7/4,inf)"],
+   "accepted": [
+    "[7/4,inf)"
+   ],
    "solution": "Write $f(x)=\\left(x-\\frac{1}{2}\\right)^2+\\frac{7}{4}$, or compute $\\Delta=1-8=-7$. The vertex minimum is $\\frac{-\\Delta}{4}=\\frac{7}{4}$ and the parabola opens upward, so the range is $\\left[\\frac{7}{4},+\\infty\\right)$.",
    "barem": "2p: $\\Delta=1-8=-7$ (or vertex computation); 3p: $\\operatorname{Im} f=\\left[\\frac{7}{4},+\\infty\\right)$",
    "trap": "Giving the minimum value as $-\\frac{7}{4}$ (sign error in $-\\Delta/4$) or writing an open interval."
@@ -31,7 +33,9 @@
    "statement": "Să se rezolve în mulțimea numerelor reale ecuația $\\sqrt{-2x+1}=5$.",
    "kind": "answer",
    "answer": "x=-12",
-   "accepted": ["-12"],
+   "accepted": [
+    "-12"
+   ],
    "solution": "Square both sides: $-2x+1=25$, so $-2x=24$ and $x=-12$. Check: $-2(-12)+1=25$, so $\\sqrt{25}=5$ holds.",
    "barem": "3p: $-2x+1=25\\Rightarrow x=-12$; 2p: verification that $-12$ satisfies the equation",
    "trap": "Arithmetic slip when isolating $x$ (e.g. $x=12$), or omitting the verification step."
@@ -42,7 +46,9 @@
    "statement": "Să se determine probabilitatea ca, alegând un număr $\\overline{ab}$ din mulțimea numerelor naturale de două cifre, să avem $a+b=4$.",
    "kind": "answer",
    "answer": "\\frac{2}{45}",
-   "accepted": ["2/45"],
+   "accepted": [
+    "2/45"
+   ],
    "solution": "There are $90$ two-digit numbers, so the sample space has 90 elements. The condition $a+b=4$ with $a\\in\\{1,\\dots,9\\}$, $b\\in\\{0,\\dots,9\\}$ gives $13,22,31,40$: 4 favorable cases. So $p=\\frac{4}{90}=\\frac{2}{45}$.",
    "barem": "2p: 90 two-digit numbers; 2p: favorable cases $13,22,31,40$; 1p: $p=\\frac{4}{90}=\\frac{2}{45}$",
    "trap": "Forgetting that $b=0$ is allowed (missing 40) or not simplifying the fraction."
@@ -53,7 +59,9 @@
    "statement": "Să se determine ecuația dreptei care trece prin punctul $A(-1,1)$ și este perpendiculară pe dreapta $d:5x-4y+1=0$.",
    "kind": "answer",
    "answer": "4x+5y-1=0",
-   "accepted": ["4x+5y-1=0"],
+   "accepted": [
+    "4x+5y-1=0"
+   ],
    "solution": "Slope of $d$ is $m_d=\\frac{5}{4}$, so the perpendicular has slope $m=-\\frac{4}{5}$. Through $A(-1,1)$: $y-1=-\\frac{4}{5}(x+1)$, which gives $5y-5=-4x-4$, i.e. $4x+5y-1=0$.",
    "barem": "2p: $m_d=\\frac{5}{4}\\Rightarrow m=-\\frac{4}{5}$; 3p: $y-1=-\\frac{4}{5}(x+1)\\Leftrightarrow 4x+5y-1=0$",
    "trap": "Using $m=\\frac{4}{5}$ (same slope instead of negative reciprocal) or a sign error in the final line."
@@ -64,7 +72,10 @@
    "statement": "Să se calculeze perimetrul triunghiului $ABC$ știind că $AB=6$, $B=\\frac{\\pi}{4}$ și $C=\\frac{\\pi}{6}$.",
    "kind": "answer",
    "answer": "P=3\\left(2+3\\sqrt{2}+\\sqrt{6}\\right)",
-   "accepted": ["3(2+3sqrt(2)+sqrt(6))", "6+9sqrt(2)+3sqrt(6)"],
+   "accepted": [
+    "3(2+3sqrt(2)+sqrt(6))",
+    "6+9sqrt(2)+3sqrt(6)"
+   ],
    "solution": "$A=\\pi-\\frac{\\pi}{4}-\\frac{\\pi}{6}=\\frac{7\\pi}{12}$, and $\\sin A=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$. By the law of sines, $\\frac{AB}{\\sin C}=12$, so $AC=12\\sin B=6\\sqrt{2}$ and $BC=12\\sin A=3(\\sqrt{2}+\\sqrt{6})$. Then $P=6+6\\sqrt{2}+3\\sqrt{2}+3\\sqrt{6}=3(2+3\\sqrt{2}+\\sqrt{6})$.",
    "barem": "2p: $A=\\pi-(\\frac{\\pi}{4}+\\frac{\\pi}{6})$, $\\sin A=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$; 2p: $AC=6\\sqrt{2}$ and $BC=3(\\sqrt{2}+\\sqrt{6})$ from the law of sines; 1p: $P=3(2+3\\sqrt{2}+\\sqrt{6})$",
    "trap": "Using $\\sin A$ incorrectly, e.g. computing $\\sin(\\frac{\\pi}{4}+\\frac{\\pi}{6})$ wrong, or forgetting to add $AB$ to the perimeter."
@@ -86,7 +97,9 @@
    "statement": "Să se calculeze $\\det(A-A^t)$.",
    "kind": "answer",
    "answer": "0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "$A-A^t$ is skew-symmetric: $(A-A^t)^t=A^t-A=-(A-A^t)$. Hence $\\det(A-A^t)=\\det\\left((A-A^t)^t\\right)=\\det(-(A-A^t))=-\\det(A-A^t)$ (since the order is 3), so $\\det(A-A^t)=0$.",
    "barem": "4p: $\\det(A-A^t)=\\det((A-A^t)^t)=\\det(A^t-A)=-\\det(A-A^t)$; 1p: $\\det(A-A^t)=0$",
    "trap": "Trying to expand the determinant directly instead of noticing the skew-symmetry, then making algebra errors."
@@ -119,7 +132,11 @@
    "statement": "Să se calculeze $x_1^3+x_2^3+x_3^3$ în funcție de $p$, $q$ și $r$.",
    "kind": "answer",
    "answer": "-p^3+3pq-3r",
-   "accepted": ["-p^3+3pq-3r"],
+   "accepted": [
+    "-p^3+3pq-3r",
+    "3pq-p^3-3r",
+    "-p^3+3*p*q-3*r"
+   ],
    "solution": "Vieta: $x_1+x_2+x_3=-p$, $x_1x_2+x_1x_3+x_2x_3=q$, $x_1x_2x_3=-r$. Then $\\sum x_i^2=p^2-2q$. Using $x_i^3=-p\\,x_i^2-q\\,x_i-r$ summed over $i$: $\\sum x_i^3=-p(p^2-2q)-q(-p)-3r=-p^3+3pq-3r$.",
    "barem": "1p: Vieta relations $S_1=-p$, $S_2=q$; 2p: $x_1^2+x_2^2+x_3^2=p^2-2q$; 2p: $x_1^3+x_2^3+x_3^3=-p^3+3pq-3r$",
    "trap": "Sign errors in Vieta ($x_1x_2x_3=-r$, not $r$) or dropping the $-3r$ term."
@@ -174,7 +191,9 @@
    "statement": "Să se calculeze $\\int_0^1 f(x)\\,dx$.",
    "kind": "answer",
    "answer": "\\frac{1}{6}",
-   "accepted": ["1/6"],
+   "accepted": [
+    "1/6"
+   ],
    "solution": "On $[0,1]$, $\\{x\\}=x$, so $f(x)=x(1-x)$. Then $\\int_0^1 x(1-x)\\,dx=\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1=\\frac{1}{2}-\\frac{1}{3}=\\frac{1}{6}$.",
    "barem": "3p: $f(x)=x(1-x)$ on $[0,1]$; 2p: $\\int_0^1 x(1-x)\\,dx=\\frac{1}{6}$",
    "trap": "Using $\\{x\\}$ incorrectly on $[0,1)$ vs. the endpoint, or an arithmetic slip in the antiderivative."

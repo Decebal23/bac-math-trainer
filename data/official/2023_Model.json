@@ -9,7 +9,9 @@
    "statement": "Determinați numerele reale $a$ și $b$ pentru care $(a+bi)(1+i)=4$, unde $i^2=-1$.",
    "kind": "answer",
    "answer": "a=2,\\ b=-2",
-   "accepted": ["2,-2"],
+   "accepted": [
+    "2,-2"
+   ],
    "solution": "Expand: $(a+bi)(1+i)=a+ai+bi+bi^2=(a-b)+(a+b)i$. Since $i^2=-1$, the product equals $4$ exactly when $a-b=4$ and $a+b=0$. Adding gives $2a=4$, so $a=2$, and then $b=-2$.",
    "barem": "3p: a-b=4 and a+b=0 (real and imaginary parts); 2p: a=2 and b=-2",
    "trap": "Dropping the sign when expanding $bi^2=-b$, which gives $a+b=4$ instead of $a-b=4$."
@@ -20,7 +22,9 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=mx^2-2x+m$, unde $m$ este număr real nenul. Determinați numerele reale $m$ pentru care $f(m-x)=f(m+x)$, pentru orice număr real $x$.",
    "kind": "answer",
    "answer": "m\\in\\{-1,1\\}",
-   "accepted": ["-1,1"],
+   "accepted": [
+    "-1,1"
+   ],
    "solution": "Compute $f(m-x)-f(m+x)=m\\left[(m-x)^2-(m+x)^2\\right]-2\\left[(m-x)-(m+x)\\right]=-4x(m^2-1)$. This is zero for every real $x$ only if $m^2-1=0$, so $m=-1$ or $m=1$. Both are nonzero, so both are valid.",
    "barem": "3p: the identity reduces to $x(m^2-1)=0$ for all $x$; 2p: $m^2-1=0$, so $m=-1$ or $m=1$",
    "trap": "Expanding $(m-x)^2$ and $(m+x)^2$ incorrectly, or forgetting to check that $m\\neq 0$."
@@ -31,7 +35,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\log_2(2x)-1=\\log_2\\left(x^2+x+2\\right)$.",
    "kind": "answer",
    "answer": "x=2",
-   "accepted": ["2"],
+   "accepted": [
+    "2"
+   ],
    "solution": "Domain: $x>0$. Rewrite $2\\log_2(2x)-1=\\log_2(4x^2)-\\log_2 2=\\log_2(2x^2)$. So $2x^2=x^2+x+2$, i.e. $x^2-x-2=0$, with roots $x=-1$ and $x=2$. Only $x=2$ satisfies $x>0$.",
    "barem": "3p: $\\log_2(2x^2)=\\log_2(x^2+x+2)$, so $x^2-x-2=0$; 2p: $x=-1$ rejected, $x=2$ accepted",
    "trap": "Forgetting the domain condition $x>0$ and keeping $x=-1$."
@@ -42,7 +48,9 @@
    "statement": "Se consideră mulțimile $A=\\{1,2,3,4\\}$ și $F=\\{f\\mid f:A\\to A\\}$. Determinați probabilitatea ca, alegând un element $f$ din mulțimea $F$, acesta să verifice inegalitatea $f(n)\\leq n$, pentru orice $n\\in A$.",
    "kind": "answer",
    "answer": "\\frac{3}{32}",
-   "accepted": ["3/32"],
+   "accepted": [
+    "3/32"
+   ],
    "solution": "$|F|=4^4=256$. For each $n\\in A$, $f(n)$ can be chosen in $n$ ways (values $1,\\dots,n$), giving $1\\cdot2\\cdot3\\cdot4=24$ favourable functions. So $p=\\frac{24}{256}=\\frac{3}{32}$.",
    "barem": "2p: $|F|=4^4=256$ possible cases; 3p: $1\\cdot2\\cdot3\\cdot4=24$ favourable cases and $p=\\frac{24}{256}=\\frac{3}{32}$",
    "trap": "Counting $4^4$ for the favourable cases as well, or using $4!$ instead of the product $1\\cdot2\\cdot3\\cdot4$ correctly."
@@ -53,7 +61,11 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctele $A(5,3)$ și $B(-1,5)$. Determinați coordonatele punctului $C$, știind că $\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{OC}$.",
    "kind": "answer",
    "answer": "C(1,2)",
-   "accepted": ["(1,2)", "C(1,2)"],
+   "accepted": [
+    "(1,2)",
+    "C(1,2)",
+    "1,2"
+   ],
    "solution": "The condition says $\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{CM}$ where $M$ is the midpoint of $AB$, so $\\overrightarrow{CM}=\\overrightarrow{OC}$ and $C$ is the midpoint of $OM$. Here $M=\\left(\\frac{5-1}{2},\\frac{3+5}{2}\\right)=(2,4)$, so $C=\\left(\\frac{0+2}{2},\\frac{0+4}{2}\\right)=(1,2)$.",
    "barem": "3p: $\\overrightarrow{CM}=\\overrightarrow{OC}$, so $C$ is the midpoint of $OM$; 2p: $x_M=2$, $y_M=4$, giving $x_C=1$, $y_C=2$",
    "trap": "Taking $C$ as the midpoint of $AB$ instead of the midpoint of $OM$."
@@ -64,7 +76,9 @@
    "statement": "Se consideră triunghiul $ABC$, cu $AB=8$, măsura unghiului $C$ egală cu $30^\\circ$ și punctul $O$, centrul cercului circumscris triunghiului $ABC$. Determinați distanța de la punctul $O$ la latura $AB$.",
    "kind": "answer",
    "answer": "4\\sqrt{3}",
-   "accepted": ["4sqrt(3)"],
+   "accepted": [
+    "4sqrt(3)"
+   ],
    "solution": "By the law of sines, $\\frac{AB}{\\sin C}=2R$, so $R=\\frac{8}{2\\sin30^\\circ}=8$. Triangle $OAB$ has $OA=OB=AB=8$, so it is equilateral. The distance from $O$ to $AB$ is the altitude $\\frac{8\\sqrt{3}}{2}=4\\sqrt{3}$.",
    "barem": "2p: $\\frac{AB}{\\sin C}=2R$ gives $R=8$; 3p: triangle $OAB$ is equilateral and $OM=4\\sqrt{3}$, where $M$ is the midpoint of $AB$",
    "trap": "Using $OM=R\\cos C$ or forgetting that $OAB$ is equilateral, so $OM$ is an altitude of side $8$."
@@ -86,7 +100,11 @@
    "statement": "Determinați numerele reale $a$ pentru care matricea $A(a)$ este inversabilă.",
    "kind": "answer",
    "answer": "a\\in\\mathbb{R}\\setminus\\{-1,1\\}",
-   "accepted": ["R-{-1,1}", "(-inf,-1)U(-1,1)U(1,inf)"],
+   "accepted": [
+    "R-{-1,1}",
+    "(-inf,-1)U(-1,1)U(1,inf)",
+    "R\\{-1,1}"
+   ],
    "solution": "Compute $\\det A(a)=5(1+a)(1-a)$ for all real $a$. The matrix is invertible exactly when this is nonzero, that is when $a\\neq-1$ and $a\\neq1$.",
    "barem": "2p: $\\det(A(a))=5(1+a)(1-a)$; 3p: $\\det(A(a))=0$ iff $a=-1$ or $a=1$, so $A(a)$ is invertible iff $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$",
    "trap": "Giving only the values where the determinant is zero, or forgetting to exclude both $a=-1$ and $a=1$."
@@ -97,7 +115,9 @@
    "statement": "Determinați numerele reale $b$ și $c$ pentru care sistemul de ecuații este compatibil, oricare ar fi numărul real $a$.",
    "kind": "answer",
    "answer": "b=2,\\ c=1",
-   "accepted": ["2,1"],
+   "accepted": [
+    "2,1"
+   ],
    "solution": "For $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$ the matrix is invertible, so the system has a unique solution and is compatible for all $b,c$. Compatibility must hold for $a=-1$ or $a=1$ as well, so the determinants of the augmented matrix must vanish for these values. Using the Cramer-type minors, the condition gives $5c-5=0$ and $1+3c-2b=0$, hence $c=1$ and $b=2$.",
    "barem": "3p: the rank conditions reduce to the zero determinants $\\begin{vmatrix}-1&-2&b\\\\2&-1&c\\\\-2&1&-1\\end{vmatrix}=0$ and $\\begin{vmatrix}1&-2&b\\\\0&-1&c\\\\-2&1&-1\\end{vmatrix}=0$; 2p: $b=2$ and $c=1$",
    "trap": "Checking compatibility only for generic $a$ and forgetting the special values $a=\\pm1$."
@@ -119,7 +139,9 @@
    "statement": "Determinați numărul real $a$ pentru care restul împărțirii polinomului $f$ la polinomul $g=X^2-1$ este egal cu $15X$.",
    "kind": "answer",
    "answer": "a=7",
-   "accepted": ["7"],
+   "accepted": [
+    "7"
+   ],
    "solution": "Since $X^2\\equiv1 \\pmod{g}$, $X^4\\equiv1$ and $X^3\\equiv X$, $X^2\\equiv1$. So $f\\equiv1+aX+a+8X-8=(a+8)X+a-7$. Setting this equal to $15X$ gives $a+8=15$ and $a-7=0$, so $a=7$.",
    "barem": "3p: the remainder is $(a+8)X+a-7$; 2p: $(a+8)X+a-7=15X$ gives $a=7$",
    "trap": "Dividing $f$ by $g$ incorrectly; using $X^4\\equiv X^2$ instead of $X^4\\equiv1$."
@@ -152,7 +174,9 @@
    "statement": "Determinați ecuația tangentei la graficul funcției $f$ care este paralelă cu axa $Ox$.",
    "kind": "answer",
    "answer": "y=1",
-   "accepted": ["y=1"],
+   "accepted": [
+    "y=1"
+   ],
    "solution": "A tangent is parallel to $Ox$ when $f'(x_0)=0$, i.e. $-x_0^2(4x_0\\operatorname{arctg}x_0+1)=0$. Since $x_0\\operatorname{arctg}x_0\\geq0$ for all real $x_0$, the factor $4x_0\\operatorname{arctg}x_0+1\\geq1$ never vanishes, so $x_0=0$. Then $f(0)=1$ and $f'(0)=0$, so the tangent is $y=1$.",
    "barem": "2p: $f'(x_0)=0$ gives $-x_0^2(4x_0\\operatorname{arctg}x_0+1)=0$; 3p: $x_0=0$, so the tangent is $y-f(0)=f'(0)(x-0)$, i.e. $y=1$",
    "trap": "Writing $y=0$ instead of $y=f(0)=1$, or missing the root $x_0=0$ of the double factor $x_0^2$."
@@ -196,7 +220,10 @@
    "statement": "Determinați numărul real nenul $a$ pentru care $\\lim_{x\\to0}\\left(\\frac{1}{e^{ax}-1}\\int_0^x f(t)\\,dt\\right)=1$.",
    "kind": "answer",
    "answer": "a=\\frac{1}{2}",
-   "accepted": ["1/2", "0.5"],
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
    "solution": "The limit has the form $\\frac{0}{0}$, so apply l'Hospital's rule: the derivative of $\\int_0^xf(t)\\,dt$ is $f(x)$ and the derivative of $e^{ax}-1$ is $ae^{ax}$. The limit becomes $\\lim_{x\\to0}\\frac{f(x)}{ae^{ax}}=\\frac{f(0)}{a}=\\frac{1}{2a}$, since $f(0)=\\frac{1}{2}$. Setting $\\frac{1}{2a}=1$ gives $a=\\frac{1}{2}$.",
    "barem": "2p: l'Hospital gives $\\lim_{x\\to0}\\frac{f(x)}{ae^{ax}}$; 3p: $=\\frac{1}{2a}=1$, so $a=\\frac{1}{2}$",
    "trap": "Computing $f(0)$ incorrectly; $f(0)=\\frac{0+1}{1+1}=\\frac{1}{2}$."

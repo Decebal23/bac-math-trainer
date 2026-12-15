@@ -9,7 +9,9 @@
    "statement": "Determinați termenul $a_1$ al progresiei aritmetice $\\left(a_n\\right)_{n\\geq1}$, cu $a_2=14$ și $a_3=18$.",
    "kind": "answer",
    "answer": "a_1=10",
-   "accepted": ["10"],
+   "accepted": [
+    "10"
+   ],
    "solution": "In an arithmetic progression $a_2=\\frac{a_1+a_3}{2}$, so $14=\\frac{a_1+18}{2}$. Hence $a_1+18=28$ and $a_1=10$.",
    "barem": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow14=\\frac{a_1+18}{2}$; 2p: $a_1=10$",
    "trap": "Using $a_1=a_2-a_3$ or taking the common difference as $14$ instead of $4$."
@@ -31,7 +33,10 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{x^2+2x+1}=\\sqrt[3]{1-x}$.",
    "kind": "answer",
    "answer": "S=\\{-3,0\\}",
-   "accepted": ["-3,0"],
+   "accepted": [
+    "-3,0",
+    "0,-3"
+   ],
    "solution": "Cube both sides, since the cube root is injective on $\\mathbb{R}$: $x^2+2x+1=1-x$, i.e. $x^2+3x=0$. So $x(x+3)=0$, giving $x=0$ or $x=-3$. Both satisfy the equation.",
    "barem": "3p: $x^2+2x+1=1-x$, so $x^2+3x=0$; 2p: $x=-3$ or $x=0$",
    "trap": "Cubing one side only, or losing the root $x=-3$ when factoring."
@@ -42,7 +47,9 @@
    "statement": "Determinați câte numere naturale impare, de două cifre distincte, se pot forma cu elementele mulțimii $A=\\{1,2,3,7,9\\}$.",
    "kind": "answer",
    "answer": "16",
-   "accepted": ["16"],
+   "accepted": [
+    "16"
+   ],
    "solution": "The units digit must be odd, so it has $4$ choices ($1,3,7,9$). The tens digit must differ from it, so it has $4$ choices from the remaining elements of $A$. This gives $4\\cdot4=16$ numbers.",
    "barem": "2p: $4$ choices for the units digit; 3p: $4\\cdot4=16$ numbers",
    "trap": "Counting the units digit as $5$ choices, which includes the even digit $2$."
@@ -53,7 +60,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctul $A(2,1)$. Determinați coordonatele punctului $B$ pentru care $\\overrightarrow{AB}=2\\overrightarrow{OA}$.",
    "kind": "answer",
    "answer": "B(6,3)",
-   "accepted": ["(6,3)"],
+   "accepted": [
+    "(6,3)",
+    "6,3"
+   ],
    "solution": "$\\overrightarrow{OA}=2\\vec{i}+\\vec{j}$, so $\\overrightarrow{AB}=4\\vec{i}+2\\vec{j}$. Writing $B(x_B,y_B)$, $\\overrightarrow{AB}=(x_B-2)\\vec{i}+(y_B-1)\\vec{j}$, so $x_B-2=4$ and $y_B-1=2$. Hence $B(6,3)$.",
    "barem": "3p: $\\overrightarrow{OA}=2\\vec{i}+\\vec{j}$ and $\\overrightarrow{AB}=(x_B-2)\\vec{i}+(y_B-1)\\vec{j}$; 2p: $x_B=6$ and $y_B=3$",
    "trap": "Using $\\overrightarrow{AB}=\\overrightarrow{OA}$ (dropping the factor $2$) or subtracting coordinates in the wrong order."
@@ -97,7 +107,10 @@
    "statement": "Determinați numerele reale $x$ pentru care $B(x)\\cdot B(x+1)-B(2x)\\cdot B(1)=xA$.",
    "kind": "answer",
    "answer": "x\\in\\{0,2\\}",
-   "accepted": ["0,2"],
+   "accepted": [
+    "0,2",
+    "2,0"
+   ],
    "solution": "By the identity from II.1b, $B(x)B(x+1)=B(2x+1)+x(x+1)A$ and $B(2x)B(1)=B(2x+1)+2xA$. Subtracting gives $(x^2+x-2x)A=xA$, i.e. $(x^2-x)A=xA$, so $x^2-2x=0$. Hence $x=0$ or $x=2$.",
    "barem": "3p: $B(x)B(x+1)-B(2x)B(1)=(x^2-x)A$; 2p: $(x^2-x)A=xA$ gives $x=0$ or $x=2$",
    "trap": "Dropping the term $x(x+1)A$ or $2xA$ when using the identity from II.1b."
@@ -119,7 +132,10 @@
    "statement": "Pentru $a=2$, determinați rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "x_1=x_2=-1,\\ x_3=0",
-   "accepted": ["-1,-1,0", "0,-1,-1"],
+   "accepted": [
+    "-1,-1,0",
+    "0,-1,-1"
+   ],
    "solution": "For $a=2$, $f=X^3+2X^2+X=X(X^2+2X+1)=X(X+1)^2$. The roots are $x=0$ and $x=-1$, where $-1$ is a double root.",
    "barem": "2p: $f=X^3+2X^2+X=X(X^2+2X+1)$; 3p: $x_1=x_2=-1$ and $x_3=0$",
    "trap": "Missing the double root $-1$ and listing only the distinct roots."
@@ -130,7 +146,9 @@
    "statement": "Determinați numărul real $a$ pentru care $\\left(x_1-x_1^2\\right)\\left(x_2-x_2^2\\right)\\left(x_3-x_3^2\\right)=4$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
    "kind": "answer",
    "answer": "a=3",
-   "accepted": ["3"],
+   "accepted": [
+    "3"
+   ],
    "solution": "We have $x_i-x_i^2=x_i(1-x_i)$, so the product is $x_1x_2x_3\\cdot(1-x_1)(1-x_2)(1-x_3)$. By Vieta, $x_1x_2x_3=-(2-a)=a-2$, and $(1-x_1)(1-x_2)(1-x_3)=f(1)=4$. So $(a-2)\\cdot4=4$, giving $a=3$.",
    "barem": "3p: $x_1x_2x_3(1-x_1)(1-x_2)(1-x_3)=(-2+a)f(1)$; 2p: $4(-2+a)=4$, so $a=3$",
    "trap": "Using the wrong sign for the product of roots, $x_1x_2x_3=2-a$ instead of $a-2$."
@@ -152,7 +170,10 @@
    "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{f(x)}{f'(x)}$.",
    "kind": "answer",
    "answer": "\\frac{1}{2}",
-   "accepted": ["1/2", "0.5"],
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
    "solution": "The exponential factor cancels: $\\frac{f(x)}{f'(x)}=\\frac{x^2-2}{2\\left(x^2+x-2\\right)}$. Dividing numerator and denominator by $x^2$, the limit is $\\frac{1}{2}$.",
    "barem": "3p: $\\frac{f(x)}{f'(x)}=\\frac{x^2-2}{2(x^2+x-2)}$; 2p: $=\\lim_{x\\to+\\infty}\\frac{1-\\frac{2}{x^2}}{2\\left(1+\\frac{1}{x}-\\frac{2}{x^2}\\right)}=\\frac{1}{2}$",
    "trap": "Not cancelling $e^{2x}$, or dividing by $x$ instead of $x^2$ when computing the limit."
@@ -163,7 +184,9 @@
    "statement": "Determinați imaginea funcției $f$.",
    "kind": "answer",
    "answer": "\\left[-e^2,+\\infty\\right)",
-   "accepted": ["[-e^2,inf)"],
+   "accepted": [
+    "[-e^2,inf)"
+   ],
    "solution": "From $f'(x)=2e^{2x}(x+2)(x-1)$: $f$ is increasing on $(-\\infty,-2]$, decreasing on $[-2,1]$ and increasing on $[1,+\\infty)$. The minimum is $f(1)=-e^2$, the limit at $+\\infty$ is $+\\infty$, and $f$ is continuous, so the image is $[-e^2,+\\infty)$.",
    "barem": "3p: sign of $f'$ gives the monotonicity intervals with critical points $-2$ and $1$; 2p: $f(1)=-e^2$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, so the image is $[-e^2,+\\infty)$",
    "trap": "Using $f(-2)$ as the minimum instead of $f(1)=-e^2$."
@@ -177,7 +200,7 @@
    "accepted": [],
    "solution": "$f(x)-6x^2=x^4+1$, so $\\int_{-1}^{1}(x^4+1)\\,dx=\\left.\\left(\\frac{x^5}{5}+x\\right)\\right|_{-1}^{1}=\\frac{1}{5}+1+\\frac{1}{5}+1=\\frac{12}{5}$.",
    "barem": "3p: $\\int_{-1}^{1}(x^4+1)\\,dx=\\left.\\left(\\frac{x^5}{5}+x\\right)\\right|_{-1}^{1}$; 2p: $=\\frac{1}{5}+1+\\frac{1}{5}+1=\\frac{12}{5}$",
-   "trap": "Using $\\frac{x^5}{5}$ evaluated at $-1$ as $+\\frac{1}{5}$ incorrectly, which gives $\\frac{8}{5}$."
+   "trap": "Sign error when evaluating $\\frac{x^5}{5}$ at $x=-1$ (it equals $-\\frac{1}{5}$), which changes the total."
   },
   "III.2b": {
    "category": "Definite integrals",
@@ -199,7 +222,7 @@
    "accepted": [],
    "solution": "The limit has the form $\\frac{0}{0}$. By l'Hospital's rule it equals $\\lim_{x\\to0}\\frac{f(2x)-f(x)}{3x^2}$. Since $f(2x)-f(x)=15x^4+18x^2$, this is $\\lim_{x\\to0}\\left(5x^2+6\\right)=6$.",
    "barem": "3p: $\\lim_{x\\to0}\\frac{f(2x)-f(x)}{3x^2}$ by l'Hospital; 2p: $=\\lim_{x\\to0}\\frac{15x^4+18x^2}{3x^2}=\\lim_{x\\to0}(5x^2+6)=6$",
-   "trap": "Computing $f(2x)$ incorrectly, for example as $2f(x)$ or as $(2x)^4+6(2x)^2$ without the constant $1$ cancelling properly."
+   "trap": "Computing $f(2x)$ incorrectly, for example as $2f(x)$, or forgetting that the constant $1$ cancels in $f(2x)-f(x)$."
   }
  }
 }

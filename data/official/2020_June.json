@@ -20,7 +20,10 @@
    "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x+a$, unde $a$ este număr real. Determinați numărul real $a$, știind că $f(x)+f(1-x)=7$, pentru orice număr real $x$.",
    "kind": "answer",
    "answer": "a=2",
-   "accepted": ["2", "a=2"],
+   "accepted": [
+    "2",
+    "a=2"
+   ],
    "solution": "Compute $f(x)+f(1-x)=3x+a+3(1-x)+a=2a+3$. This must equal 7 for every real $x$. Solve $2a+3=7$ to get $a=2$.",
    "barem": "3p: $f(x)+f(1-x)=3x+a+3(1-x)+a=2a+3$; 2p: $2a+3=7\\Rightarrow a=2$",
    "trap": "Not simplifying $3x$ and $3(1-x)$ so that the $x$ terms cancel, which leads to a wrong equation for $a$."
@@ -31,7 +34,9 @@
    "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^x+5^{-x}=2$.",
    "kind": "answer",
    "answer": "x=0",
-   "accepted": ["0"],
+   "accepted": [
+    "0"
+   ],
    "solution": "Multiply the equation by $5^x$ or rewrite: $5^x+5^{-x}-2=0$ is equivalent to $\\left(5^x-1\\right)^2=0$. So $5^x=1$, hence $x=0$.",
    "barem": "3p: $5^x+5^{-x}-2=0\\Leftrightarrow\\left(5^x-1\\right)^2=0$; 2p: $5^x=1$, so $x=0$",
    "trap": "Forgetting that a double root is the only solution, or solving $5^x+5^{-x}=2$ with a wrong substitution and getting extra solutions."
@@ -42,7 +47,9 @@
    "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5\\}$. Determinați numărul submulțimilor cu trei elemente ale lui $A$, care o conțin pe $1$.",
    "kind": "answer",
    "answer": "6",
-   "accepted": ["6"],
+   "accepted": [
+    "6"
+   ],
    "solution": "A three-element subset containing 1 is $\\{1\\}\\cup B$ with $B$ a two-element subset of $\\{2,3,4,5\\}$. So the count is $C_4^2=\\frac{4!}{2!\\,2!}=6$.",
    "barem": "3p: the count equals the number of two-element subsets of $\\{2,3,4,5\\}$, i.e. $C_4^2$; 2p: $C_4^2=\\frac{4!}{2!(4-2)!}=6$",
    "trap": "Counting all three-element subsets of $A$ (which gives $C_5^3=10$) instead of those containing 1."
@@ -53,7 +60,10 @@
    "statement": "În reperul cartezian $xOy$ se consideră punctul $M(-4,4)$. Determinați ecuația dreptei $d$ care trece prin punctul $M$ și este perpendiculară pe dreapta $OM$.",
    "kind": "answer",
    "answer": "y=x+8",
-   "accepted": ["y=x+8"],
+   "accepted": [
+    "y=x+8",
+    "x-y+8=0"
+   ],
    "solution": "The slope of $OM$ is $m_{OM}=\\frac{4-0}{-4-0}=-1$. Perpendicularity gives $m_{OM}\\cdot m_d=-1$, so $m_d=1$. Using the point $M(-4,4)$: $y-4=1\\cdot(x+4)$, so $y=x+8$.",
    "barem": "2p: $m_{OM}=-1$ and $m_{OM}\\cdot m_d=-1$ gives $m_d=1$; 3p: $y-y_M=m_d(x-x_M)$ gives $y=x+8$",
    "trap": "Using the slope of $OM$ instead of its negative reciprocal, or getting the sign of the intercept wrong."
@@ -97,7 +107,9 @@
    "statement": "Determinați numerele întregi $a$ pentru care inversa matricei $A(a)$ are toate elementele numere întregi.",
    "kind": "answer",
    "answer": "a\\in\\{0,1\\}",
-   "accepted": ["0,1"],
+   "accepted": [
+    "0,1"
+   ],
    "solution": "For integer $a$, the entries of $A(a)^{-1}$ are integers exactly when $\\det(A(a))$ divides 1. Since $\\det(A(a))=-(a^2-a+1)$ is an integer and negative, the condition is $\\det(A(a))=-1$, i.e. $a^2-a+1=1$, so $a(a-1)=0$. Hence $a=0$ or $a=1$.",
    "barem": "3p: $a\\in\\mathbb{Z}$, the inverse has integer entries iff $\\det(A(a))$ divides 1, and $\\det(A(a))<0$ gives $\\det(A(a))=-1$; 2p: $a=0$ or $a=1$",
    "trap": "Forgetting that $\\det(A(a))$ must be exactly $\\pm1$, or forgetting to check that $\\det(A(a))<0$ so that $-1$ is the only valid value."
@@ -130,7 +142,9 @@
    "statement": "Determinați $x\\in A$ pentru care $x*x=x$.",
    "kind": "answer",
    "answer": "x\\in\\{1,\\sqrt[3]{9}\\}",
-   "accepted": ["1,9^(1/3)", "1,cbrt(9)"],
+   "accepted": [
+    "1,9^(1/3)"
+   ],
    "solution": "By part b) with $y=x$: $x*x=\\sqrt[3]{\\frac18(x^3-1)^2+1}$. Setting $x*x=x$ and cubing gives $\\frac18(x^3-1)^2+1=x^3$, i.e. $(x^3-1)^2=8(x^3-1)$. So $x^3-1=0$ or $x^3-1=8$, giving $x=1$ or $x=\\sqrt[3]{9}$. Both lie in $A=[1,+\\infty)$.",
    "barem": "2p: $\\frac18(x^3-1)^2+1=x^3$; 3p: $(x^3-1)^2=8(x^3-1)$, so $x^3-1=0$ or $x^3-1=8$, giving $x=1$ or $x=\\sqrt[3]{9}$, both in $A$",
    "trap": "Dropping the solution $x=\\sqrt[3]{9}$ or failing to check that the solutions lie in $A$."
@@ -152,7 +166,10 @@
    "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
    "kind": "answer",
    "answer": "y=0",
-   "accepted": ["y=0"],
+   "accepted": [
+    "y=0",
+    "0"
+   ],
    "solution": "Compute $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{1}{x-2}+\\ln\\left(1-\\frac1x\\right)=0+\\ln1=0$. So the horizontal asymptote towards $+\\infty$ is $y=0$.",
    "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim\\left(\\frac{1}{x-2}+\\ln\\left(1-\\frac1x\\right)\\right)=0$; 2p: the asymptote is $y=0$",
    "trap": "Writing the asymptote as $y=0$ without computing the limit, or computing the limit of $\\ln\\frac{x-1}{x}$ incorrectly."
